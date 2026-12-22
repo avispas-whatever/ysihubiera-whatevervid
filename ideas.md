@@ -5,6 +5,8 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 
 **Nombres:** en el cartel, el gancho y el texto va siempre el nombre exacto del índice, nunca uno genérico como «bolsa japonesa», «emergentes» o «small caps».
 
+**Portada:** cada activo nuevo necesita su color y su dibujo en `plantilla/src/coverArt.tsx`, y cada publicación su `thumbnailOffset` (ver `plantilla/README.md`).
+
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|

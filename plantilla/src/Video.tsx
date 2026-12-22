@@ -2,6 +2,7 @@ import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame} from 'remotion';
 import {Chart} from './Chart';
 import {Counter, Cta, Destination, Header, Hook, ProductSign, Ticket} from './Overlays';
+import {Cover} from './Cover';
 import {C, Props} from './types';
 
 export const Video: React.FC<Props> = (p) => {
@@ -25,6 +26,8 @@ export const Video: React.FC<Props> = (p) => {
       <Ticket {...p} t={t} />
       <Destination {...p} t={t} />
       <Cta {...p} t={t} />
+      {/* Portada: último medio segundo, de donde Instagram saca la miniatura */}
+      {t >= p.coverStart - 1e-6 && <Cover {...p} />}
       {p.audio && <Audio src={staticFile(p.audio)} />}
     </AbsoluteFill>
   );

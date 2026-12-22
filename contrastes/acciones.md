@@ -19,7 +19,8 @@ Segunda fuente: rentabilidad anual en dólares con dividendos de totalrealreturn
 - 2026 no se incluye en el acumulado: solo se comprobó de forma orientativa.
 - **Nvidia: no uses NVD.DE.** Digrin no ajusta bien esa serie antes de noviembre de 2017 (caída falsa del 68 % en 2017). Se usa NVDA en dólares, convertida mes a mes con `importar-digrin.py --cambio`.
 - En Nvidia, las dos fuentes comparten el mismo cambio euro/dólar, así que el contraste valida la acción, no el cambio. Desde junio de 2017, NVD.DE en euros se separa menos de un 4 % en los meses comparados.
-- Tesla empieza en 2011 y Meta en 2013: antes no cotizaban o faltan meses. Meta 2013 queda sin contrastar.
+- Primer año (2010) en euros, vídeo / contraste: Apple 68,5/65,3; Amazon 41,8/44,5; Microsoft -0,7/1,0; Alphabet 4,9/3,5.
+- **Tesla: usar desde 2012** (2011 se separa 5,7 puntos). **Meta: usar desde 2014** (2013 se separa 7,3 puntos).
 
 ## Rentabilidad anual en euros (%): vídeo / contraste
 - **Nvidia (NVDA)**: 2011: -7.9/-7.9 · 2012: -12.4/-12.4 · 2013: 27.9/27.8 · 2014: 45.0/45.1 · 2015: 86.2/86.2 · 2016: 236.6/236.5 · 2017: 59.7/59.7 · 2018: -27.4/-27.4 · 2019: 80.6/80.5 · 2020: 104.1/104.1 · 2021: 143.6/143.6 · 2022: -47.4/-47.4 · 2023: 227.9/227.8 · 2024: 189.9/189.9 · 2025: 22.5/22.5

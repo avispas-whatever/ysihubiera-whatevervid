@@ -1,12 +1,12 @@
 # Ideas de vídeos
 
 Criterio de Carles: los temas con más interés, incluidas acciones de empresas muy conocidas, y sin repetir temas muy seguido. Cualquier mercado vale: España, energía, materiales, mezclas…
-Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`). Alterna familias: tecnológica, España, índice, materia prima, combinación.
+Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`), y contrastada en **todos** los años que salen en el vídeo. Si falta o no cuadra alguno, se empieza más tarde (2015 como límite) o se cambia de tema. Alterna familias: tecnológica, España, índice, materia prima, combinación.
 
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|
-| v16-tesla-2011 | Tesla | tecnológica |
+| v16-tesla-2012 | Tesla | tecnológica |
 | v09-dax-2010 | DAX | índice |
 | v18-amazon-2010 | Amazon | tecnológica |
 | v08-sp500-msciworld-2011 | 50/50 S&P 500 + MSCI World | combinación |

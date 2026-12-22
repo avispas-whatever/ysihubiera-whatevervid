@@ -7,10 +7,7 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día: 11:00 y 20:00.
 |---|---|---|---|---|---|
 | v01-sp500-2015 | S&P 500 | Instagram | 22-12-2026, 17:29 | https://www.instagram.com/reel/DhQevAqKZ6J/ | Anterior (con letra pequeña) |
 
-## Programados
-Ninguno.
-
-## Borradores en Buffer, pendientes de OK
+## Programados en Buffer
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
 | v03-msciworld-2010 | MSCI World | 23-12-2026, 11:00 |

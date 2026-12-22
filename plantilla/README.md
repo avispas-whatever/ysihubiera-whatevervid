@@ -39,6 +39,7 @@ Hace falta una serie de rentabilidad total en EUR; impórtala con `scripts/impor
 
 ## Música
 `audio/make_music.py` genera la sintonía (130 BPM, phonk suave, motivo ding-dong) y la sincroniza con las estaciones.
+El ding-dong (campana) suena solo al llegar a cada estación, es decir, a cada año nuevo. No suena en la salida ni durante el primer año, ni en la llegada final (norma de Carles, 22-12-2026).
 Para usar tu pista: guárdala en `public/audio/` y añade al JSON `"musicFile": "audio/mi-pista.mp3"`.
 Se normaliza a -14 LUFS. Una pista propia no llevará los dings ni los cambios en crisis.
 

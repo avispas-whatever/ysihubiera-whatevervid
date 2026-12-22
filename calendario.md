@@ -13,6 +13,7 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en
 ## Programados en Buffer
 Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y el mismo texto.
 Todos llevan la portada nueva (nombre y dibujo del activo) en el último medio segundo, elegida con `thumbnailOffset`; ver «Portada» en `plantilla/README.md`.
+Desde el 22-12-2026 todos llevan el audio con el tilín solo en las estaciones (nada durante el primer año). Los cuatro ya publicados conservan el audio anterior.
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|

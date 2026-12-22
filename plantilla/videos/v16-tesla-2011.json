@@ -1,0 +1,21 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "tesla",
+  "assetName": "Tesla",
+  "monthlyContribution": 250,
+  "startYear": 2011,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en Tesla desde 2011?",
+  "events": [
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    },
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

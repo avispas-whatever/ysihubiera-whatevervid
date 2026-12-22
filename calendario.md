@@ -16,6 +16,10 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día: 11:00 y 20:00.
 | v04-nasdaq-2015 | Nasdaq-100 | 24-12-2026, 20:00 |
 | v05-emergentes-2015 | Emergentes | 25-12-2026, 11:00 |
 | v02-sp500-2011 | S&P 500 | 25-12-2026, 20:00 |
+| v13-nvidia-2015 | Nvidia | 26-12-2026, 11:00 |
+| v14-ibex35-2012 | IBEX 35 | 26-12-2026, 20:00 |
+| v12-japon-2010 | Bolsa japonesa | 27-12-2026, 11:00 |
+| v15-apple-2010 | Apple | 27-12-2026, 20:00 |
 
 ## Hechos, sin publicar
 | Vídeo | Producto | Estado |

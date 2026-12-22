@@ -1,0 +1,25 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "japon",
+  "assetName": "Bolsa japonesa",
+  "monthlyContribution": 250,
+  "startYear": 2010,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en la bolsa japonesa desde 2010?",
+  "events": [
+    {
+      "date": "2011-03",
+      "label": "TERREMOTO 2011"
+    },
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    },
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

@@ -1,0 +1,17 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "ibex35",
+  "assetName": "IBEX 35",
+  "monthlyContribution": 250,
+  "startYear": 2012,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en el IBEX\u00a035 desde 2012?",
+  "events": [
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

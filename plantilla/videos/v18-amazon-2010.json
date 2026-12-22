@@ -1,0 +1,21 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "amazon",
+  "assetName": "Amazon",
+  "monthlyContribution": 250,
+  "startYear": 2010,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en Amazon desde 2010?",
+  "events": [
+    {
+      "date": "2014-10",
+      "label": "CAÍDA 2014"
+    },
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

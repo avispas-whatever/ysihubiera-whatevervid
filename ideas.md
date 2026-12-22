@@ -1,34 +1,39 @@
 # Ideas de vídeos
 
-Regla: un producto solo se publica cuando su serie está contrastada con una segunda fuente (ver `contrastes/`).
-250 €/mes, inicio en 2015 o antes, final en el último mes cerrado. No repetir producto en dos publicaciones seguidas.
-Las carteras se calculan con `plantilla/scripts/combinar.py`: se reequilibran cada mes. Dilo en el texto de la publicación junto al reparto.
+Criterio de Carles: los temas con más interés, incluidas acciones de empresas muy conocidas, y sin repetir temas muy seguido. Cualquier mercado vale: España, energía, materiales, mezclas…
+Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`). Alterna familias: tecnológica, España, índice, materia prima, combinación.
 
-## Combinaciones (con series que ya están en `plantilla/data`)
-| Idea | Reparto | Desde | Depende de contrastar |
-|---|---|---|---|
-| S&P 500 + MSCI World | 50/50 | 2011 | S&P 500 de 2011 a 2014 |
-| S&P 500 + oro | 50/50 | 2011 | oro |
-| S&P 500 + oro, más prudente | 80/20 | 2011 | oro |
-| MSCI World + emergentes | 80/20 | 2015 | emergentes |
-| Nasdaq-100 + oro | 50/50 | 2015 | Nasdaq-100, oro |
-| MSCI World + bitcoin | 95/5 | 2015 | bitcoin |
-| S&P 500 + Nasdaq-100 | 50/50 | 2015 | Nasdaq-100 |
+## Listos para renderizar (JSON hecho y datos contrastados)
+| Vídeo | Producto | Familia |
+|---|---|---|
+| v16-tesla-2011 | Tesla | tecnológica |
+| v09-dax-2010 | DAX | índice |
+| v18-amazon-2010 | Amazon | tecnológica |
+| v08-sp500-msciworld-2011 | 50/50 S&P 500 + MSCI World | combinación |
+| v17-meta-2014 | Meta (Facebook) | tecnológica |
+| v10-smallcaps-2014 | Small caps mundiales | índice |
+| v19-microsoft-2010 | Microsoft | tecnológica |
+| v11-acwi-2014 | MSCI ACWI | índice |
+| v20-alphabet-2010 | Google (Alphabet) | tecnológica |
 
-## Productos nuevos (ETF de acumulación con cierres en euros en digrin.com)
-| Producto | ETF | Serie desde | Segunda fuente | Estado |
-|---|---|---|---|---|
-| DAX | EXS1.DE | antes de 2010 | cierres anuales del índice, boerse.de | por importar |
-| Small caps mundiales | ZPRS.DE | nov. 2013 | rentabilidad anual del índice en EUR, MSCI | por importar |
-| MSCI ACWI (todo el mundo) | SPYY.DE | jun. 2011, falta mayo de 2012 | rentabilidad anual del índice en EUR, MSCI | por importar, solo desde 2013 |
-| Japón | EUNN.DE | antes de 2010 | MSCI Japan neto en EUR | por importar; el índice no es idéntico (el ETF es IMI) |
-| Monetario | XEON.DE | antes de 2010 | por encontrar | por importar |
-| Euro Stoxx 50 | SXRT.DE | mar. 2010 | por encontrar con dividendos | por importar |
+## Por contrastar (hay cierres en euros en digrin.com)
+| Producto | Ticker | Nota |
+|---|---|---|
+| Inditex | ITX.MC | muy conocida en España |
+| Santander, Repsol, Telefónica, Iberdrola | SAN.MC, REP.MC, TEF.MC, IBE.MC | Telefónica sirve como historia de caída |
+| Coca-Cola, McDonald's, Netflix | CCC3.DE, MDO.DE, NFC.DE | Netflix: revisar splits |
+| Petróleo y gas europeos | EXH1.DE | combustibles |
+| Materias primas europeas | EXV6.DE | materiales |
+| Bancos europeos | EXV1.DE | |
+| Energías limpias | IQQH.DE | |
+| Euro Stoxx 50 | SXRT.DE | falta fuente con dividendos |
+| Monetario | XEON.DE | «dinero parado» |
 
-## Sin datos válidos todavía
-IBEX 35, REITs, aristócratas del dividendo, energías limpias y bonos. Los duelos necesitan una segunda línea en la plantilla.
+## Combinaciones (`plantilla/scripts/combinar.py`, reequilibrio mensual; dilo en el texto)
+80/20 MSCI World y emergentes · 50/50 S&P 500 y oro · 95/5 MSCI World y bitcoin · 50/50 IBEX 35 y S&P 500 · siete grandes tecnológicas a partes iguales.
 
 ## Otros ganchos
-- El café diario: 45 €/mes (1,50 € al día) en el MSCI World.
-- El mismo producto con otro año de inicio: 2010, 2012 o 2015.
-- Tres dosis: 50, 250 y 500 €/mes en el mismo producto, en publicaciones separadas.
+Café diario: 45 €/mes (1,50 € al día) · mismo producto con otro año de inicio · tres dosis: 50, 250 y 500 €/mes.
+
+## Sin datos válidos todavía
+FTSE All-World (el ETF de acumulación es de 2019), REITs, aristócratas del dividendo y bonos. Los duelos necesitan una segunda línea en la plantilla.

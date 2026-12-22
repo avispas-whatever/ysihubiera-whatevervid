@@ -23,13 +23,31 @@ export const ProductSign: React.FC<Props> = ({config}) => (
   </div>
 );
 
+// Tamaño del gancho: el mayor que cabe en tres líneas, para no pisar la gráfica
+const HOOK_WIDTH = 900;
+const hookSize = (text: string) => {
+  const ctx = document.createElement('canvas').getContext('2d')!;
+  const lines = (size: number) => {
+    ctx.font = `900 ${size}px MontserratLocal`;
+    let n = 1, line = '';
+    for (const w of text.split(' ')) {
+      const next = line ? `${line} ${w}` : w;
+      if (line && ctx.measureText(next).width > HOOK_WIDTH - 4) { n++; line = w; } else line = next;
+    }
+    return n;
+  };
+  let size = 70;
+  while (size > 50 && lines(size) > 3) size -= 2;
+  return size;
+};
+
 // Visible desde el fotograma 0; la línea corre por debajo
 export const Hook: React.FC<Props & {t: number}> = ({config, t}) => {
   if (t >= 2.8) return null;
-  const size = config.hook.length > 75 ? 62 : 70;
+  const text = config.hook.replace(/ €/g, '\u00a0€').replace(/S&P 500/g, 'S&P\u00a0500');
   return (
-    <div style={box(376, {width: 900, fontSize: size, lineHeight: 1.12, fontWeight: 900, opacity: Math.min(1, (2.8 - t) / 0.2), textShadow: `0 6px 30px ${C.bg}`})}>
-      {config.hook.replace(/ €/g, '\u00a0€').replace(/S&P 500/g, 'S&P\u00a0500')}
+    <div style={box(376, {width: HOOK_WIDTH, fontSize: hookSize(text), lineHeight: 1.12, fontWeight: 900, opacity: Math.min(1, (2.8 - t) / 0.2), textShadow: `0 6px 30px ${C.bg}`})}>
+      {text}
     </div>
   );
 };

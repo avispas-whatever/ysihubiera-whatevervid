@@ -1,0 +1,86 @@
+import React from 'react';
+import {spring} from 'remotion';
+import {C, Props, SAFE, eur, trainPos} from './types';
+
+const box = (top: number, extra: React.CSSProperties = {}): React.CSSProperties => ({position: 'absolute', left: 70, width: 850, top, ...extra});
+const pop = (t: number, from: number) => spring({frame: (t - from) * 30, fps: 30, config: {damping: 13, stiffness: 180}});
+const MONTHS = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'];
+export const monthName = (d: string) => `${MONTHS[+d.slice(5) - 1]} ${d.slice(0, 4)}`;
+
+// Marca, a la derecha del cartel y dentro de la zona segura
+export const Header: React.FC<Props> = ({config}) => (
+  <div style={{position: 'absolute', top: SAFE.top + 10, right: 1080 - SAFE.right, height: 76, display: 'flex', flexDirection: 'column', justifyContent: 'center',
+    textAlign: 'right', fontSize: 24, lineHeight: 1.3, fontWeight: 900}}>
+    <span>{config.account.toUpperCase()}</span><span style={{color: C.lime}}>{config.series.toUpperCase()}</span>
+  </div>
+);
+
+// Cartel de línea: nombre del producto, fijo durante todo el vídeo
+export const ProductSign: React.FC<Props> = ({config}) => (
+  <div style={{position: 'absolute', top: SAFE.top + 10, left: 70, background: C.lime, color: C.bg, borderRadius: 16, padding: '8px 28px', whiteSpace: 'nowrap',
+    fontSize: config.assetName.length > 22 ? 38 : 50, lineHeight: 1.2, fontWeight: 900}}>
+    {config.assetName}
+  </div>
+);
+
+// Visible desde el fotograma 0; la línea corre por debajo
+export const Hook: React.FC<Props & {t: number}> = ({config, t}) => {
+  if (t >= 2.8) return null;
+  const size = config.hook.length > 75 ? 62 : 70;
+  return (
+    <div style={box(376, {width: 900, fontSize: size, lineHeight: 1.12, fontWeight: 900, opacity: Math.min(1, (2.8 - t) / 0.2), textShadow: `0 6px 30px ${C.bg}`})}>
+      {config.hook.replace(/ €/g, '\u00a0€').replace(/S&P 500/g, 'S&P\u00a0500')}
+    </div>
+  );
+};
+
+export const Ticket: React.FC<Props & {t: number}> = ({config, t}) => {
+  if (t < 2.8 || t > 4.6) return null;
+  const s = pop(t, 2.8);
+  return (
+    <div style={box(710, {background: C.violet, color: C.bg, borderRadius: 26, padding: '34px 44px', transform: `scale(${1.8 - 0.8 * s}) rotate(-4deg)`,
+      opacity: Math.min(1, s, (4.6 - t) / 0.2), boxShadow: '0 30px 80px #000a', border: `5px dashed ${C.bg}`})}>
+      <div style={{fontSize: 40, fontWeight: 800}}>APORTACIÓN MENSUAL</div>
+      <div style={{fontSize: 150, fontWeight: 900, lineHeight: 1.1}}>{eur(config.monthlyContribution)}</div>
+      <div style={{fontSize: 50, fontWeight: 900}}>{config.assetName}</div>
+    </div>
+  );
+};
+
+export const Counter: React.FC<Props & {t: number}> = ({months, secPerMonth, t}) => {
+  if (t < 2.8) return null;
+  const i = Math.min(months.length - 1, Math.floor(trainPos(t, secPerMonth, months.length - 1) + 1e-6));
+  const m = months[i];
+  return (
+    <div style={box(366, {opacity: Math.min(1, (t - 2.8) / 0.25)})}>
+      <div style={{display: 'flex', alignItems: 'baseline', gap: 24}}>
+        <span style={{fontSize: 80, fontWeight: 900, color: m.crisis ? C.red : C.white}}>{m.date.slice(0, 4)}</span>
+        <span style={{fontSize: 40, fontWeight: 800, opacity: 0.7}}>{MONTHS[+m.date.slice(5) - 1]}</span>
+      </div>
+      <div style={{fontSize: Math.min(144, 1370 / eur(m.value).length), fontWeight: 900, letterSpacing: -5, color: m.crisis ? C.red : C.lime, fontVariantNumeric: 'tabular-nums', lineHeight: 1.15}}>{eur(m.value)}</div>
+    </div>
+  );
+};
+
+export const Destination: React.FC<Props & {t: number}> = ({result, arrive, lastDate, t}) => {
+  if (t < arrive) return null;
+  const s = pop(t, arrive);
+  return (
+    <div style={box(450, {background: C.lime, color: C.bg, borderRadius: 30, padding: '30px 30px 36px', textAlign: 'center', transform: `scale(${0.6 + 0.4 * s})`, boxShadow: `0 0 90px ${C.lime}77`})}>
+      <div style={{fontSize: 40, fontWeight: 900, borderBottom: `6px solid ${C.bg}`, paddingBottom: 18}}>ESTACIÓN DESTINO · HOY</div>
+      <div style={{fontSize: Math.min(154, 1350 / eur(result.value).length), fontWeight: 900, letterSpacing: -6, lineHeight: 1.25}}>{eur(result.value)}</div>
+      <div style={{fontSize: eur(result.value).length > 9 ? 30 : 35, fontWeight: 800, whiteSpace: 'nowrap'}}>Aportado {eur(result.paid)} · Ganancia {result.gain >= 0 ? '+' : '−'}{eur(Math.abs(result.gain))}</div>
+      <div style={{fontSize: 27, fontWeight: 700, marginTop: 14, opacity: 0.75}}>Último cierre mensual: {monthName(lastDate)}</div>
+    </div>
+  );
+};
+
+export const Cta: React.FC<Props & {t: number}> = ({config, arrive, t}) => {
+  if (t < arrive + 2) return null;
+  const s = pop(t, arrive + 2);
+  return (
+    <div style={box(925, {background: C.bg, border: `5px solid ${C.violet}`, borderRadius: 24, padding: 26, fontSize: 48, lineHeight: 1.2, fontWeight: 900, textAlign: 'center', transform: `translateY(${(1 - s) * 60}px)`, opacity: Math.min(1, s)})}>
+      {config.cta}
+    </div>
+  );
+};

@@ -1,0 +1,38 @@
+# ¿Y si hubiera? · La línea del dinero
+
+Requisitos: Node 18+, Python 3 con `numpy` y `scipy`, ffmpeg.
+
+    npm install
+    npm run render -- videos/prototipo-sp500-250-2015.json   # vídeo en out/
+    npm run sheet -- prototipo-sp500-250-2015                # hoja de contacto
+    npm run validate                                         # revisa todos los JSON
+    npm run batch                                            # renderiza todos
+    npm run studio -- videos/mi-video.json                   # vista previa
+
+Remotion descarga su navegador la primera vez. Para usar otro: `REMOTION_BROWSER=/ruta`.
+
+## Vídeo nuevo
+Copia un JSON de `videos/`, cambia `monthlyContribution`, `startYear`, `asset`, `assetName`, `hook` y `events`, y renderiza. No se tocan componentes.
+Activos: `sp500` (desde 2011), `msciworld` (desde 2010), `nasdaq100` (desde 2015).
+
+## Carpetas
+- `src/` motor visual (Chart = línea y estaciones; Overlays = pregunta, billete, contador, panel, CTA)
+- `src/types.ts` incluye `SAFE`, la zona que la interfaz de Instagram no tapa (y 270–1248): no coloques nada fuera
+- `data/` series mensuales · `videos/` configuraciones · `audio/` sintonía · `scripts/` cálculo, validación y render
+
+## Datos
+Cierres mensuales en EUR de ETF de acumulación (SXR8, EUNL, SXRV), tomados de digrin.com el 22-12-2026.
+Último mes cerrado: noviembre 2026. Es una sola fuente externa: contrasta los precios con el proveedor del ETF o tu bróker antes de publicar.
+El precio ya descuenta la comisión interna del ETF; no incluye bróker ni impuestos.
+La serie del S&P empieza en 2011 porque antes hay un salto sospechoso (nov. 2010).
+
+Los ejemplos 2 (2007) y 5 (2000) **no se pueden renderizar aún**: son anteriores a estos ETF.
+Hace falta una serie de rentabilidad total en EUR; impórtala con `scripts/import-csv.py`. No se ha rellenado nada a mano.
+
+## Música
+`audio/make_music.py` genera la sintonía (130 BPM, phonk suave, motivo ding-dong) y la sincroniza con las estaciones.
+Para usar tu pista: guárdala en `public/audio/` y añade al JSON `"musicFile": "audio/mi-pista.mp3"`.
+Se normaliza a -14 LUFS. Una pista propia no llevará los dings ni los cambios en crisis.
+
+## Licencias
+Montserrat (OFL). Remotion es gratuito para particulares y equipos pequeños; revisa su licencia si sois una empresa mayor.

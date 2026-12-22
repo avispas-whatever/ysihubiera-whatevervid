@@ -1,0 +1,17 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "oro",
+  "assetName": "Oro",
+  "monthlyContribution": 250,
+  "startYear": 2011,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en oro desde 2011?",
+  "events": [
+    {
+      "date": "2013-06",
+      "label": "CAÍDA DEL ORO"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

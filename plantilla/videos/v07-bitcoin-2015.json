@@ -1,0 +1,22 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "bitcoin",
+  "assetName": "Bitcoin",
+  "monthlyContribution": 250,
+  "startYear": 2015,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en Bitcoin desde 2015?",
+  "events": [
+    {
+      "date": "2018-12",
+      "label": "CAÍDA 2018"
+    },
+    {
+      "date": "2022-12",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?",
+  "crisisDrop": 0.5
+}

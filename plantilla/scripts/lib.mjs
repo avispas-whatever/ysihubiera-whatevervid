@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 export const FPS = 30, BEAT = 60 / 130, BAR = 4 * BEAT; // 130 BPM
+export const COVER = 0.5; // segundos de portada al final
 
 export function build(file) {
   const c = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -41,13 +42,15 @@ export function build(file) {
   const secPerYear = Math.max(2, Math.floor(19.2 / (last / 12) / BEAT)) * BEAT;
   const secPerMonth = secPerYear / 12;
   const arrive = Math.ceil((last * secPerMonth) / BAR - 1e-6) * BAR;
-  const duration = Math.max(20, arrive + 4.8);
-  if (duration > 30) throw new Error('El vídeo superaría 30 s');
+  // Los últimos COVER segundos son la portada; coverMs es el fotograma que se elige como miniatura en Buffer
+  const duration = Math.round((Math.max(20, arrive + 4.8) + COVER) * FPS) / FPS;
+  if (duration > 24) throw new Error('El vídeo superaría 24 s');
+  const coverMs = Math.round((duration - COVER / 2) * 1000);
   const stations = months.map((m, i) => ({ i, year: +m.date.slice(0, 4), t: i * secPerMonth }))
     .filter(s => s.i % 12 === 0)
     .map(s => ({ ...s, crisis: c.events.some(e => +e.date.slice(0, 4) === s.year) }));
   const final = months[last];
-  return { config: c, months, stations, secPerMonth, arrive, duration,
+  return { config: c, months, stations, secPerMonth, arrive, duration, coverStart: duration - COVER, coverMs,
     result: { value: final.value, paid: final.paid, gain: final.value - final.paid },
     lastDate: data.lastDate, ticker: data.ticker };
 }

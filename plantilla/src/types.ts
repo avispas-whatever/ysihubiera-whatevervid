@@ -1,9 +1,9 @@
 export type Month = {date: string; value: number; paid: number; crisis: boolean};
 export type Station = {i: number; year: number; t: number; crisis: boolean};
 export type Props = {
-  config: {account: string; series: string; assetName: string; monthlyContribution: number; hook: string; cta: string;
+  config: {account: string; series: string; asset: string; assetName: string; startYear: number; monthlyContribution: number; hook: string; cta: string;
     events: {date: string; label: string}[]};
-  months: Month[]; stations: Station[]; secPerMonth: number; arrive: number; duration: number;
+  months: Month[]; stations: Station[]; secPerMonth: number; arrive: number; duration: number; coverStart: number; coverMs: number;
   result: {value: number; paid: number; gain: number}; lastDate: string; audio: string;
 };
 // Zona segura de Reels en 1080×1920, según Meta: 14 % arriba, 35 % abajo y 6 % a los lados.

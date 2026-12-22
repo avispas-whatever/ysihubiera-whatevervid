@@ -15,6 +15,13 @@ Remotion descarga su navegador la primera vez. Para usar otro: `REMOTION_BROWSER
 Copia un JSON de `videos/`, cambia `monthlyContribution`, `startYear`, `asset`, `assetName`, `hook` y `events`, y renderiza. No se tocan componentes.
 Activos: `sp500` (desde 2011), `msciworld` (desde 2010), `nasdaq100` (desde 2015).
 
+## Portada (norma)
+El último medio segundo de cada vídeo es la portada: nombre del activo en grande, su color y su dibujo, sin el resultado.
+Buffer no admite subir una imagen aparte, así que la miniatura es ese fotograma. Al programar, pon siempre en el vídeo
+`metadata.thumbnailOffset` con el valor que imprime `npm run render` (también está en `out/<id>.timeline.json`, `coverMs`).
+La cuadrícula del perfil recorta a 3:4 (y 240–1680): el nombre se ajusta solo para verse entero.
+Activo nuevo: añade su color y su dibujo en `src/coverArt.tsx`. Dibujos genéricos, nunca logotipos de marcas; `npm run validate` avisa si falta.
+
 ## Carpetas
 - `src/` motor visual (Chart = línea y estaciones; Overlays = pregunta, billete, contador, panel, CTA)
 - `src/types.ts` incluye `SAFE`, la zona que la interfaz de Instagram no tapa (y 270–1248): no coloques nada fuera

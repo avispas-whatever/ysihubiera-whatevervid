@@ -23,7 +23,7 @@ for (const file of files) {
       '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '48000', `public/${p.audio}`]);
     fs.writeFileSync(tl, JSON.stringify(p));
     run('npx', ['remotion', 'render', 'src/index.ts', 'Linea', `out/${id}.mp4`, `--props=${tl}`, '--crf=18', ...browserArgs()]);
-    console.log(`OK out/${id}.mp4 ·`, Object.entries(p.result).map(([k, v]) => `${k}=${v.toFixed(2)}`).join(' '));
+    console.log(`OK out/${id}.mp4 ·`, Object.entries(p.result).map(([k, v]) => `${k}=${v.toFixed(2)}`).join(' '), `thumbnailOffset=${p.coverMs}`);
   } catch (e) { failed++; console.error(`✗ ${id}: ${e.message}`); }
 }
 process.exitCode = failed ? 1 : 0;

@@ -9,6 +9,8 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día: 11:00 y 20:00.
 | v03-msciworld-2010 | MSCI World | Instagram | 22-12-2026, 20:02 | https://www.instagram.com/reel/DhQwYoRtEcg/ | Zona segura |
 
 ## Programados en Buffer
+Todos llevan la portada nueva (nombre y dibujo del activo) en el último medio segundo, elegida con `thumbnailOffset`; ver «Portada» en `plantilla/README.md`.
+
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
 | v07-bitcoin-2015 | Bitcoin | 23-12-2026, 11:00 |

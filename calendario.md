@@ -10,16 +10,16 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día: 11:00 y 20:00.
 ## Programados en Buffer
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
-| v03-msciworld-2010 | MSCI World | 23-12-2026, 11:00 |
-| v07-bitcoin-2015 | Bitcoin | 23-12-2026, 20:00 |
-| v06-oro-2011 | Oro | 24-12-2026, 11:00 |
-| v04-nasdaq-2015 | Nasdaq-100 | 24-12-2026, 20:00 |
-| v05-emergentes-2015 | MSCI Emerging Markets IMI | 25-12-2026, 11:00 |
-| v02-sp500-2011 | S&P 500 | 25-12-2026, 20:00 |
-| v13-nvidia-2015 | Nvidia | 26-12-2026, 11:00 |
-| v14-ibex35-2014 | IBEX 35 | 26-12-2026, 20:00 |
-| v12-japon-2012 | MSCI Japan IMI | 27-12-2026, 11:00 |
-| v15-apple-2010 | Apple | 27-12-2026, 20:00 |
+| v03-msciworld-2010 | MSCI World | 22-12-2026, 20:00 |
+| v07-bitcoin-2015 | Bitcoin | 23-12-2026, 11:00 |
+| v06-oro-2011 | Oro | 23-12-2026, 20:00 |
+| v04-nasdaq-2015 | Nasdaq-100 | 24-12-2026, 11:00 |
+| v05-emergentes-2015 | MSCI Emerging Markets IMI | 24-12-2026, 20:00 |
+| v02-sp500-2011 | S&P 500 | 25-12-2026, 11:00 |
+| v13-nvidia-2015 | Nvidia | 25-12-2026, 20:00 |
+| v14-ibex35-2014 | IBEX 35 | 26-12-2026, 11:00 |
+| v12-japon-2012 | MSCI Japan IMI | 26-12-2026, 20:00 |
+| v15-apple-2010 | Apple | 27-12-2026, 11:00 |
 
 ## Hechos, sin publicar
 | Vídeo | Producto | Estado |

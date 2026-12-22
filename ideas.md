@@ -9,7 +9,7 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | v16-tesla-2012 | Tesla | tecnológica |
 | v09-dax-2010 | DAX | índice |
 | v18-amazon-2010 | Amazon | tecnológica |
-| v08-sp500-msciworld-2011 | 50/50 S&P 500 + MSCI World | combinación |
+| v08-sp500-msciworld-2012 | 50/50 S&P 500 + MSCI World | combinación |
 | v17-meta-2014 | Meta (Facebook) | tecnológica |
 | v10-smallcaps-2014 | Small caps mundiales | índice |
 | v19-microsoft-2010 | Microsoft | tecnológica |

@@ -4,9 +4,9 @@
   "asset": "cartera-sp500-msciworld",
   "assetName": "50/50 S&P 500 + MSCI World",
   "monthlyContribution": 250,
-  "startYear": 2011,
+  "startYear": 2012,
   "currency": "EUR",
-  "hook": "¿Y si hubieras invertido 250 €/mes, mitad S&P 500 y mitad MSCI World, desde 2011?",
+  "hook": "¿Y si hubieras invertido 250 €/mes, mitad S&P 500 y mitad MSCI World, desde 2012?",
   "events": [
     {
       "date": "2020-03",

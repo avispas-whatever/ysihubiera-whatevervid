@@ -57,7 +57,6 @@ arrive=T["arrive"]
 for bar in range(int(np.ceil(DUR/BAR-1e-6))):
     t0=bar*BAR; notes,root=chords[bar%4]; at=lambda b:t0+b*B
     pre=arrive-BAR-1e-3<=t0<arrive-1e-3
-    if bar%4==0: add(hooks,bell(89),at(0),.25,-.2); add(hooks,bell(85),at(.5),.23,.2)
     for k,m in enumerate((77,77,80,77,84,80,75,73 if bar%2 else 75)): add(hooks,cowbell(m),at(k/2),.3,.2 if k%2 else -.2)
     add(music,pad(notes,BAR,900),t0,.3)
     if not pre:
@@ -71,15 +70,15 @@ for bar in range(int(np.ceil(DUR/BAR-1e-6))):
         for k in range(16): add(drums,clap(),at(k/4),.08+.02*k)
         t=tt(BAR); add(music,filt(rng.standard_normal(len(t)),500,"high")*(t/BAR)**2,t0,.2)
 music*=duck[:,None]
-# ding-dong de cada estación (grave y oscuro si es crisis)
+# ding-dong de cada estación (grave y oscuro si es crisis). La campana suena SOLO aquí: ni en la salida ni durante el
+# primer año (por eso [1:]), ni fuera de las estaciones
 for s in T["stations"][1:]:
     if s["t"]<arrive-.2:
         a,b=(75,72) if s["crisis"] else (89,85)
         add(hooks,bell(a),s["t"],.25,-.2); add(hooks,bell(b),s["t"]+.18,.23,.2)
-# llegada: impacto + fanfarria
+# llegada: impacto + acorde, sin campanas
 t=tt(1.4); add(drums,np.tanh(2*np.sin(2*np.pi*np.cumsum(38+70*np.exp(-t/.08))/SR))*env(t,.001,.45),arrive,.8)
 add(drums,filt(rng.standard_normal(len(t)),4000,"high")*env(t,.002,.35),arrive,.16)
-for k,m in enumerate((77,80,84,89)): add(hooks,bell(m,1.4),arrive+k*.1,.22,(k-1.5)/4)
 add(music,pad([65,68,72,77],1.2,4500),arrive,.4)
 for d,g in ((.3,.22),(.6,.09)):  # eco en la melodía
     k=int(d*SR); hooks[k:]+=hooks[:-k,::-1].copy()*g

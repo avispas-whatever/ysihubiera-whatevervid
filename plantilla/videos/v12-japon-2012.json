@@ -2,11 +2,11 @@
   "account": "¿Y si hubiera?",
   "series": "La línea del dinero",
   "asset": "japon",
-  "assetName": "Bolsa japonesa",
+  "assetName": "MSCI Japan IMI",
   "monthlyContribution": 250,
   "startYear": 2012,
   "currency": "EUR",
-  "hook": "¿Y si hubieras invertido 250 €/mes en la bolsa japonesa desde 2012?",
+  "hook": "¿Y si hubieras invertido 250 €/mes en el MSCI Japan IMI desde 2012?",
   "events": [
     {
       "date": "2020-03",

@@ -2,11 +2,11 @@
   "account": "¿Y si hubiera?",
   "series": "La línea del dinero",
   "asset": "smallcaps",
-  "assetName": "Small caps mundiales",
+  "assetName": "MSCI World Small Cap",
   "monthlyContribution": 250,
   "startYear": 2014,
   "currency": "EUR",
-  "hook": "¿Y si hubieras invertido 250 €/mes en pequeñas empresas del mundo desde 2014?",
+  "hook": "¿Y si hubieras invertido 250 €/mes en el MSCI World Small Cap desde 2014?",
   "events": [
     {
       "date": "2020-03",

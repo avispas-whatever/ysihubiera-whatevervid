@@ -3,6 +3,8 @@
 Criterio de Carles: los temas con más interés, incluidas acciones de empresas muy conocidas, y sin repetir temas muy seguido. Cualquier mercado vale: España, energía, materiales, mezclas…
 Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`), y contrastada en **todos** los años que salen en el vídeo. Si falta o no cuadra alguno, se empieza más tarde (2015 como límite) o se cambia de tema. Alterna familias: tecnológica, España, índice, materia prima, combinación.
 
+**Nombres:** en el cartel, el gancho y el texto va siempre el nombre exacto del índice, nunca uno genérico como «bolsa japonesa», «emergentes» o «small caps».
+
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|
@@ -11,7 +13,7 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | v18-amazon-2010 | Amazon | tecnológica |
 | v08-sp500-msciworld-2012 | 50/50 S&P 500 + MSCI World | combinación |
 | v17-meta-2014 | Meta (Facebook) | tecnológica |
-| v10-smallcaps-2014 | Small caps mundiales | índice |
+| v10-smallcaps-2014 | MSCI World Small Cap | índice |
 | v19-microsoft-2010 | Microsoft | tecnológica |
 | v11-acwi-2014 | MSCI ACWI | índice |
 | v20-alphabet-2010 | Google (Alphabet) | tecnológica |
@@ -22,15 +24,15 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | Inditex | ITX.MC | muy conocida en España |
 | Santander, Repsol, Telefónica, Iberdrola | SAN.MC, REP.MC, TEF.MC, IBE.MC | Telefónica sirve como historia de caída |
 | Coca-Cola, McDonald's, Netflix | CCC3.DE, MDO.DE, NFC.DE | Netflix: revisar splits |
-| Petróleo y gas europeos | EXH1.DE | combustibles |
-| Materias primas europeas | EXV6.DE | materiales |
-| Bancos europeos | EXV1.DE | |
-| Energías limpias | IQQH.DE | |
+| STOXX Europe 600 Oil & Gas | EXH1.DE | combustibles |
+| STOXX Europe 600 Basic Resources | EXV6.DE | materiales |
+| STOXX Europe 600 Banks | EXV1.DE | |
+| S&P Global Clean Energy Transition | IQQH.DE | confirmar el nombre actual del índice |
 | Euro Stoxx 50 | SXRT.DE | falta fuente con dividendos |
 | Monetario | XEON.DE | «dinero parado» |
 
 ## Combinaciones (`plantilla/scripts/combinar.py`, reequilibrio mensual; dilo en el texto)
-80/20 MSCI World y emergentes · 50/50 S&P 500 y oro · 95/5 MSCI World y bitcoin · 50/50 IBEX 35 y S&P 500 · siete grandes tecnológicas a partes iguales.
+80/20 MSCI World y MSCI Emerging Markets IMI · 50/50 S&P 500 y oro · 95/5 MSCI World y bitcoin · 50/50 IBEX 35 y S&P 500 · siete grandes tecnológicas a partes iguales.
 
 ## Otros ganchos
 Café diario: 45 €/mes (1,50 € al día) · mismo producto con otro año de inicio · tres dosis: 50, 250 y 500 €/mes.

@@ -2,11 +2,11 @@
   "account": "¿Y si hubiera?",
   "series": "La línea del dinero",
   "asset": "emergentes",
-  "assetName": "Emergentes",
+  "assetName": "MSCI Emerging Markets IMI",
   "monthlyContribution": 250,
   "startYear": 2015,
   "currency": "EUR",
-  "hook": "¿Y si hubieras invertido 250 €/mes en mercados emergentes desde 2015?",
+  "hook": "¿Y si hubieras invertido 250 €/mes en el MSCI Emerging Markets IMI desde 2015?",
   "events": [
     {
       "date": "2020-03",

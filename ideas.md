@@ -9,7 +9,6 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | Vídeo | Producto | Familia |
 |---|---|---|
 | v16-tesla-2012 | Tesla | tecnológica |
-| v09-dax-2010 | DAX | índice |
 | v18-amazon-2010 | Amazon | tecnológica |
 | v08-sp500-msciworld-2012 | 50/50 S&P 500 + MSCI World | combinación |
 | v17-meta-2014 | Meta (Facebook) | tecnológica |

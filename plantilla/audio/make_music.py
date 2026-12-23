@@ -34,12 +34,11 @@ def pad(notes,d,cut):
             out[:,k%2]+=saw
     out=filt(out,cut)/len(notes)/3
     return out*(np.minimum(t/.02,1)*np.minimum((d-t)/.08,1))[:,None]
-def bell(m,d=.9):
-    # campana de megafonía FM suave
+def bell(m,d=1.0):
+    # campana suave de megafonía: tono redondo, ataque blando y sin brillo metálico
     t=tt(d); f=hz(m)
-    mod=np.sin(2*np.pi*f*3.5*t)*1.6*np.exp(-t/.09)
-    x=np.sin(2*np.pi*f*t+mod)+.35*np.sin(2*np.pi*2*f*t)*np.exp(-t/.2)
-    return x*env(t,.003,d/3.2)
+    x=np.sin(2*np.pi*f*t+.35*np.sin(2*np.pi*2*f*t)*np.exp(-t/.12))
+    return filt(x*np.minimum(t/.012,1)*np.exp(-t/.26)*np.minimum((d-t)/.05,1),1800)
 def cowbell(m,d=.28):
     t=tt(d); f=hz(m)
     x=np.sign(np.sin(2*np.pi*f*t))+np.sign(np.sin(2*np.pi*f*1.48*t))
@@ -70,18 +69,21 @@ for bar in range(int(np.ceil(DUR/BAR-1e-6))):
         for k in range(16): add(drums,clap(),at(k/4),.08+.02*k)
         t=tt(BAR); add(music,filt(rng.standard_normal(len(t)),500,"high")*(t/BAR)**2,t0,.2)
 music*=duck[:,None]
-# ding-dong de cada estación (grave y oscuro si es crisis). La campana suena SOLO aquí: ni en la salida ni durante el
-# primer año (por eso [1:]), ni fuera de las estaciones
-for s in T["stations"][1:]:
-    if s["t"]<arrive-.2:
-        a,b=(75,72) if s["crisis"] else (89,85)
-        add(hooks,bell(a),s["t"],.25,-.2); add(hooks,bell(b),s["t"]+.18,.23,.2)
 # llegada: impacto + acorde, sin campanas
 t=tt(1.4); add(drums,np.tanh(2*np.sin(2*np.pi*np.cumsum(38+70*np.exp(-t/.08))/SR))*env(t,.001,.45),arrive,.8)
 add(drums,filt(rng.standard_normal(len(t)),4000,"high")*env(t,.002,.35),arrive,.16)
 add(music,pad([65,68,72,77],1.2,4500),arrive,.4)
 for d,g in ((.3,.22),(.6,.09)):  # eco en la melodía
     k=int(d*SR); hooks[k:]+=hooks[:-k,::-1].copy()*g
+# ding-dong al llegar a una estación (más grave si es crisis). Suena SOLO aquí: nunca en la salida, en el primer año ni
+# fuera de las estaciones. Como mucho MAX_DINGS por vídeo: si hay más estaciones, suena una de cada `step`.
+# Va después del eco para que cada toque se oiga una sola vez.
+MAX_DINGS=6
+stops=[s for s in T["stations"][1:] if s["t"]<arrive-.2]
+step=max(1,int(np.ceil(len(stops)/MAX_DINGS)))
+for s in stops[step-1::step]:
+    a,b=(72,68) if s["crisis"] else (77,73)
+    add(hooks,bell(a),s["t"],.2,-.15); add(hooks,bell(b),s["t"]+.18,.18,.15)
 # crisis: la base se oscurece
 times=np.arange(N)/SR; idx=np.clip((times/T["secPerMonth"]).astype(int),0,len(T["months"])-1)
 cr=np.array([m["crisis"] for m in T["months"]],float)[idx]*(times<arrive)

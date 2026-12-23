@@ -2,7 +2,7 @@ import React from 'react';
 import {C, Props, eur, trainPos} from './types';
 
 // De TOP a la leyenda, todo queda dentro de SAFE (ver types.ts)
-const X0 = 70, X1 = 850, TOP = 670, BOT = 1130;
+const X0 = 70, X1 = 850, TOP = 670, BOT = 1320;
 
 // La línea del dinero: solo dibuja lo ya recorrido; ambas escalas crecen con los datos vistos
 export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, secPerMonth, t}) => {

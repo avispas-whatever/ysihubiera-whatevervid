@@ -56,7 +56,7 @@ export const Ticket: React.FC<Props & {t: number}> = ({config, t}) => {
   if (t < 2.8 || t > 4.6) return null;
   const s = pop(t, 2.8);
   return (
-    <div style={box(710, {background: C.violet, color: C.bg, borderRadius: 26, padding: '34px 44px', transform: `scale(${1.8 - 0.8 * s}) rotate(-4deg)`,
+    <div style={box(800, {background: C.violet, color: C.bg, borderRadius: 26, padding: '34px 44px', transform: `scale(${1.8 - 0.8 * s}) rotate(-4deg)`,
       opacity: Math.min(1, s, (4.6 - t) / 0.2), boxShadow: '0 30px 80px #000a', border: `5px dashed ${C.bg}`})}>
       <div style={{fontSize: 40, fontWeight: 800}}>APORTACIÓN MENSUAL</div>
       <div style={{fontSize: 150, fontWeight: 900, lineHeight: 1.1}}>{eur(config.monthlyContribution)}</div>
@@ -84,7 +84,7 @@ export const Destination: React.FC<Props & {t: number}> = ({result, arrive, last
   if (t < arrive) return null;
   const s = pop(t, arrive);
   return (
-    <div style={box(450, {background: C.lime, color: C.bg, borderRadius: 30, padding: '30px 30px 36px', textAlign: 'center', transform: `scale(${0.6 + 0.4 * s})`, boxShadow: `0 0 90px ${C.lime}77`})}>
+    <div style={box(540, {background: C.lime, color: C.bg, borderRadius: 30, padding: '30px 30px 36px', textAlign: 'center', transform: `scale(${0.6 + 0.4 * s})`, boxShadow: `0 0 90px ${C.lime}77`})}>
       <div style={{fontSize: 40, fontWeight: 900, borderBottom: `6px solid ${C.bg}`, paddingBottom: 18}}>ESTACIÓN DESTINO · HOY</div>
       <div style={{fontSize: Math.min(154, 1350 / eur(result.value).length), fontWeight: 900, letterSpacing: -6, lineHeight: 1.25}}>{eur(result.value)}</div>
       <div style={{fontSize: eur(result.value).length > 9 ? 30 : 35, fontWeight: 800, whiteSpace: 'nowrap'}}>Aportado {eur(result.paid)} · Ganancia {result.gain >= 0 ? '+' : '−'}{eur(Math.abs(result.gain))}</div>
@@ -97,7 +97,7 @@ export const Cta: React.FC<Props & {t: number}> = ({config, arrive, t}) => {
   if (t < arrive + 2) return null;
   const s = pop(t, arrive + 2);
   return (
-    <div style={box(925, {background: C.bg, border: `5px solid ${C.violet}`, borderRadius: 24, padding: 26, fontSize: 48, lineHeight: 1.2, fontWeight: 900, textAlign: 'center', transform: `translateY(${(1 - s) * 60}px)`, opacity: Math.min(1, s)})}>
+    <div style={box(1030, {background: C.bg, border: `5px solid ${C.violet}`, borderRadius: 24, padding: 26, fontSize: 48, lineHeight: 1.2, fontWeight: 900, textAlign: 'center', transform: `translateY(${(1 - s) * 60}px)`, opacity: Math.min(1, s)})}>
       {config.cta}
     </div>
   );

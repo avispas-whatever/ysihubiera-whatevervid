@@ -6,9 +6,10 @@ export type Props = {
   months: Month[]; stations: Station[]; secPerMonth: number; arrive: number; duration: number; coverStart: number; coverMs: number;
   result: {value: number; paid: number; gain: number}; lastDate: string; audio: string;
 };
-// Zona segura de Reels en 1080×1920, según Meta: 14 % arriba, 35 % abajo y 6 % a los lados.
-// Todo texto y toda la gráfica van dentro; fuera, solo fondo.
-export const SAFE = {top: 270, bottom: 1248, left: 65, right: 1015};
+// Zona segura en 1080×1920 para Instagram y TikTok. Abajo se dejan libres 480 px (25 %): las medidas publicadas para
+// publicaciones normales dan 280-420 px en Instagram y 320 en TikTok. El 35 % (y 1248) de Meta es para anuncios, que llevan botón.
+// Todo texto y toda la gráfica van dentro; por debajo de y 840, además, nada de texto más allá de x 900 (botones de TikTok).
+export const SAFE = {top: 270, bottom: 1440, left: 65, right: 1015};
 export const C = {bg: '#07111F', lime: '#C6FF4A', violet: '#A78BFA', red: '#FF4D5E', white: '#FFFFFF'};
 // Posición del tren en meses; arranca con ventaja y a los 1,6 s queda clavada al compás
 export const trainPos = (t: number, spm: number, last: number) => Math.min(last, t / spm + 0.6 * Math.max(0, 1 - t / 1.6));

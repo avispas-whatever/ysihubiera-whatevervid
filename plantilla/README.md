@@ -24,7 +24,7 @@ Activo nuevo: añade su color y su dibujo en `src/coverArt.tsx`. Dibujos genéri
 
 ## Carpetas
 - `src/` motor visual (Chart = línea y estaciones; Overlays = pregunta, billete, contador, panel, CTA)
-- `src/types.ts` incluye `SAFE`, la zona que la interfaz de Instagram no tapa (y 270–1248): no coloques nada fuera
+- `src/types.ts` incluye `SAFE`, la zona que la interfaz de Instagram y TikTok no tapa (y 270–1440): no coloques nada fuera. Hasta el 23-12-2026 acababa en y 1248, el margen de Meta para anuncios; Carles pidió aprovechar más la parte baja
   Comprobada también para TikTok el 22-12-2026: su columna de botones empieza hacia y 840 y ocupa unos 120-180 px a la derecha; por debajo de y 840 no pongas texto más allá de x 900
 - `data/` series mensuales · `videos/` configuraciones · `audio/` sintonía · `scripts/` cálculo, validación y render
 

@@ -15,6 +15,7 @@ Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y e
 Todos llevan la portada nueva (nombre y dibujo del activo) en el último medio segundo, elegida con `thumbnailOffset`; ver «Portada» en `plantilla/README.md`.
 Desde el 22-12-2026 todos llevan el audio con el tilín solo en las estaciones (nada durante el primer año). Los cuatro ya publicados conservan el audio anterior.
 Desde el 23-12-2026 todos llevan el diseño que aprovecha más la parte baja (zona segura hasta y 1440); ver `SAFE` en `plantilla/src/types.ts`. Los cuatro ya publicados conservan el anterior.
+Desde el 23-12-2026 (10:05) todos llevan el tilín suave, con 6 toques como máximo por vídeo; ver «Música» en `plantilla/README.md`.
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|

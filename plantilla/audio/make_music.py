@@ -75,15 +75,12 @@ add(drums,filt(rng.standard_normal(len(t)),4000,"high")*env(t,.002,.35),arrive,.
 add(music,pad([65,68,72,77],1.2,4500),arrive,.4)
 for d,g in ((.3,.22),(.6,.09)):  # eco en la melodía
     k=int(d*SR); hooks[k:]+=hooks[:-k,::-1].copy()*g
-# ding-dong al llegar a una estación (más grave si es crisis). Suena SOLO aquí: nunca en la salida, en el primer año ni
-# fuera de las estaciones. Como mucho MAX_DINGS por vídeo: si hay más estaciones, suena una de cada `step`.
-# Va después del eco para que cada toque se oiga una sola vez.
-MAX_DINGS=6
-stops=[s for s in T["stations"][1:] if s["t"]<arrive-.2]
-step=max(1,int(np.ceil(len(stops)/MAX_DINGS)))
-for s in stops[step-1::step]:
-    a,b=(72,68) if s["crisis"] else (77,73)
-    add(hooks,bell(a),s["t"],.2,-.15); add(hooks,bell(b),s["t"]+.18,.18,.15)
+# ding-dong al llegar a cada estación (más grave si es crisis). Suena SOLO aquí: nunca en la salida, en el primer año ni
+# fuera de las estaciones. Va después del eco para que cada toque se oiga una sola vez.
+for s in T["stations"][1:]:
+    if s["t"]<arrive-.2:
+        a,b=(72,68) if s["crisis"] else (77,73)
+        add(hooks,bell(a),s["t"],.2,-.15); add(hooks,bell(b),s["t"]+.18,.18,.15)
 # crisis: la base se oscurece
 times=np.arange(N)/SR; idx=np.clip((times/T["secPerMonth"]).astype(int),0,len(T["months"])-1)
 cr=np.array([m["crisis"] for m in T["months"]],float)[idx]*(times<arrive)

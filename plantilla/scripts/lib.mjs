@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 export const FPS = 30, BEAT = 60 / 130, BAR = 4 * BEAT; // 130 BPM
 export const COVER = 0.5; // segundos de portada al final
+// Mismo tiempo entre año y año en todos los vídeos, empiecen cuando empiecen: 3 tiempos musicales (1,38 s)
+export const SEC_PER_YEAR = 3 * BEAT;
 
 export function build(file) {
   const c = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -37,14 +39,12 @@ export function build(file) {
     peak = Math.max(peak, p.close);
     return { date: p.date, value: units * p.close, paid, crisis: p.close / peak - 1 < -(c.crisisDrop ?? 0.08) };
   });
-  // Cada año dura un número entero de tiempos musicales: los dings caen a compás
+  // La duración del vídeo sale del número de años; los dings caen a compás
   const last = months.length - 1;
-  const secPerYear = Math.max(2, Math.floor(19.2 / (last / 12) / BEAT)) * BEAT;
-  const secPerMonth = secPerYear / 12;
+  const secPerMonth = SEC_PER_YEAR / 12;
   const arrive = Math.ceil((last * secPerMonth) / BAR - 1e-6) * BAR;
   // Los últimos COVER segundos son la portada; coverMs es el fotograma que se elige como miniatura en Buffer
   const duration = Math.round((Math.max(20, arrive + 4.8) + COVER) * FPS) / FPS;
-  if (duration > 24) throw new Error('El vídeo superaría 24 s');
   const coverMs = Math.round((duration - COVER / 2) * 1000);
   const stations = months.map((m, i) => ({ i, year: +m.date.slice(0, 4), t: i * secPerMonth }))
     .filter(s => s.i % 12 === 0)

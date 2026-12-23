@@ -15,6 +15,9 @@ Remotion descarga su navegador la primera vez. Para usar otro: `REMOTION_BROWSER
 Copia un JSON de `videos/`, cambia `monthlyContribution`, `startYear`, `asset`, `assetName`, `hook` y `events`, y renderiza. No se tocan componentes.
 Activos: `sp500` (desde 2011), `msciworld` (desde 2010), `nasdaq100` (desde 2015).
 
+## Duración (norma)
+El tiempo entre año y año es siempre el mismo, 1,38 s (`SEC_PER_YEAR` en `scripts/lib.mjs`), empiece cuando empiece el vídeo. No hay límite de duración: desde 2015 dura unos 22 s y desde 2010, unos 29 s (norma de Carles, 23-12-2026; sustituye al límite de 20 a 24 s).
+
 ## Portada (norma)
 El último medio segundo de cada vídeo es la portada: nombre del activo en grande, su color y su dibujo, sin el resultado.
 Buffer no admite subir una imagen aparte, así que la miniatura es ese fotograma. Al programar, pon siempre en el vídeo
@@ -39,8 +42,7 @@ Hace falta una serie de rentabilidad total en EUR; impórtala con `scripts/impor
 
 ## Música
 `audio/make_music.py` genera la sintonía (130 BPM, phonk suave, motivo ding-dong) y la sincroniza con las estaciones.
-El ding-dong es suave y suena solo al llegar a una estación, nunca en la salida, en el primer año ni en la llegada final (norma de Carles, 22-12-2026).
-Suena 6 veces como máximo por vídeo (`MAX_DINGS`): si hay más estaciones, suena una de cada dos o de cada tres (norma de Carles, 23-12-2026).
+El ding-dong es suave y suena una vez al llegar a cada estación (cada año nuevo), nunca en la salida, en el primer año ni en la llegada final (normas de Carles, 22 y 23-12-2026).
 Para usar tu pista: guárdala en `public/audio/` y añade al JSON `"musicFile": "audio/mi-pista.mp3"`.
 Se normaliza a -14 LUFS. Una pista propia no llevará los dings ni los cambios en crisis.
 

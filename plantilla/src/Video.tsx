@@ -13,12 +13,10 @@ export const Video: React.FC<Props> = (p) => {
     .load().then((f) => { (document.fonts as any).add(f); setReady(true); }));
   useEffect(() => { if (ready) continueRender(handle); }, [ready, handle]);
   if (!p.months || !ready) return null;
-  const dim = t < 2.8 ? 0.75 : t >= p.arrive ? 0.22 : 1;
   return (
     <AbsoluteFill style={{background: C.bg, color: C.white, fontFamily: 'MontserratLocal, sans-serif'}}>
       <AbsoluteFill style={{background: `radial-gradient(circle at 100% 0%, ${C.violet}55, transparent 38%)`}} />
       <AbsoluteFill style={{backgroundImage: 'radial-gradient(#ffffff14 2px, transparent 2px)', backgroundSize: '44px 44px'}} />
-      <AbsoluteFill style={{opacity: dim}}><Chart {...p} t={t} /></AbsoluteFill>
       <Header {...p} />
       <ProductSign {...p} />
       <Hook {...p} t={t} />
@@ -26,6 +24,8 @@ export const Video: React.FC<Props> = (p) => {
       <Ticket {...p} t={t} />
       <Destination {...p} t={t} />
       <Cta {...p} t={t} />
+      {/* La gráfica va por encima de todo y siempre a plena luz: nada puede taparla */}
+      <Chart {...p} t={t} />
       {/* Portada: último medio segundo, de donde Instagram saca la miniatura */}
       {t >= p.coverStart - 1e-6 && <Cover {...p} />}
       {p.audio && <Audio src={staticFile(p.audio)} />}

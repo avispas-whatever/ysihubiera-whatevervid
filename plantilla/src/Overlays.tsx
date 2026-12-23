@@ -52,25 +52,26 @@ export const Hook: React.FC<Props & {t: number}> = ({config, t}) => {
   );
 };
 
+// Entre el gancho y el contador, en el mismo hueco: nunca encima de la gráfica
+const TICKET_END = 4.6;
 export const Ticket: React.FC<Props & {t: number}> = ({config, t}) => {
-  if (t < 2.8 || t > 4.6) return null;
+  if (t < 2.8 || t > TICKET_END) return null;
   const s = pop(t, 2.8);
   return (
-    <div style={box(800, {background: C.violet, color: C.bg, borderRadius: 26, padding: '34px 44px', transform: `scale(${1.8 - 0.8 * s}) rotate(-4deg)`,
-      opacity: Math.min(1, s, (4.6 - t) / 0.2), boxShadow: '0 30px 80px #000a', border: `5px dashed ${C.bg}`})}>
-      <div style={{fontSize: 40, fontWeight: 800}}>APORTACIÓN MENSUAL</div>
-      <div style={{fontSize: 150, fontWeight: 900, lineHeight: 1.1}}>{eur(config.monthlyContribution)}</div>
-      <div style={{fontSize: 50, fontWeight: 900}}>{config.assetName}</div>
+    <div style={box(384, {background: C.violet, color: C.bg, borderRadius: 26, padding: '18px 40px', transform: `scale(${0.7 + 0.3 * s}) rotate(-1.5deg)`,
+      opacity: Math.min(1, s, (TICKET_END - t) / 0.2), border: `5px dashed ${C.bg}`})}>
+      <div style={{fontSize: 42, lineHeight: 1.2, fontWeight: 800}}>APORTACIÓN MENSUAL</div>
+      <div style={{fontSize: 130, fontWeight: 900, lineHeight: 1.1}}>{eur(config.monthlyContribution)}</div>
     </div>
   );
 };
 
 export const Counter: React.FC<Props & {t: number}> = ({months, secPerMonth, t}) => {
-  if (t < 2.8) return null;
+  if (t < TICKET_END) return null;
   const i = Math.min(months.length - 1, Math.floor(trainPos(t, secPerMonth, months.length - 1) + 1e-6));
   const m = months[i];
   return (
-    <div style={box(366, {opacity: Math.min(1, (t - 2.8) / 0.25)})}>
+    <div style={box(366, {opacity: Math.min(1, (t - TICKET_END) / 0.25)})}>
       <div style={{display: 'flex', alignItems: 'baseline', gap: 24}}>
         <span style={{fontSize: 80, fontWeight: 900, color: m.crisis ? C.red : C.white}}>{m.date.slice(0, 4)}</span>
         <span style={{fontSize: 40, fontWeight: 800, opacity: 0.7}}>{MONTHS[+m.date.slice(5) - 1]}</span>
@@ -80,24 +81,27 @@ export const Counter: React.FC<Props & {t: number}> = ({months, secPerMonth, t})
   );
 };
 
+// Ocupa el hueco del contador, para que la línea completa se siga viendo debajo
 export const Destination: React.FC<Props & {t: number}> = ({result, arrive, lastDate, t}) => {
   if (t < arrive) return null;
-  const s = pop(t, arrive);
+  const s = pop(t, arrive), value = eur(result.value);
   return (
-    <div style={box(540, {background: C.lime, color: C.bg, borderRadius: 30, padding: '30px 30px 36px', textAlign: 'center', transform: `scale(${0.6 + 0.4 * s})`, boxShadow: `0 0 90px ${C.lime}77`})}>
-      <div style={{fontSize: 40, fontWeight: 900, borderBottom: `6px solid ${C.bg}`, paddingBottom: 18}}>ESTACIÓN DESTINO · HOY</div>
-      <div style={{fontSize: Math.min(154, 1350 / eur(result.value).length), fontWeight: 900, letterSpacing: -6, lineHeight: 1.25}}>{eur(result.value)}</div>
-      <div style={{fontSize: eur(result.value).length > 9 ? 30 : 35, fontWeight: 800, whiteSpace: 'nowrap'}}>Aportado {eur(result.paid)} · Ganancia {result.gain >= 0 ? '+' : '−'}{eur(Math.abs(result.gain))}</div>
-      <div style={{fontSize: 27, fontWeight: 700, marginTop: 14, opacity: 0.75}}>Último cierre mensual: {monthName(lastDate)}</div>
+    <div style={box(370, {background: C.lime, color: C.bg, borderRadius: 26, padding: '14px 26px 16px', textAlign: 'center', transform: `scale(${0.7 + 0.3 * s})`, boxShadow: `0 0 60px ${C.lime}66`})}>
+      <div style={{fontSize: 33, lineHeight: 1.2, fontWeight: 900}}>ESTACIÓN DESTINO · HOY</div>
+      <div style={{fontSize: Math.min(122, 1300 / value.length), fontWeight: 900, letterSpacing: -5, lineHeight: 1.1}}>{value}</div>
+      <div style={{fontSize: value.length > 9 ? 31 : 34, lineHeight: 1.2, fontWeight: 800, whiteSpace: 'nowrap'}}>Aportado {eur(result.paid)} · Ganancia {result.gain >= 0 ? '+' : '−'}{eur(Math.abs(result.gain))}</div>
+      <div style={{fontSize: 25, lineHeight: 1.2, fontWeight: 700, marginTop: 4, opacity: 0.75}}>Último cierre mensual: {monthName(lastDate)}</div>
     </div>
   );
 };
 
+// Debajo de la leyenda, en el sitio que deja la gráfica al encoger (ver BOTTOM_CTA en Chart.tsx)
 export const Cta: React.FC<Props & {t: number}> = ({config, arrive, t}) => {
   if (t < arrive + 2) return null;
   const s = pop(t, arrive + 2);
   return (
-    <div style={box(1030, {background: C.bg, border: `5px solid ${C.violet}`, borderRadius: 24, padding: 26, fontSize: 48, lineHeight: 1.2, fontWeight: 900, textAlign: 'center', transform: `translateY(${(1 - s) * 60}px)`, opacity: Math.min(1, s)})}>
+    <div style={box(1288, {height: 152, boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center', background: C.bg, border: `5px solid ${C.violet}`, borderRadius: 24, padding: '0 24px',
+      fontSize: 44, lineHeight: 1.2, fontWeight: 900, textAlign: 'center', transform: `translateY(${(1 - s) * 60}px)`, opacity: Math.min(1, s)})}>
       {config.cta}
     </div>
   );

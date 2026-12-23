@@ -1,11 +1,15 @@
 import React from 'react';
 import {C, Props, eur, trainPos} from './types';
 
-// De TOP a la leyenda, todo queda dentro de SAFE (ver types.ts)
-const X0 = 70, X1 = 850, TOP = 670, BOT = 1320;
+// De TOP a la leyenda, todo queda dentro de SAFE (ver types.ts). Nada se dibuja encima de la línea: los carteles de
+// eventos van bajo el eje y, cuando entra la pregunta final, la gráfica encoge para dejarle sitio debajo.
+const X0 = 70, X1 = 850, TOP = 670, BOTTOM = 1285, BOTTOM_CTA = 1115;
+const EVENT_SIZE = 28, EVENT_GAP = 12;
+const ease = (v: number) => { const c = Math.min(1, Math.max(0, v)); return c * c * (3 - 2 * c); };
 
 // La línea del dinero: solo dibuja lo ya recorrido; ambas escalas crecen con los datos vistos
-export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, secPerMonth, t}) => {
+export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, secPerMonth, arrive, t}) => {
+  const BOT = BOTTOM + (BOTTOM_CTA - BOTTOM) * ease((t - arrive - 1.8) / 0.5);
   const last = months.length - 1;
   const pos = trainPos(t, secPerMonth, last);
   const i = Math.floor(pos), f = pos - i;
@@ -25,14 +29,19 @@ export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, 
   const every = Math.ceil(shown.length / 7);
   const events = config.events.map((e) => ({...e, k: months.findIndex((m) => m.date === e.date)})).filter((e) => e.k >= 0 && e.k <= pos);
   const month = (pos % 1);
-  // Etiquetas de eventos: si dos se acercan en horizontal, la nueva sube poco a poco por encima de la anterior
-  const labels: {cx: number; ly: number; w: number}[] = [];
-  events.forEach((e, n) => {
-    const w = e.label.length * 24 + 40, py = y(months[e.k].value), prev = labels[n - 1];
-    const cx = Math.min(X1 - w / 2, Math.max(X0 + w / 2, x(e.k)));
-    const own = Math.min(BOT - 50, py + 90 + (n % 2) * 45);
-    const near = prev ? Math.min(1, Math.max(0, ((w + prev.w) / 2 + 50 - Math.abs(cx - prev.cx)) / 40)) : 0;
-    labels.push({cx, w, ly: prev ? own + (Math.min(own, prev.ly - 70) - own) * near : own});
+  // Carteles de eventos en una fila bajo los años. Al aparecer uno nuevo, los anteriores se apartan poco a poco a la izquierda
+  const labels = events.map((e) => {
+    const w = e.label.length * EVENT_SIZE * 0.72 + 28;
+    return {w, cx: Math.min(X1 - w / 2, Math.max(X0 + w / 2, x(e.k))), show: ease((pos - e.k) / 4)};
+  });
+  for (let n = labels.length - 2; n >= 0; n--) {
+    const next = labels[n + 1], limit = next.cx - (next.w + labels[n].w) / 2 - EVENT_GAP;
+    labels[n].cx += Math.min(0, limit - labels[n].cx) * next.show;
+  }
+  labels.forEach((l, n) => {
+    const prev = labels[n - 1];
+    const min = prev ? prev.cx + (prev.w + l.w) / 2 + EVENT_GAP : X0 + l.w / 2;
+    l.cx += Math.max(0, min - l.cx) * l.show;
   });
   return (
     <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
@@ -43,6 +52,24 @@ export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, 
       </defs>
       {[0.25, 0.5, 0.75].map((g) => <line key={g} x1={X0} x2={X1} y1={BOT - g * (BOT - TOP)} y2={BOT - g * (BOT - TOP)} stroke="#fff" strokeOpacity=".07" strokeWidth="2" />)}
       <path d={`${path(pts)} L${hx} ${BOT} L${X0} ${BOT}Z`} fill="url(#area)" />
+      {events.map((e, n) => {
+        const {cx, w, show} = labels[n], px = x(e.k), top = BOT + 58;
+        return (
+          <g key={e.date} opacity={show}>
+            <path d={`M${px} ${y(months[e.k].value)}V${BOT}`} stroke={C.red} strokeWidth="4" strokeDasharray="8 8" />
+            <rect x={cx - w / 2} y={top} width={w} height={46} rx="10" fill={C.red} />
+            <text x={cx} y={top + 33} textAnchor="middle" fill="#fff" fontSize={EVENT_SIZE} fontWeight="900">{e.label}</text>
+          </g>
+        );
+      })}
+      {/* billete mensual que sube al tren, por detrás de la línea */}
+      {pos < last && (
+        <g transform={`translate(${hx - 4} ${hy - 70 + month * 50})`} opacity={1 - month * 0.7}>
+          <rect x="-30" y="-17" width="60" height="34" rx="6" fill={C.violet} />
+          <line x1="12" x2="12" y1="-17" y2="17" stroke={C.bg} strokeWidth="3" strokeDasharray="4 4" />
+        </g>
+      )}
+      <circle cx={hx} cy={hy} r={44 + 6 * Math.sin(t * Math.PI * 5)} fill={now.crisis ? C.red : C.lime} opacity=".28" />
       <path d={path(paid)} fill="none" stroke={C.violet} strokeWidth="7" strokeDasharray="18 13" />
       <path d={path(pts)} fill="none" stroke={C.lime} strokeWidth="28" strokeOpacity=".16" strokeLinejoin="round" strokeLinecap="round" />
       {pts.slice(1).map((p, k) => (
@@ -57,34 +84,16 @@ export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, 
             {age > 0 && age < 0.6 && <circle cx={px} cy={py} r={22 + age * 90} fill="none" stroke={color} strokeWidth="5" opacity={1 - age / 0.6} />}
             <circle cx={px} cy={py} r="18" fill={s.crisis ? C.red : C.bg} stroke={s.crisis ? '#fff' : color} strokeWidth="7" />
             <line x1={px} x2={px} y1={BOT - 9} y2={BOT + 9} stroke={color} strokeWidth="5" />
-            {(n % every === 0) && <text x={Math.max(px, X0 + 32)} y={BOT + 46} textAnchor="middle" fill={s.crisis ? C.red : '#fff'} fontSize="30" fontWeight="800">{s.year}</text>}
+            {(n % every === 0) && <text x={Math.max(px, X0 + 32)} y={BOT + 44} textAnchor="middle" fill={s.crisis ? C.red : '#fff'} fontSize="30" fontWeight="800">{s.year}</text>}
           </g>
         );
       })}
-      {events.map((e, n) => {
-        const px = x(e.k), py = y(months[e.k].value), {cx, ly, w} = labels[n];
-        return (
-          <g key={e.date}>
-            <line x1={px} y1={py + 18} x2={cx} y2={ly - 28} stroke={C.red} strokeWidth="4" />
-            <rect x={cx - w / 2} y={ly - 30} width={w} height={60} rx="12" fill={C.red} />
-            <text x={cx} y={ly + 12} textAnchor="middle" fill="#fff" fontSize="34" fontWeight="900">{e.label}</text>
-          </g>
-        );
-      })}
-      {/* billete mensual que sube al tren */}
-      {pos < last && (
-        <g transform={`translate(${hx - 4} ${hy - 90 + month * 70})`} opacity={1 - month * 0.7}>
-          <rect x="-30" y="-17" width="60" height="34" rx="6" fill={C.violet} />
-          <line x1="12" x2="12" y1="-17" y2="17" stroke={C.bg} strokeWidth="3" strokeDasharray="4 4" />
-        </g>
-      )}
-      <circle cx={hx} cy={hy} r={44 + 6 * Math.sin(t * Math.PI * 5)} fill={now.crisis ? C.red : C.lime} opacity=".28" />
       <circle cx={hx} cy={hy} r="23" fill="#fff" stroke={now.crisis ? C.red : C.lime} strokeWidth="9" />
       <g fontSize="30" fontWeight="700">
-        <line x1={X0} x2={X0 + 54} y1={BOT + 90} y2={BOT + 90} stroke={C.lime} strokeWidth="10" />
-        <text x={X0 + 68} y={BOT + 101} fill="#fff">Tu cartera</text>
-        <line x1={350} x2={404} y1={BOT + 90} y2={BOT + 90} stroke={C.violet} strokeWidth="7" strokeDasharray="16 9" />
-        <text x={418} y={BOT + 101} fill="#fff">Aportado {eur(now.paid)}</text>
+        <line x1={X0} x2={X0 + 54} y1={BOT + 135} y2={BOT + 135} stroke={C.lime} strokeWidth="10" />
+        <text x={X0 + 68} y={BOT + 146} fill="#fff">Tu cartera</text>
+        <line x1={350} x2={404} y1={BOT + 135} y2={BOT + 135} stroke={C.violet} strokeWidth="7" strokeDasharray="16 9" />
+        <text x={418} y={BOT + 146} fill="#fff">Aportado {eur(now.paid)}</text>
       </g>
     </svg>
   );

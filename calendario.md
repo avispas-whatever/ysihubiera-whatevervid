@@ -18,6 +18,7 @@ Todos llevan la portada nueva (nombre y dibujo del activo) en el último medio s
 Desde el 22-12-2026 todos llevan el audio con el tilín solo en las estaciones (nada durante el primer año). Los cuatro publicados el 22-12-2026 conservan el audio anterior.
 Desde el 23-12-2026 todos llevan el diseño que aprovecha más la parte baja (zona segura hasta y 1440); ver `SAFE` en `plantilla/src/types.ts`. Los cuatro publicados el 22-12-2026 conservan el anterior.
 Desde el 23-12-2026 todos llevan el tilín suave y el mismo tiempo entre año y año (1,38 s), así que la duración depende del año de inicio: ver «Duración» y «Música» en `plantilla/README.md`.
+Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún momento: sello, panel final, avisos de caídas y pregunta van fuera de ella. Los ya publicados conservan el diseño anterior.
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|

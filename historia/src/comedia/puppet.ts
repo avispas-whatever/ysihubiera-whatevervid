@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {ball, box, cyl, mat, mesh, span} from './world';
 // Muñeco reutilizable: cada personaje histórico es una combinación de colores, pelo y sombrero.
 export type Look = {coat: string; trim: string; skin?: string; hair: string; hat: 'bonnet' | 'beanie' | 'none'; hatColor?: string; moustache?: boolean; longHair?: boolean; collar?: string};
-export type Pose = {x: number; z: number; y?: number; head: number; brow: number; mouth: number; hands: [THREE.Vector3, THREE.Vector3]; t: number; seed?: number};
+export type Pose = {x: number; z: number; y?: number; head: number; brow: number; mouth: number; hands: [THREE.Vector3, THREE.Vector3]; t: number; seed?: number; nod?: number; yaw?: number; blink?: boolean};
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 
 // La cara mira a -z (de espaldas a la cámara); head = 1 la gira hacia la cámara
@@ -33,16 +33,16 @@ export function puppet(scene: THREE.Object3D, k: Look) {
   if (k.hat === 'beanie') { mesh(ball(0.25), HAT, 0, 0.3, 0.02, head).scale.set(1.02, 0.95, 1.02); mesh(new THREE.TorusGeometry(0.235, 0.035, 10, 28), TRIM, 0, 0.33, 0.01, head).rotation.x = Math.PI / 2; }
   const arms = [-1, 1].map((s) => ({s, up: mesh(cyl(0.085, 0.1, 1), COAT, 0, 0, 0, scene), low: mesh(cyl(0.07, 0.085, 1), COAT, 0, 0, 0, scene), elbow: mesh(ball(0.09), COAT, 0, 0, 0, scene),
     hand: mesh(ball(0.078), SKIN, 0, 0, 0, scene), cuff: mesh(cyl(0.084, 0.084, 1), TRIM, 0, 0, 0, scene)}));
-  return (p: Pose) => {
+  return Object.assign((p: Pose) => {
     const y = (p.y ?? 0) + 0.012 * Math.sin(p.t * 2.4 + (p.seed ?? 0)) + 0.012 * p.mouth, fright = Math.max(0, p.brow), smug = Math.max(0, -p.brow);
     root.position.set(p.x, y, p.z); root.rotation.z = 0.02 * Math.sin(p.t * 1.3 + (p.seed ?? 0));
-    torso.rotation.y = -0.45 * p.head; head.rotation.set(0.1 * p.head, -Math.PI * 0.93 * p.head, 0.05 * Math.sin(p.t * 1.7 + (p.seed ?? 0)) + smug * 0.14 * p.head);
-    eyes.forEach((e) => e.scale.setScalar(1 + 0.4 * fright - 0.12 * smug));
+    torso.rotation.y = -0.45 * p.head; head.rotation.set(0.1 * p.head + (p.nod ?? 0), -Math.PI * 0.93 * p.head + (p.yaw ?? 0), 0.05 * Math.sin(p.t * 1.7 + (p.seed ?? 0)) + smug * 0.14 * p.head);
+    eyes.forEach((e) => e.scale.setScalar(1 + 0.4 * fright - 0.12 * smug)); if (p.blink && fright < 0.6 && (p.t + 1 + (p.seed ?? 0) * 0.9) % 3.1 < 0.13) eyes.forEach((e) => { e.scale.y *= 0.12; });
     brows.forEach((b, i) => { const s = i ? 1 : -1; b.position.y = 0.3 + 0.035 * fright + (i ? 0.045 : 0.01) * smug; b.rotation.z = Math.PI / 2 - s * (0.35 * fright + 0.12 * smug); });
     mouth.scale.set(0.8 + 0.3 * p.mouth + 0.4 * smug, 0.25 + p.mouth + 0.35 * fright, 0.5);
     for (const a of arms) {
       const hand = p.hands[a.s < 0 ? 0 : 1], sh = V(p.x + a.s * 0.34, 1.4 + y, p.z), mid = sh.clone().lerp(hand, 0.5).add(V(a.s * 0.08, -0.08, 0.04));
       span(a.up, sh, mid); span(a.low, mid, mid.clone().lerp(hand, 0.86)); a.elbow.position.copy(mid); a.hand.position.copy(hand); span(a.cuff, mid.clone().lerp(hand, 0.76), mid.clone().lerp(hand, 0.86));
     }
-  };
+  }, {root, head, torso});
 }

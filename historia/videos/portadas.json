@@ -1,5 +1,6 @@
 [
   {"id": "h05-titanic", "hook": "¿Y si el", "title": "Titanic", "sub": "no se hubiera estrellado?", "scene": "titanic"},
   {"id": "h06-colon", "hook": "¿Y si", "title": "Colón", "sub": "se hubiera dado la vuelta?", "scene": "colon"},
-  {"id": "h07-dinosaurios", "hook": "¿Y si los", "title": "dinosaurios", "sub": "no se hubieran extinguido?", "scene": "dinosaurios"}
+  {"id": "h07-dinosaurios", "hook": "¿Y si los", "title": "dinosaurios", "sub": "no se hubieran extinguido?", "scene": "dinosaurios"},
+  {"id": "h08-imperio-romano", "hook": "¿Y si", "title": "Roma", "sub": "nunca hubiera caído?", "scene": "roma"}
 ]

@@ -1,6 +1,6 @@
 # Guion: ¿Y si el Imperio romano nunca hubiera caído?
 
-Primera versión, 24-12-2026, pendiente de OK. Sin voz ni vídeo. Duración estimada: un minuto.
+Guion aprobado por Carles el 25-12-2026. Vídeo de 75 segundos.
 
 **🟠 Lo que pasó**
 1. Año 476. El emperador romano de Occidente es un chaval: tiene entre 10 y 15 años.
@@ -27,3 +27,4 @@ Consultadas el 24-12-2026.
 - La bola de vapor de Herón de Alejandría: [British Library](https://www.bl.uk/stories/blogs/posts/ancient-steam-engines) y [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/hero-of-alexandria/). Suele fecharse en el siglo I, aunque no es seguro cuándo vivió Herón; por eso el guion dice «unos cuatro siglos».
 - El guion dice «de Occidente» porque el Imperio de Oriente siguió en pie hasta 1453.
 - Todo lo demás es ficción exagerada a propósito y va marcado como «Imaginado».
+- Los decorados (Rávena, el faro, el taller y el aparato) son ilustración simplificada, no una reconstrucción. Los letreros en latín solo aparecen en lo imaginado, salvo «RAVENNA» en la puerta.

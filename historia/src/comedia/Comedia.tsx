@@ -7,6 +7,7 @@ import {buildWorld} from './world';
 import {buildShip} from './ship';
 import {MapView} from './MapView';
 import {buildDino} from './dino';
+import {buildRoma} from './roma';
 import {Sketch} from './Sketch';
 
 const YELLOW = '#FFD23F', INK = '#10131F';
@@ -73,6 +74,7 @@ const WORLDS: Record<NonNullable<Comedy['world']>, World> = {
     return (t) => { const who = speakerAt(ep, t); draw(t, stateAt(t, q, !!who), t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0, who); };
   },
   dino: (canvas, w, h, ep) => { const draw = buildDino(canvas, w, h); return (t) => draw(t, ep.cues); },
+  roma: (canvas, w, h, ep) => { const draw = buildRoma(canvas, w, h); return (t) => draw(t, ep.cues); },
   ship: (canvas, w, h, ep) => { const draw = buildShip(canvas, w, h); return (t) => draw(t, ep.cues, !!speakerAt(ep, t)); },
 };
 

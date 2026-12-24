@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import {dino} from '../comedia/dino';
+import {colosseum, ironElephant, person} from '../comedia/romaPiezas';
 
 // Escenas 3D de las portadas. Misma cámara, mismo mar y mismo sitio para el protagonista en todas;
 // cambian el cielo (que da el color de cada vídeo) y lo que se ve.
@@ -80,10 +81,11 @@ function carabela(cross = true) {
   return g;
 }
 
-export type Scene = 'titanic' | 'colon' | 'dinosaurios';
+export type Scene = 'titanic' | 'colon' | 'dinosaurios' | 'roma';
 const SKY: Record<Scene, {top: string; low: string; sea: string; sun: string; k: number; stars: boolean}> = {
   titanic: {top: '#0A1236', low: '#3A5FB0', sea: '#1D4F96', sun: '#C9DBFF', k: 2.4, stars: true},
   colon: {top: '#7A2F6B', low: '#FFB067', sea: '#1F8C9C', sun: '#FFE0B0', k: 3, stars: false},
+  roma: {top: '#6B1F3A', low: '#F6B26B', sea: '#C9A45E', sun: '#FFE3B8', k: 3, stars: false},
   dinosaurios: {top: '#0E5A6B', low: '#F7D774', sea: '#5E9A3C', sun: '#FFF0C8', k: 3, stars: false},
 };
 
@@ -103,6 +105,11 @@ export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: S
   if (id === 'titanic') {
     const s = titanic(); s.position.set(-1.2, 0, 0); s.rotation.y = -0.78; s.scale.setScalar(0.6); scene.add(s);
     const b = berg(); b.position.set(2.3, 0, 1.2); b.scale.setScalar(0.66); scene.add(b);
+  } else if (id === 'roma') {
+    const P = Math.PI, v = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z), boy = person(scene, {coat: '#F4EEE0', trim: '#7E3FA0', skin: '#F2C2A0', hair: '#8A4B22', hat: 'none', longHair: true}, ['laurel', 'toga']); boy.g.children[1].scale.setScalar(1.22);
+    boy({x: -1.3, z: 0, t: 0.6, turn: P + 0.3, size: 2, brow: -0.3, mouth: 0.25, tilt: 0.1, hands: [v(-0.42, 1.05, -0.3), v(0.58, 1.75, -0.4)]});
+    for (const [x, z, k] of [[2.9, -7, 1], [-7.4, -17, 1.1]]) { const b = ironElephant(scene); b.g.position.set(x, 0, z); b.g.rotation.y = P - x * 0.06; b.g.scale.setScalar(k); b(1.35 + x, 1, 0); }
+    const c = colosseum(scene, 9, 4, 2.6); c.position.set(11, -0.5, -40);
   } else if (id === 'dinosaurios') {
     const d = dino(scene, '#4F9A4B', '#D9D98A', '#2E6B45', 2.15); d({x: -1.1, z: 0, t: 0.6, head: 0, turn: Math.PI + 0.35, brow: 0.5, mouth: 0.75, hands: [new THREE.Vector3(-0.42, 1.3, -0.62), new THREE.Vector3(0.42, 1.3, -0.62)]});
     for (const [x, z, k, a, b] of [[4.2, -13, 1.9, '#C9723F', '#F0CF9A'], [-6.2, -17, 2, '#5A7FB8', '#C9DCEB']] as const) dino(scene, a, b, '#5A3A2A', k)({x, z, t: x, head: 0, turn: Math.PI - x * 0.08, brow: 0.3});

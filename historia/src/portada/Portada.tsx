@@ -12,6 +12,7 @@ const outline = (n: number) => ({WebkitTextStroke: `${n}px ${INK}`, paintOrder: 
 const ROUTE: Record<Scene, {d: string; tip: [number, number, number]}> = {
   titanic: {d: 'M300 1490C480 1500 560 1610 850 1600', tip: [895, 1598, -2]},
   colon: {d: 'M330 1610H680C850 1610 850 1490 680 1490H470', tip: [430, 1490, 180]},
+  roma: {d: 'M180 1620C420 1550 640 1550 850 1600', tip: [890, 1612, 14]},
   dinosaurios: {d: 'M180 1600C420 1530 640 1530 850 1580', tip: [890, 1592, 14]},
 };
 export const Portada: React.FC<Cover> = ({hook, title, sub, scene}) => {

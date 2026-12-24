@@ -35,6 +35,7 @@ Colón (`videos/h06-colon.json`) es el ejemplo. Escenarios en `WORLDS` (`src/com
 - `src/comedia/MapView.tsx`: mapas animados desde el campo `maps` del JSON (encuadre, rutas, lugares, medida y libro), sin tocar código. Mapa base en `land.json` (Natural Earth).
 - `audio/make_serious.py`: sin `crash` en `cues`, usa `night`, `land`, `take2`, `dodge` y `punch`.
 - Cámara libre por planos: `stage.ts` (`view`) y la lista `shotAt` de `dino.ts`, donde cada plano tiene nombre, inicio, posición y punto de mira. Es el modelo para los vídeos nuevos.
+- Muchos escenarios en un vídeo: `roma.ts` (lista `SHOTS` con decorado, cielo, luz y cámara de cada plano) y `romaPiezas.ts` (personas con accesorios, vapor, tren, Coliseo, águila, globo terráqueo, multitudes).
 - Voz: Luca (ElevenLabs, `tPj27q4aRdkqwcZ2tKGY`, `eleven_v4`), una sola toma. `narration.clips` se corta por los silencios.
 
 ## Portadas

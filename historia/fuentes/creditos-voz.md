@@ -6,5 +6,6 @@ Carles quiere un aviso cada 25 %: al pasar de 10.000, 20.000 y 30.000, y al lleg
 | Fecha | Voz | Coste | Total gastado |
 |---|---|---|---|
 | 24-12-2026, 23:47 | Todo lo anterior, con Colón y los dinosaurios | | 1.612 |
+| 25-12-2026 | Imperio romano (`h08`) | 568 | 2.180 |
 
 Avisos dados: ninguno.

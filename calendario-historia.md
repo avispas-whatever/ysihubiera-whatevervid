@@ -4,7 +4,7 @@ Horas peninsulares (Europe/Madrid). Mínimo una publicación al día, a las 19:0
 
 Un vídeo solo se programa cuando Carles lo ha dado por bueno. El calendario del canal Inversión está en `calendario.md`.
 
-Marca de contenido generado con IA: solo en Instagram, que la exige con voz realista de IA. En YouTube, no.
+Marca de contenido generado con IA: no se pone en ninguna red, por decisión de Carles del 24-12-2026. El Titanic se publicó en Instagram con ella, antes de esa decisión.
 
 ## Publicados
 | Vídeo | Red | Fecha y hora | Enlace |

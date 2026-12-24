@@ -10,11 +10,8 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|
-| v16-tesla-2012 | Tesla | tecnológica |
-| v18-amazon-2010 | Amazon | tecnológica |
 | v08-sp500-msciworld-2012 | 50/50 S&P 500 + MSCI World | combinación |
 | v17-meta-2014 | Meta (Facebook) | tecnológica |
-| v10-smallcaps-2014 | MSCI World Small Cap | índice |
 | v19-microsoft-2010 | Microsoft | tecnológica |
 | v11-acwi-2014 | MSCI ACWI | índice |
 | v20-alphabet-2010 | Google (Alphabet) | tecnológica |
@@ -25,12 +22,16 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Publicación | Sale | A | B |
 |---|---|---|---|
 | MSCI Emerging Markets IMI | 24-12-2026, 20:00 | Tesla | Amazon |
-| S&P 500 desde 2011 | 25-12-2026, 11:00 | 50/50 S&P 500 + MSCI World | MSCI World Small Cap |
-| Nvidia | 25-12-2026, 20:00 | Meta (Facebook) | Google |
+| S&P 500 desde 2011 | 28-12-2026, 11:00 | 50/50 S&P 500 + MSCI World | MSCI World Small Cap |
+| Nvidia | 25-12-2026, 11:00 | Meta (Facebook) | Google |
+| S&P 500 desde 2007 | 25-12-2026, 20:00 | Google | Amazon |
 | IBEX 35 | 26-12-2026, 11:00 | Amazon | Microsoft |
 | MSCI Japan IMI | 26-12-2026, 20:00 | MSCI ACWI | MSCI World Small Cap |
 | Apple | 27-12-2026, 11:00 | Microsoft | Google |
 | DAX | 27-12-2026, 20:00 | Tesla | Meta (Facebook) |
+| Tesla | 28-12-2026, 20:00 | MSCI ACWI | Microsoft |
+| MSCI World Small Cap | 29-12-2026, 11:00 | MSCI ACWI | 50/50 S&P 500 + MSCI World |
+| Amazon | 29-12-2026, 20:00 | Google | Meta (Facebook) |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |

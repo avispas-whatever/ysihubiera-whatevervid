@@ -41,22 +41,29 @@ def section(a, b, chords, bright, pulse, g=1.):
 def clock(a, b, step, g=.3):
     for k in range(int((b - a) / step)): add(hits, tick(2600 if k % 2 else 3400), a + k * step, g, .2 * (-1) ** k)
 def bell(m, at, g): add(hits, pluck(m, 1.6), at, g); add(hits, pluck(m + 12, 1.2), at, g * .4)
-section(0, 3.2, DARK, False, False); section(3.2, Q["ugh"], DARK, False, True); clock(3.2, Q["ugh"], .5)
-for d in (0, .3, .6): bell(76, Q.get("sight", 3.4) + d, .3)                              # tres toques de campana del vigía
-clock(Q["ugh"], Q["panic"], .5, .5); clock(Q["panic"], Q["crash"], .25, .5)
-section(Q["panic"], Q["crash"], DARK[3:], False, True)
-section(Q["black"] + .6, Q["rewind"], DARK, False, False, .55)           # las víctimas: sin percusión
+if "crash" in Q:
+    section(0, 3.2, DARK, False, False); section(3.2, Q["ugh"], DARK, False, True); clock(3.2, Q["ugh"], .5)
+    for d in (0, .3, .6): bell(76, Q.get("sight", 3.4) + d, .3)                              # tres toques de campana del vigía
+    clock(Q["ugh"], Q["panic"], .5, .5); clock(Q["panic"], Q["crash"], .25, .5)
+    section(Q["panic"], Q["crash"], DARK[3:], False, True)
+    section(Q["black"] + .6, Q["rewind"], DARK, False, False, .55)           # las víctimas: sin percusión
+else:                                                                    # sin choque: tensión hasta "night" y campana al ver tierra
+    section(0, 3.2, DARK, False, False); section(3.2, Q["night"], DARK, False, True); clock(Q["protest"], Q["night"], .5)
+    section(Q["night"], Q["land"], DARK, False, False, .8); section(Q["land"], Q["rewind"], OPEN, True, False)
+    for d in (0, .3, .6): bell(76, Q["land"] + d, .3)
 section(Q["take2"], Q["dodge"], OPEN, True, False); section(Q["dodge"], Q["punch"], OPEN, True, True)
 for k, m in enumerate((60, 64, 67)): add(hits, pluck(m + 12), Q["punch"] + 3 + k * .09, .3)   # remate: tres notas y silencio
 section(Q["punch"] + 3.6, E["duration"], OPEN, True, True, .9)
-t = tt(3.2)
-boom = np.tanh(3 * np.sin(2 * np.pi * np.cumsum(30 + 60 * np.exp(-t / .12)) / SR)) * np.exp(-t / .8)
-crack = filt(rng.standard_normal(len(t)), [300, 3800], "band") * np.exp(-t / .35)
-add(hits, boom * np.minimum((3.2 - t) / .3, 1), Q["crash"], .95); add(hits, crack, Q["crash"], .4)
-t = tt(1.8); add(hits, filt(rng.standard_normal(len(t)), [250, 1300], "band") * np.sin(np.pi * t / 1.8) ** 2, Q["dodge"] + 1, .4, .5)   # el iceberg pasa
+if "crash" in Q:
+    t = tt(3.2)
+    boom = np.tanh(3 * np.sin(2 * np.pi * np.cumsum(30 + 60 * np.exp(-t / .12)) / SR)) * np.exp(-t / .8)
+    crack = filt(rng.standard_normal(len(t)), [300, 3800], "band") * np.exp(-t / .35)
+    add(hits, boom * np.minimum((3.2 - t) / .3, 1), Q["crash"], .95); add(hits, crack, Q["crash"], .4)
+    t = tt(1.8); add(hits, filt(rng.standard_normal(len(t)), [250, 1300], "band") * np.sin(np.pi * t / 1.8) ** 2, Q["dodge"] + 1, .4, .5)   # el iceberg pasa
+if "vanish" in Q: t = tt(.5); add(hits, np.sin(2 * np.pi * np.cumsum(500 + 1500 * t) / SR) * np.exp(-t / .1), Q["vanish"], .4)   # la tortilla desaparece
 # rebobinado: el tramo anterior al revés y acelerado, con subida
-d = Q["take2"] - Q["rewind"]; n = int(d * SR); i0 = int(Q["rewind"] * SR)
-src = (bed + hits)[int((Q["crash"] - 6) * SR):int(Q["crash"] * SR)][::-1]
+end = Q.get("crash", Q["rewind"]); d = Q["take2"] - Q["rewind"]; n = int(d * SR); i0 = int(Q["rewind"] * SR)
+src = (bed + hits)[int((end - 6) * SR):int(end * SR)][::-1]
 pos = np.linspace(0, 1, n) ** 1.6 * (len(src) - 1); rev = src[pos.astype(int)]
 rise = filt(rng.standard_normal(n), 900, "high") * np.linspace(0, 1, n) ** 2.5
 env = np.minimum(1, np.minimum(np.arange(n) / 2400, (n - np.arange(n)) / 1200))[:, None]

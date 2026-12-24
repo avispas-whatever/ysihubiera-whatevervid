@@ -1,6 +1,6 @@
 # Calendario
 
-Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en Instagram y en TikTok (@ysihubiera.invertido en las dos). TikTok está conectado en Buffer desde el 22-12-2026.
+Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en Instagram y en TikTok (@ysihubiera.invertido en las dos). TikTok está conectado en Buffer desde el 22-12-2026 y YouTube desde el 24-12-2026 (ver «YouTube» al final).
 
 ## Publicados
 | Vídeo | Producto | Red | Fecha y hora | Enlace | Diseño |
@@ -31,3 +31,26 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v12-japon-2012 | MSCI Japan IMI | 26-12-2026, 20:00 |
 | v15-apple-2010 | Apple | 27-12-2026, 11:00 |
 | v09-dax-2010 | DAX | 27-12-2026, 20:00 |
+
+## YouTube
+Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A
+
+Plan (24-12-2026): los mismos vídeos y en el mismo orden que en Instagram, tres al día (11:00, 15:00 y 20:00) hasta alcanzarlo, y después a la vez en las tres redes, a las 11:00 y a las 20:00.
+Límite: Buffer publica 1 Short cada 24 horas por canal en el plan gratis y 3 en uno de pago. Con 3 al día desde el 25-12-2026 se igualarían el 29-12-2026 a las 20:00; con 1 al día no se igualan nunca. Mientras dure el límite, sale uno al día a las 20:00.
+Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Studio.
+
+| Orden | Vídeo | Producto | Fecha y hora | Estado |
+|---|---|---|---|---|
+| 1 | v01-sp500-2015 | S&P 500 | 24-12-2026, 23:31 | https://www.youtube.com/watch?v=Mb1gZAf4NTQ |
+| 2 | v03-msciworld-2010 | MSCI World | 25-12-2026, 20:00 | programado |
+| 3 | v07-bitcoin-2015 | Bitcoin | 26-12-2026, 20:00 | programado |
+| 4 | v06-oro-2011 | Oro | 27-12-2026, 20:00 | programado |
+| 5 | v04-nasdaq-2015 | Nasdaq-100 | 28-12-2026, 20:00 | programado |
+| 6 | v05-emergentes-2015 | MSCI Emerging Markets IMI | 29-12-2026, 20:00 | programado |
+| 7 | v13-nvidia-2015 | Nvidia | 30-12-2026, 20:00 | programado |
+| 8 | v21-sp500-2007 | S&P 500 desde 2007 | 31-12-2026, 20:00 | programado |
+| 9 | v14-ibex35-2014 | IBEX 35 | 01-01-2027, 20:00 | programado |
+| 10 | v12-japon-2012 | MSCI Japan IMI | 02-01-2027, 20:00 | programado |
+| 11 | v15-apple-2010 | Apple | 03-01-2027, 20:00 | programado |
+| 12 | v09-dax-2010 | DAX | sin fecha | pendiente de hueco en la cola |
+| 13 | v02-sp500-2011 | S&P 500 desde 2011 | sin fecha | pendiente de hueco en la cola |

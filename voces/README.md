@@ -1,6 +1,27 @@
 # Voces
 
-Voces gratuitas en español para los vídeos de historia. **Los vídeos de inversión van sin voz.**
+Voces en español para los vídeos de historia. **Los vídeos de inversión van sin voz.**
+
+## Vía principal: ElevenLabs
+
+Carles tiene el plan Starter, que permite uso comercial, y el conector de ElevenLabs activo. No hace falta ninguna clave.
+
+| Voz | `voice_id` | Acento |
+| --- | --- | --- |
+| Luca | `tPj27q4aRdkqwcZ2tKGY` | español peninsular |
+| Marto | `ojGau167OE7nUATM1xDa` | español de México |
+
+1. Cierra antes el guion: cada generación gasta créditos (un párrafo de 14 s costó 115).
+2. Llama a `creative_generate_speech` con `model_id: eleven_v4`, el `voice_id` y **`generations_count: 1`**
+   (por defecto hace 2 tomas y cobra las dos). Con `estimate_only: true` da el coste sin generar.
+3. Consulta `creative_get_flow_run_status` con el `flow_id` y los `session_ids` hasta que termine. No repitas la
+   generación para reintentar: se cobra otra vez. El resultado trae los tiempos de cada palabra, útiles para los subtítulos.
+4. Descarga con `fallback_download_url` (storage.googleapis.com). `elevenlabsusercontent.com` está bloqueado en el entorno.
+5. Guarda el audio en `/mnt/project-files/voces/elevenlabs/` para reutilizarlo sin volver a pagar.
+
+## Alternativa gratuita
+
+A Carles las voces gratuitas que oyó le sonaron robóticas. Quedan como reserva.
 
 Los modelos no se suben al repositorio: se reinstalan en cada espacio de trabajo con
 `bash voces/instalar.sh qwen` (o `kokoro`, `chatterbox`, o varios a la vez).
@@ -14,7 +35,7 @@ Qwen y Chatterbox necesitan que el entorno permita `huggingface.co` y `us.aws.cd
 
 Las tres licencias permiten uso comercial. Chatterbox añade una marca de agua inaudible; no se quita.
 
-## Uso
+### Uso
 
 ```bash
 V=~/.voces
@@ -30,17 +51,7 @@ $V/kokoro/venv/bin/python voces/kokoro.py --guion guion.json --salida carpeta/
 - Kokoro: `[{"id": "01", "voz": "em_alex", "velocidad": 1.1, "texto": "..."}]`. Voces: `em_alex`, `em_santa`, `ef_dora`.
 - Chatterbox: `[{"id": "01", "texto": "...", "expresividad": 0.7, "semilla": 1}]`.
 
-## ElevenLabs (de pago)
-
-`voces/elevenlabs.py` necesita el plan Starter o superior: el gratis no permite uso comercial ni usar por API las voces
-de su biblioteca. La clave es un secreto de red del entorno y el programa nunca la ve. Pendiente de probar con una clave real.
-
-```bash
-python3 voces/elevenlabs.py --voces
-python3 voces/elevenlabs.py --voz VOICE_ID --guion guion.json --salida carpeta/
-```
-
-## Avisos
+### Avisos
 
 - **Comprueba siempre las frases cortas** con una transcripción automática. En la prueba, Chatterbox añadió palabras
   o pronunció mal en 2 de 3 intentos de «Mierda, me voy a chocar.». Se arregla cambiando la semilla.

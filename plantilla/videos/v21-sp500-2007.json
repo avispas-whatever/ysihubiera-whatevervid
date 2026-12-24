@@ -1,0 +1,25 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "sp500-spy",
+  "assetName": "S&P 500",
+  "monthlyContribution": 250,
+  "startYear": 2007,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en el S&P 500 desde 2007, justo antes de la crisis?",
+  "events": [
+    {
+      "date": "2008-10",
+      "label": "CRISIS 2008"
+    },
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    },
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

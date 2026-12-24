@@ -18,6 +18,8 @@ const tower = (x: number, w: number, h: number, c: string) => (
     {Array.from({length: Math.floor((h - 40) / 62)}, (_, k) => <path key={k} d={`M${x + 24} ${230 - h + 46 + k * 62}H${x + w - 24}`} stroke={K} strokeWidth="18" strokeDasharray="20 14" />)}</g>
 );
 
+const skyline = <g>{[[-240, 104, 270, '#FF7A85'], [-122, 112, 400, '#fff'], [4, 104, 320, '#FF7A85'], [122, 118, 460, '#fff']].map(([x, w, h, c]) => tower(x as number, w as number, h as number, c as string))}</g>;
+
 export const ART: Record<string, {tint: string; art: React.ReactNode}> = {
   bitcoin: {tint: '#F7A83B', art: <g><circle r="250" fill="#F7A83B" /><circle r="205" fill="none" stroke={K} strokeWidth="14" />
     <path d="M-62 -110V110M-62 -110H22a52 52 0 0 1 0 105H-62M-62 -5H36a57 57 0 0 1 0 115H-62M-28 -150V-110M22 -150V-110M-28 110V150M22 110V150" fill="none" stroke={K} strokeWidth="36" strokeLinejoin="round" /></g>},
@@ -27,7 +29,8 @@ export const ART: Record<string, {tint: string; art: React.ReactNode}> = {
   apple: {tint: '#E4E9F2', art: <g><rect x="-135" y="-245" width="270" height="490" rx="48" fill="#E4E9F2" /><rect x="-109" y="-219" width="218" height="438" rx="26" fill={K} />
     <rect x="-38" y="-200" width="76" height="22" rx="11" fill="#E4E9F2" />{[0, 1, 2, 3, 4, 5, 6, 7, 8].map((k) => <rect key={k} x={-83 + (k % 3) * 60} y={-140 + Math.floor(k / 3) * 66} width="46" height="46" rx="12" fill={[C.lime, C.violet, '#6CC5FF', '#F7A83B', '#FF7A85', '#FFD34D', '#6CC5FF', C.lime, C.violet][k]} />)}
     <path d="M-45 192H45" stroke="#E4E9F2" strokeWidth="10" strokeLinecap="round" /></g>},
-  sp500: {tint: '#FF7A85', art: <g>{[[-240, 104, 270, '#FF7A85'], [-122, 112, 400, '#fff'], [4, 104, 320, '#FF7A85'], [122, 118, 460, '#fff']].map(([x, w, h, c]) => tower(x as number, w as number, h as number, c as string))}</g>},
+  sp500: {tint: '#FF7A85', art: skyline},
+  'sp500-spy': {tint: '#FF7A85', art: skyline},
   nasdaq100: {tint: '#5FE3E0', art: <g><rect x="-245" y="-200" width="490" height="330" rx="34" fill="#5FE3E0" /><rect x="-215" y="-170" width="430" height="270" rx="14" fill={K} />
     <path d="M-150 -100L-80 -35L-150 30M-40 36H70" fill="none" stroke="#5FE3E0" strokeWidth="30" strokeLinecap="round" strokeLinejoin="round" /><path d="M0 130V215M-110 215H110" stroke="#5FE3E0" strokeWidth="34" strokeLinecap="round" /></g>},
   msciworld: {tint: '#6CC5FF', art: globe('#6CC5FF')},

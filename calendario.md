@@ -31,3 +31,4 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v12-japon-2012 | MSCI Japan IMI | 26-12-2026, 20:00 |
 | v15-apple-2010 | Apple | 27-12-2026, 11:00 |
 | v09-dax-2010 | DAX | 27-12-2026, 20:00 |
+| v21-sp500-2007 | S&P 500 (desde 2007) | 28-12-2026, 11:00 |

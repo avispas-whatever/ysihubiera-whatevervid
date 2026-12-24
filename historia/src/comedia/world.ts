@@ -58,7 +58,8 @@ function bridge(scene: THREE.Scene) {
   return {wheel, needles, mug};
 }
 
-function captain(scene: THREE.Scene) {
+function captain(scene: THREE.Scene, officer: boolean) {
+  const HAIR = officer ? mat('#4A2C1A', {roughness: 0.95}) : mat('#F4F1EA', {roughness: 0.95});
   const g = new THREE.Group(); g.position.set(CX, 0, 0); scene.add(g);
   const torso = new THREE.Group(); g.add(torso);
   const body = mesh(new THREE.CapsuleGeometry(0.31, 0.55, 8, 28), NAVY, 0, 1.12, 0, torso); body.scale.set(1.08, 1, 0.82);
@@ -71,7 +72,8 @@ function captain(scene: THREE.Scene) {
   mesh(ball(0.235), SKIN, 0, 0.18, 0, head).scale.set(1, 1.14, 0.98);
   const nape = mesh(ball(0.225), HAIR, 0, 0.13, 0.045, head); nape.scale.set(1.04, 0.86, 0.96);
   for (const s of [-1, 1]) { mesh(ball(0.062), SKIN, s * 0.245, 0.16, -0.01, head).scale.set(0.6, 1.15, 0.9); const w = mesh(ball(0.07), HAIR, s * 0.2, 0.06, -0.09, head); w.scale.set(0.7, 1.4, 1); }
-  const beard = mesh(ball(0.2), HAIR, 0, 0.0, -0.1, head); beard.scale.set(1.05, 0.85, 0.85);
+  const beard = mesh(ball(0.2), officer ? SKIN : HAIR, 0, 0.0, -0.1, head); beard.scale.set(officer ? 0.88 : 1.05, 0.85, 0.85);
+  if (officer) { nape.scale.set(1.05, 1.05, 0.95); nape.position.set(0, 0.24, 0.05); }
   const nose = mesh(ball(0.058), mat('#E58A6B'), 0, 0.15, -0.26, head); nose.scale.set(1, 0.95, 1);
   for (const s of [-1, 1]) { const m = mesh(ball(0.07), HAIR, s * 0.062, 0.09, -0.24, head); m.scale.set(1.25, 0.55, 0.6); m.rotation.z = s * 0.3; }
   const mouth = mesh(ball(0.05), mat('#5A1420'), 0, 0.02, -0.262, head);
@@ -83,7 +85,7 @@ function captain(scene: THREE.Scene) {
   }
   const cap = new THREE.Group(); cap.position.y = 0.395; cap.rotation.x = -0.06; head.add(cap);
   mesh(cyl(0.245, 0.235, 0.1), NAVY, 0, 0, 0, cap); mesh(cyl(0.25, 0.25, 0.028), BRASS, 0, -0.02, 0, cap);
-  const top = mesh(ball(0.31), WHITE, 0, 0.09, 0, cap); top.scale.set(1, 0.3, 1);
+  const top = mesh(ball(0.31), officer ? NAVY : WHITE, 0, 0.09, 0, cap); top.scale.set(1, 0.3, 1);
   const visor = mesh(cyl(0.2, 0.2, 0.02), BLACK, 0, -0.04, -0.17, cap); visor.scale.set(1.05, 1, 0.72); visor.rotation.x = 0.12;
   mesh(ball(0.035), BRASS, 0, 0.02, -0.245, cap);
   const arms = [-1, 1].map((s) => {
@@ -134,7 +136,22 @@ function statue(scene: THREE.Scene) {
   return {g, head, lips, lids};
 }
 
-export function buildWorld(canvas: HTMLCanvasElement, w: number, h: number) {
+// Nueva York en 1912: siluetas genéricas en la bruma
+function city(scene: THREE.Scene) {
+  const g = new THREE.Group(); scene.add(g);
+  const m = [mat('#C98B78'), mat('#B57A72'), mat('#D9A184')], glass = new THREE.MeshBasicMaterial({color: '#FFE9B8'});
+  for (let i = 0; i < 26; i++) {
+    const w = 9 + rnd(i) * 9, h = 14 + 52 * rnd(i + 30) * Math.exp(-(((i - 13) / 8) ** 2)), x = (i - 13) * 13, z = -14 * rnd(i + 60);
+    mesh(box(w, h + 14, 10), m[i % 3], x, h / 2 - 7, z, g);
+    if (i % 4 === 1) mesh(new THREE.ConeGeometry(w * 0.55, 13, 4), m[(i + 1) % 3], x, h + 6.4, z, g).rotation.y = Math.PI / 4;
+    for (let k = 0; k < h / 6; k++) for (const s of [-1, 1]) if (rnd(i * 31 + k * 7 + s) > 0.4) mesh(box(1.6, 2.2, 0.3), glass, x + s * w * 0.22, h - 5 - k * 6, z + 5.1, g);
+  }
+  mesh(box(420, 8, 26), mat('#6F7F5E'), 0, -12, 0, g);
+  g.traverse((o) => { o.castShadow = o.receiveShadow = false; });
+  return g;
+}
+
+export function buildWorld(canvas: HTMLCanvasElement, w: number, h: number, officer = false, showCity = false) {
   const renderer = new THREE.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true});
   renderer.setPixelRatio(1); renderer.setSize(w, h, false);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -146,7 +163,7 @@ export function buildWorld(canvas: HTMLCanvasElement, w: number, h: number) {
   const fill = new THREE.PointLight('#FFD9B0', 3.2, 8, 1.4); fill.position.set(-1.2, 1.7, 2.6); scene.add(fill);
   const sun = new THREE.DirectionalLight('#BBD4FF', 1.6); sun.position.set(-40, 60, 50); scene.add(sun);
   const sky = new THREE.HemisphereLight('#7F9FE0', '#4A2A18', 0.75); scene.add(sky);
-  const b = bridge(scene), c = captain(scene), ice = berg(scene), lady = statue(scene);
+  const b = bridge(scene), c = captain(scene, officer), ice = berg(scene), lady = statue(scene), ny = city(scene);
 
   const outside = new THREE.Group(); scene.add(outside);
   const seaGeo = new THREE.PlaneGeometry(900, 760, 90, 110); seaGeo.rotateX(-Math.PI / 2);
@@ -176,6 +193,7 @@ export function buildWorld(canvas: HTMLCanvasElement, w: number, h: number) {
     }
     p.needsUpdate = true;
     ice.position.set(s.bergX, 0, s.bergZ - 6); ice.rotation.y = 0.4 + t * 0.02; ice.visible = s.bergZ < 20 && s.day < 0.9;
+    ny.visible = showCity && s.day > 0.02; ny.position.set(38, 0, s.cityZ);
     lady.g.visible = s.statueZ > -1000; const settled = clamp(sinceHit / 0.5);
     lady.g.position.set(0.8 - 0.085 * (s.statueZ + 7.4), 1.95 + (s.statueZ < -20 ? 3 : 3 * clamp((-s.statueZ - 7.4) / 12.6)), s.statueZ);
     if (s.statueZ >= -7.5) { lady.g.rotation.z = 0.16 * settled; lady.head.rotation.y = -0.22 * settled; } else { lady.g.rotation.z = 0; lady.head.rotation.y = 0; }

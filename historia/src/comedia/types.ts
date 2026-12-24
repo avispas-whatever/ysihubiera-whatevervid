@@ -1,3 +1,3 @@
 export type Line = {from: number; to: number; who: 'hook' | 'narrator' | 'captain' | 'statue' | 'black'; text: string;
   tag?: 'real' | 'imagined'; stat?: [string, string]; small?: string};
-export type Comedy = {id: string; episode: string; duration: number; cues: Record<string, number>; lines: Line[]; audio?: string};
+export type Comedy = {id: string; episode: string; character?: 'captain' | 'officer'; duration: number; cues: Record<string, number>; lines: Line[]; audio?: string};

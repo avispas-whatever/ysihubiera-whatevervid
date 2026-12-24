@@ -46,14 +46,13 @@ for d in (0, .3, .6): bell(76, 3.4 + d, .3)                              # tres 
 clock(Q["ugh"], Q["panic"], .5, .5); clock(Q["panic"], Q["crash"], .25, .5)
 section(Q["panic"], Q["crash"], DARK[3:], False, True)
 section(Q["black"] + .6, Q["rewind"], DARK, False, False, .55)           # las víctimas: sin percusión
-section(Q["take2"], Q["dodge"], OPEN, True, False); section(Q["dodge"], Q["near"], OPEN, True, True)
-section(Q["after"] + 2.9, E["duration"], OPEN, True, False, .9)
+section(Q["take2"], Q["dodge"], OPEN, True, False); section(Q["dodge"], Q["punch"], OPEN, True, True)
+for k, m in enumerate((60, 64, 67)): add(hits, pluck(m + 12), Q["punch"] + 1.9 + k * .09, .3)   # remate: tres notas y silencio
+section(Q["punch"] + 3.6, E["duration"], OPEN, True, True, .9)
 t = tt(3.2)
 boom = np.tanh(3 * np.sin(2 * np.pi * np.cumsum(30 + 60 * np.exp(-t / .12)) / SR)) * np.exp(-t / .8)
 crack = filt(rng.standard_normal(len(t)), [300, 3800], "band") * np.exp(-t / .35)
 add(hits, boom * np.minimum((3.2 - t) / .3, 1), Q["crash"], .95); add(hits, crack, Q["crash"], .4)
-# segundo choque, más ligero
-add(hits, boom * np.minimum((3.2 - t) / .3, 1), Q["crash2"], .7); add(hits, crack, Q["crash2"], .35)
 t = tt(1.8); add(hits, filt(rng.standard_normal(len(t)), [250, 1300], "band") * np.sin(np.pi * t / 1.8) ** 2, Q["dodge"] + 1, .4, .5)   # el iceberg pasa
 # rebobinado: el tramo anterior al revés y acelerado, con subida
 d = Q["take2"] - Q["rewind"]; n = int(d * SR); i0 = int(Q["rewind"] * SR)

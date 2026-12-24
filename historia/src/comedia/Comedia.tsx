@@ -62,13 +62,13 @@ export const Comedia: React.FC<Comedy> = (ep) => {
   const speaker = line?.who === 'captain' || line?.who === 'statue' ? line.who : null;
   useLayoutEffect(() => {
     if (!canvas.current || !ep.lines) return;
-    draw.current ??= buildWorld(canvas.current, width, height);
+    draw.current ??= buildWorld(canvas.current, width, height, ep.character === 'officer', ep.cues.crash2 === undefined);
     const hit = t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0;
     draw.current(t, stateAt(t, q, !!speaker), hit, speaker);
   });
   if (!ep.lines) return null;
   const black = t >= q.black && t < q.rewind, rewinding = t >= q.rewind && t < q.take2;
-  const flash = Math.max(...[q.crash, q.crash2].map((c) => (t >= c ? clamp(1 - (t - c) / 0.2) : 0)));
+  const flash = Math.max(...[q.crash, q.crash2 ?? 1e6].map((c) => (t >= c ? clamp(1 - (t - c) / 0.2) : 0)));
   return (
     <AbsoluteFill style={{background: '#000', color: '#fff', fontFamily: 'MontserratLocal, sans-serif'}}>
       <canvas ref={canvas} width={width} height={height} style={{position: 'absolute', inset: 0, width: '100%', height: '100%',

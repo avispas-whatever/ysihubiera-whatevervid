@@ -4,7 +4,7 @@ Voces en español para los vídeos de historia. **Los vídeos de inversión van 
 
 ## Vía principal: ElevenLabs
 
-Carles tiene el plan Starter, que permite uso comercial, y el conector de ElevenLabs activo. No hace falta ninguna clave.
+Se usa el conector de ElevenLabs para Claude, con un plan de pago que permite uso comercial. No hace falta ninguna clave.
 
 | Voz | `voice_id` | Acento |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Carles tiene el plan Starter, que permite uso comercial, y el conector de Eleven
 
 ## Alternativa gratuita
 
-A Carles las voces gratuitas que oyó le sonaron robóticas. Quedan como reserva.
+Suenan más robóticas. Quedan como reserva.
 
 Los modelos no se suben al repositorio: se reinstalan en cada espacio de trabajo con
 `bash voces/instalar.sh qwen` (o `kokoro`, `chatterbox`, o varios a la vez).

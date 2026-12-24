@@ -18,15 +18,23 @@ const Tag: React.FC<{tag: 'real' | 'imagined'}> = ({tag}) => (
   </div>
 );
 // Dato grande a la derecha del capitán
-const Stat: React.FC<{line: Line; t: number}> = ({line, t}) => (
+const Stat: React.FC<{line: Line; t: number; up: boolean}> = ({line, t, up}) => up ? (
+  // Arriba, en una fila bajo la etiqueta y por encima de la ventana
+  <div style={{position: 'absolute', top: 358, left: 0, width: 1040, display: 'flex', justifyContent: 'center', transform: `scale(${pop(t - line.from - 0.35)})`}}>
+    <div style={{display: 'flex', alignItems: 'center', gap: 24, maxWidth: 900, background: INK, border: `6px solid ${YELLOW}`, borderRadius: 26, padding: '8px 30px'}}>
+      <div style={{fontSize: 78, lineHeight: 1.05, fontWeight: 900, color: YELLOW, letterSpacing: -3, whiteSpace: 'nowrap'}}>{line.stat![0]}</div>
+      <div style={{fontSize: 36, lineHeight: 1.1, fontWeight: 800, textWrap: 'balance' as any}}>{line.stat![1]}</div>
+    </div>
+  </div>
+) : (
   <div style={{position: 'absolute', left: 470, top: 1150, width: 420, transform: `scale(${pop(t - line.from - 0.35)})`, transformOrigin: '0% 50%', background: INK, border: `6px solid ${YELLOW}`, borderRadius: 30, padding: '20px 28px', boxSizing: 'border-box'}}>
     <div style={{fontSize: Math.min(104, 560 / line.stat![0].length + 14), lineHeight: 1, fontWeight: 900, color: YELLOW, letterSpacing: -3, whiteSpace: 'nowrap'}}>{line.stat![0]}</div>
     <div style={{fontSize: 36, lineHeight: 1.15, fontWeight: 800, marginTop: 10}}>{line.stat![1]}</div>
   </div>
 );
 
-const Subtitle: React.FC<{line: Line; t: number}> = ({line, t}) => (
-  <div style={{position: 'absolute', top: SAFE.top + (line.tag ? 92 : 14), left: 70, width: 900, textAlign: 'center', fontWeight: 900, lineHeight: 1.12, textWrap: 'balance' as any,
+const Subtitle: React.FC<{line: Line; t: number; down: boolean}> = ({line, t, down}) => (
+  <div style={{position: 'absolute', top: down ? 1195 : SAFE.top + (line.tag ? 92 : 14), left: 70, width: down ? 820 : 900, textAlign: 'center', fontWeight: 900, lineHeight: 1.12, textWrap: 'balance' as any,
     fontSize: line.who === 'hook' ? 84 : 60, transform: `scale(${line.from === 0 ? 1 : pop(t - line.from)})`, ...outline}}>{rich(line.text)}</div>
 );
 
@@ -82,9 +90,9 @@ export const Comedia: React.FC<Comedy> = (ep) => {
       {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>{line && <div style={{width: 860, textAlign: 'center', fontSize: line.small ? 78 : 96, lineHeight: 1.15, fontWeight: 900, marginTop: -200, opacity: ease((t - line.from - 0.1) / 0.3), textWrap: 'balance' as any}}>{rich(line.text)}
         {line.small && <div style={{fontSize: 46, fontWeight: 700, marginTop: 40, opacity: ease((t - line.from - 1.2) / 0.4)}}>{line.small}</div>}</div>}</AbsoluteFill>}
       {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash * 0.9}} />}
-      {line && (line.who === 'narrator' || line.who === 'hook') && <Subtitle line={line} t={t} />}
+      {line && (line.who === 'narrator' || line.who === 'hook') && <Subtitle line={line} t={t} down={ep.layout === 'subsBelow' && line.who !== 'hook'} />}
       {line?.tag && <Tag tag={line.tag} />}
-      {line?.stat && <Stat line={line} t={t} />}
+      {line?.stat && <Stat line={line} t={t} up={ep.layout === 'subsBelow'} />}
       {line && speaker && <Bubble line={line} t={t} />}
       {ep.audio && <Audio src={staticFile(ep.audio)} />}
     </AbsoluteFill>

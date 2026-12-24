@@ -5,7 +5,8 @@
   "scripts": {
     "render": "node scripts/render.mjs",
     "frames": "node scripts/frames.mjs",
-    "logos": "node scripts/logos.mjs"
+    "logos": "node scripts/logos.mjs",
+    "portadas": "node scripts/portadas.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.540",

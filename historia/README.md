@@ -27,3 +27,9 @@ Si Remotion no puede descargar su navegador: `REMOTION_BROWSER=/ruta/a/chrome-he
 2. `fuentes/<id>.md`.
 3. Escena en `src/episodes/`, registrada en `SCENES` (`src/Video.tsx`). Cada historia necesita su dibujo.
 4. La música (`audio/make_music.py`, 120 BPM) se sincroniza con los `cues`: usa los mismos nombres.
+
+## Portadas
+
+Diseño propuesto, pendiente de que Carles lo apruebe. Datos en `videos/portadas.json`; `npm run portadas` crea `out/portadas/<id>.png` (1080×1920).
+Todas llevan la pregunta con el tema en amarillo, el protagonista en 3D sobre el mar y el rumbo imaginado en aguamarina a trazos. Lo importante cabe entre y 240 y 1680, la parte que se ve en la cuadrícula del perfil.
+Para un vídeo nuevo: una entrada en el JSON, su escena y cielo en `src/portada/scenes.ts` y su rumbo en `ROUTE` (`src/portada/Portada.tsx`).

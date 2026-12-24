@@ -1,0 +1,23 @@
+{
+  "name": "ysihubiera-historia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "frames": "node scripts/frames.mjs",
+    "logos": "node scripts/logos.mjs",
+    "portadas": "node scripts/portadas.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.540",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3"
+  }
+}

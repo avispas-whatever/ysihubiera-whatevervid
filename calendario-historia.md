@@ -23,7 +23,7 @@ Ninguno.
 ## Próximos huecos
 | Instagram | YouTube | Tema | Estado |
 |---|---|---|---|
-| 25-12-2026, 19:00 | 26-12-2026, 19:00 | 27-12-2026, 19:03 | Colón se da la vuelta | Guion aprobado, vídeo en producción |
+| 25-12-2026, 19:00 | 26-12-2026, 19:00 | Colón se da la vuelta | Guion aprobado, vídeo en producción |
 | 26-12-2026, 19:00 | 27-12-2026, 19:03 | Por decidir | Falta guion |
 | 27-12-2026, 19:00 | 28-12-2026, 19:06 | Por decidir | Falta guion |
 | 28-12-2026, 19:00 | 29-12-2026, 19:09 | Por decidir | Falta guion |

@@ -8,10 +8,25 @@ import {buildWorld} from './world';
 const YELLOW = '#FFD23F', INK = '#10131F';
 const outline = {WebkitTextStroke: `16px ${INK}`, paintOrder: 'stroke fill'} as React.CSSProperties;
 const rich = (s: string) => s.split('*').map((p, i) => (i % 2 ? <span key={i} style={{color: YELLOW}}>{p}</span> : p));
-const pop = (t: number) => { const x = clamp(t / 0.22); return x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2; };
+const pop = (t: number) => { const x = clamp(t / 0.22); return x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2; };
+
+const TAGS = {real: ['Lo que pasó', '#FF6B4A'], imagined: ['Imaginado', '#4DE3FF']} as const;
+const Tag: React.FC<{tag: 'real' | 'imagined'}> = ({tag}) => (
+  <div style={{position: 'absolute', top: SAFE.top + 10, left: 0, width: 1040, display: 'flex', justifyContent: 'center'}}>
+    <div style={{fontSize: 34, fontWeight: 900, padding: '8px 22px', borderRadius: 14, border: `5px ${tag === 'real' ? 'solid' : 'dashed'} ${TAGS[tag][1]}`,
+      background: tag === 'real' ? TAGS[tag][1] : INK, color: tag === 'real' ? INK : TAGS[tag][1]}}>{TAGS[tag][0]}</div>
+  </div>
+);
+// Dato grande a la derecha del capitán
+const Stat: React.FC<{line: Line; t: number}> = ({line, t}) => (
+  <div style={{position: 'absolute', left: 470, top: 1150, width: 420, transform: `scale(${pop(t - line.from - 0.35)})`, transformOrigin: '0% 50%', background: INK, border: `6px solid ${YELLOW}`, borderRadius: 30, padding: '20px 28px', boxSizing: 'border-box'}}>
+    <div style={{fontSize: Math.min(104, 560 / line.stat![0].length + 14), lineHeight: 1, fontWeight: 900, color: YELLOW, letterSpacing: -3, whiteSpace: 'nowrap'}}>{line.stat![0]}</div>
+    <div style={{fontSize: 36, lineHeight: 1.15, fontWeight: 800, marginTop: 10}}>{line.stat![1]}</div>
+  </div>
+);
 
 const Subtitle: React.FC<{line: Line; t: number}> = ({line, t}) => (
-  <div style={{position: 'absolute', top: SAFE.top + 14, left: 70, width: 900, textAlign: 'center', fontWeight: 900, lineHeight: 1.12, textWrap: 'balance' as any,
+  <div style={{position: 'absolute', top: SAFE.top + (line.tag ? 92 : 14), left: 70, width: 900, textAlign: 'center', fontWeight: 900, lineHeight: 1.12, textWrap: 'balance' as any,
     fontSize: line.who === 'hook' ? 84 : 60, transform: `scale(${line.from === 0 ? 1 : pop(t - line.from)})`, ...outline}}>{rich(line.text)}</div>
 );
 
@@ -64,9 +79,12 @@ export const Comedia: React.FC<Comedy> = (ep) => {
         {[0, 1, 2].map((i) => <div key={i} style={{position: 'absolute', left: 0, right: 0, height: 46 + i * 22, top: ((t * 1500 + i * 640) % 2100) - 100, background: '#ffffff30', backdropFilter: 'blur(6px)'}} />)}
         <svg width="300" height="180" style={{position: 'absolute', left: 390, top: 720}}><path d="M140 10L20 90L140 170ZM280 10L160 90L280 170Z" fill="#fff" stroke={INK} strokeWidth="12" strokeLinejoin="round" opacity={Math.floor(t * 5) % 2 ? 0.45 : 1} /></svg>
       </>}
-      {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}><div style={{fontSize: 96, fontWeight: 900, marginTop: -200, transform: `scale(${pop(t - q.black - 0.1)})`, opacity: ease((t - q.black - 0.08) / 0.1)}}>{ep.lines.find((l) => l.who === 'black')?.text}</div></AbsoluteFill>}
+      {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>{line && <div style={{width: 860, textAlign: 'center', fontSize: line.small ? 78 : 96, lineHeight: 1.15, fontWeight: 900, marginTop: -200, opacity: ease((t - q.black - 0.1) / 0.3), textWrap: 'balance' as any}}>{rich(line.text)}
+        {line.small && <div style={{fontSize: 46, fontWeight: 700, marginTop: 40, opacity: ease((t - q.black - 1.2) / 0.4)}}>{line.small}</div>}</div>}</AbsoluteFill>}
       {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash * 0.9}} />}
       {line && (line.who === 'narrator' || line.who === 'hook') && <Subtitle line={line} t={t} />}
+      {line?.tag && <Tag tag={line.tag} />}
+      {line?.stat && <Stat line={line} t={t} />}
       {line && speaker && <Bubble line={line} t={t} />}
       {ep.audio && <Audio src={staticFile(ep.audio)} />}
     </AbsoluteFill>

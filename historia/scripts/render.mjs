@@ -6,7 +6,7 @@ const ep = load(file), props = `out/${ep.id}.props.json`, raw = `out/${ep.id}.ra
 fs.mkdirSync('out', {recursive: true}); fs.mkdirSync('public/audio', {recursive: true});
 ep.audio = `audio/${ep.id}.wav`;
 fs.writeFileSync(props, JSON.stringify(ep));
-run('python3', [ep.lines ? 'audio/make_comedy.py' : 'audio/make_music.py', props, raw]);
+run('python3', [ep.tone === 'serio' ? 'audio/make_serious.py' : ep.lines ? 'audio/make_comedy.py' : 'audio/make_music.py', props, raw]);
 run('ffmpeg', ['-y', '-loglevel', 'error', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '48000', `public/${ep.audio}`]);
 run('npx', ['remotion', 'render', 'src/index.ts', ep.composition ?? 'Historia', `out/${ep.id}.mp4`, `--props=${props}`, '--crf=18', '--gl=swangle', ...browserArgs()]);
 console.log(`OK out/${ep.id}.mp4`, ep.cues.cover ? `thumbnailOffset=${Math.round((ep.cues.cover + 0.25) * 1000)}` : '');

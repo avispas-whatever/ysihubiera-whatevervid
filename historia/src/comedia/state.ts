@@ -27,9 +27,9 @@ export const stateAt = (t: number, q: Q, talking: boolean): State => {
     bergZ: track(t, [[q.take2, -270], [q.dodge, -150], [q.dodge + 1.7, -42], [q.brag, 25]], false),
     bergX: track(t, [[q.take2, 24], [q.dodge, 16], [q.dodge + 1.7, 20], [q.brag, 34]]),
     wheel: -2.6 * turn + 0.05 * Math.sin(t * 1.6) * (1 - turn), roll: base.roll + 0.075 * turn,
-    head: Math.max(pulse(t, q.brag, q.dawn, 0.25), pulse(t, q.oh, q.crash2, 0.2), ease((t - q.after - 1.2) / 0.3) * ease((q.after + 3.1 - t) / 0.3)),
-    open: ease((t - q.arms - 0.3) / 0.7) * ease((q.crash2 + 0.3 - t) / 0.3),
+    head: Math.max(q.dawn - q.brag > 1 ? pulse(t, q.brag, q.dawn, 0.25) : 0, pulse(t, q.oh, q.crash2, 0.2), ease((t - q.after - 1.2) / 0.3) * ease((q.after + 3.1 - t) / 0.3)),
+    open: ease((t - (q.arms ?? 1e6) - 0.3) / 0.7) * ease((q.crash2 + 0.3 - t) / 0.3),
     day: ease((t - q.dawn) / 2.6),
-    statueZ: track(t, [[q.dawn, -1100], [q.statue, -330], [q.statue + 1.2, -190], [q.oh, -52], [q.crash2, -7.4]], false),
-    shake: hit, cracked: t >= q.crash2 ? 1 : 0, brow: t < q.dawn ? -0.7 : ease((t - q.oh) / 0.2), travel: 200 + t * 14 - Math.max(0, t - q.crash2) * 14};
+    statueZ: track(t, [[q.dawn, -1100], [q.statue, -330], [q.statue + 1.2, -190], [q.near ?? q.oh, -52], [q.crash2, -7.4]], false),
+    shake: hit, cracked: t >= q.crash2 ? 1 : 0, brow: t < q.dawn ? -0.7 : q.near ? (t < q.crash2 ? -0.6 * ease((t - q.oh) / 0.2) : 1) : ease((t - q.oh) / 0.2), travel: 200 + t * 14 - Math.max(0, t - q.crash2) * 14};
 };

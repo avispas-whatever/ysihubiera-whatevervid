@@ -18,13 +18,15 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Titanic | YouTube | 24-12-2026, 23:14 | https://www.youtube.com/watch?v=2RwD7aohMBo |
 
 ## Programados en Buffer
-Ninguno.
+| Vídeo | Red | Fecha y hora | Estado |
+|---|---|---|---|
+| Colón se da la vuelta (colon-v1) | Instagram | 25-12-2026, 19:00 | Programado |
+| Colón se da la vuelta (colon-v1) | YouTube | 26-12-2026, 19:00 | Programado |
 
 ## Próximos huecos
 | Instagram | YouTube | Tema | Estado |
 |---|---|---|---|
-| 25-12-2026, 19:00 | 26-12-2026, 19:00 | Colón se da la vuelta | Guion aprobado, vídeo en producción |
-| 26-12-2026, 19:00 | 27-12-2026, 19:03 | Por decidir | Falta guion |
+| 26-12-2026, 19:00 | 27-12-2026, 19:03 | Los dinosaurios no se extinguen | En el hilo de guiones |
 | 27-12-2026, 19:00 | 28-12-2026, 19:06 | Por decidir | Falta guion |
 | 28-12-2026, 19:00 | 29-12-2026, 19:09 | Por decidir | Falta guion |
 | 29-12-2026, 19:00 | 30-12-2026, 19:12 | Por decidir | Falta guion |

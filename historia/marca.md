@@ -41,7 +41,7 @@ Archivo: `historia/colon-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbn
 > 🟠 Lo que pasó, según su diario.
 > 🔵 Lo imaginado, marcado en el vídeo.
 >
-> 💬 ¿Cuál quieres ver después? A) El Apolo 11 sin combustible B) El asteroide que pasó de largo
+> 💬 ¿Cuál quieres ver después? A) Los dinosaurios no se extinguen B) Los mongoles conquistan Europa
 >
 > #colon #historia #ysihubiera #curiosidades #sabiasque
 

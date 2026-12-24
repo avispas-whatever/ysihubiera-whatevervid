@@ -32,7 +32,7 @@ Miniatura: segundo 1 (`thumbnailOffset` 1000). Los vídeos de historia nunca van
 
 **YouTube Shorts.** Título: `¿Y si el Titanic no se hubiera estrellado? 🚢 #shorts`. Descripción: el mismo texto.
 
-### Colón (`h06-colon`), pendiente del OK de Carles al vídeo
+### Colón (`h06-colon`), aprobado por Carles el 24-12-2026
 Archivo: `historia/colon-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 58250. Sin marca de IA, por decisión de Carles.
 
 **Instagram, TikTok y descripción de YouTube**
@@ -41,8 +41,23 @@ Archivo: `historia/colon-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbn
 > 🟠 Lo que pasó, según su diario.
 > 🔵 Lo imaginado, marcado en el vídeo.
 >
-> 💬 ¿Cuál quieres ver después? A) Los dinosaurios no se extinguen B) Los mongoles conquistan Europa
+> 💬 ¿Cuál quieres ver después? A) Los dinosaurios no se extinguen B) El Imperio romano nunca cae
 >
 > #colon #historia #ysihubiera #curiosidades #sabiasque
 
 **YouTube Shorts.** Título: `¿Y si Colón se hubiera dado la vuelta? ⛵ #shorts`.
+
+### Dinosaurios (`h07-dinosaurios`), pendiente del OK de Carles al vídeo
+Previsto para el 26 de diciembre a las 19:00. Archivo: `historia/dinosaurios-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 64250. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si los dinosaurios no se hubieran extinguido? 🦖
+>
+> 🟠 Lo que pasó, según los científicos.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) El Imperio romano nunca cae B) Un mundo sin internet
+>
+> #dinosaurios #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si los dinosaurios no se hubieran extinguido? 🦖 #shorts`.

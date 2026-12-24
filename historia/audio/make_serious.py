@@ -47,10 +47,15 @@ if "crash" in Q:
     clock(Q["ugh"], Q["panic"], .5, .5); clock(Q["panic"], Q["crash"], .25, .5)
     section(Q["panic"], Q["crash"], DARK[3:], False, True)
     section(Q["black"] + .6, Q["rewind"], DARK, False, False, .55)           # las víctimas: sin percusión
-else:                                                                    # sin choque: tensión hasta "night" y campana al ver tierra
+else:                                                                    # sin choque del protagonista: tensión hasta "night"
+    land = Q.get("land", Q["rewind"])
     section(0, 3.2, DARK, False, False); section(3.2, Q["night"], DARK, False, True); clock(Q["protest"], Q["night"], .5)
-    section(Q["night"], Q["land"], DARK, False, False, .8); section(Q["land"], Q["rewind"], OPEN, True, False)
-    for d in (0, .3, .6): bell(76, Q["land"] + d, .3)
+    section(Q["night"], land, DARK, False, False, .8); section(land, Q["rewind"], OPEN, True, False)
+    if "land" in Q:
+        for d in (0, .3, .6): bell(76, land + d, .3)
+    if "hit" in Q:                                                       # impacto lejano
+        t = tt(3.2); boom = np.tanh(3 * np.sin(2 * np.pi * np.cumsum(28 + 50 * np.exp(-t / .15)) / SR)) * np.exp(-t / .9)
+        add(hits, boom * np.minimum((3.2 - t) / .3, 1), Q["hit"], .9); add(hits, filt(rng.standard_normal(len(t)), [120, 1400], "band") * np.exp(-t / .8), Q["hit"], .4)
 section(Q["take2"], Q["dodge"], OPEN, True, False); section(Q["dodge"], Q["punch"], OPEN, True, True)
 for k, m in enumerate((60, 64, 67)): add(hits, pluck(m + 12), Q["punch"] + 3 + k * .09, .3)   # remate: tres notas y silencio
 section(Q["punch"] + 3.6, E["duration"], OPEN, True, True, .9)
@@ -60,7 +65,7 @@ if "crash" in Q:
     crack = filt(rng.standard_normal(len(t)), [300, 3800], "band") * np.exp(-t / .35)
     add(hits, boom * np.minimum((3.2 - t) / .3, 1), Q["crash"], .95); add(hits, crack, Q["crash"], .4)
     t = tt(1.8); add(hits, filt(rng.standard_normal(len(t)), [250, 1300], "band") * np.sin(np.pi * t / 1.8) ** 2, Q["dodge"] + 1, .4, .5)   # el iceberg pasa
-if "vanish" in Q: t = tt(.5); add(hits, np.sin(2 * np.pi * np.cumsum(500 + 1500 * t) / SR) * np.exp(-t / .1), Q["vanish"], .4)   # la tortilla desaparece
+if "vanish" in Q: t = tt(.5); add(hits, np.sin(2 * np.pi * np.cumsum(500 + 1500 * t) / SR) * np.exp(-t / .1), Q["vanish"], .4)   # algo desaparece
 # rebobinado: el tramo anterior al revés y acelerado, con subida
 end = Q.get("crash", Q["rewind"]); d = Q["take2"] - Q["rewind"]; n = int(d * SR); i0 = int(Q["rewind"] * SR)
 src = (bed + hits)[int((end - 6) * SR):int(end * SR)][::-1]

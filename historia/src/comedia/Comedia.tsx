@@ -6,6 +6,8 @@ import type {Comedy, Line} from './types';
 import {buildWorld} from './world';
 import {buildShip} from './ship';
 import {MapView} from './MapView';
+import {buildDino} from './dino';
+import {Sketch} from './Sketch';
 
 const YELLOW = '#FFD23F', INK = '#10131F';
 const outline = {WebkitTextStroke: `16px ${INK}`, paintOrder: 'stroke fill'} as React.CSSProperties;
@@ -65,16 +67,18 @@ const Cracks: React.FC<{x: number; y: number}> = ({x, y}) => {
 // Cada escenario recibe el lienzo y devuelve una función que dibuja el segundo t. Uno nuevo se añade aquí.
 type World = (canvas: HTMLCanvasElement, w: number, h: number, ep: Comedy) => (t: number) => void;
 const speakerAt = (ep: Comedy, t: number) => { const who = ep.lines.find((l) => t >= l.from && t < l.to)?.who; return who === 'captain' || who === 'statue' ? who : null; };
-const WORLDS: Record<'bridge' | 'ship', World> = {
+const WORLDS: Record<NonNullable<Comedy['world']>, World> = {
   bridge: (canvas, w, h, ep) => {
     const q = ep.cues, draw = buildWorld(canvas, w, h, ep.character === 'officer', q.crash2 === undefined);
     return (t) => { const who = speakerAt(ep, t); draw(t, stateAt(t, q, !!who), t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0, who); };
   },
+  dino: (canvas, w, h, ep) => { const draw = buildDino(canvas, w, h); return (t) => draw(t, ep.cues); },
   ship: (canvas, w, h, ep) => { const draw = buildShip(canvas, w, h); return (t) => draw(t, ep.cues, !!speakerAt(ep, t)); },
 };
 
 export const Comedia: React.FC<Comedy> = (ep) => {
   const t = useCurrentFrame() / 30, {width, height} = useVideoConfig(), q = ep.cues;
+  const note = ep.sketch && t >= ep.sketch.from && t < ep.sketch.to ? ep.sketch : null;
   const shot = ep.maps?.find((m) => t >= m.from && t < m.to);
   const canvas = useRef<HTMLCanvasElement>(null), draw = useRef<((t: number) => void) | null>(null);
   const [handle] = useState(() => delayRender('fuente')), [ready, setReady] = useState(false);
@@ -84,12 +88,12 @@ export const Comedia: React.FC<Comedy> = (ep) => {
   const speaker = line?.who === 'captain' || line?.who === 'statue' ? line.who : null;
   useLayoutEffect(() => {
     if (!canvas.current || !ep.lines) return;
-    draw.current ??= WORLDS[ep.episode === 'colon' ? 'ship' : 'bridge'](canvas.current, width, height, ep);
-    if (!shot) draw.current(t);
+    draw.current ??= WORLDS[ep.world ?? (ep.episode === 'colon' ? 'ship' : 'bridge')](canvas.current, width, height, ep);
+    if (!shot && !note) draw.current(t);
   });
   if (!ep.lines) return null;
   const black = t >= q.black && t < q.rewind, rewinding = t >= q.rewind && t < q.take2;
-  const flash = Math.max(...[q.crash ?? 1e6, q.crash2 ?? 1e6].map((c) => (t >= c ? clamp(1 - (t - c) / 0.2) : 0)));
+  const flash = Math.max(...[q.crash ?? 1e6, q.crash2 ?? 1e6, q.flash ?? 1e6].map((c) => (t >= c ? clamp(1 - (t - c) / 0.2) : 0)));
   return (
     <AbsoluteFill style={{background: '#000', color: '#fff', fontFamily: 'MontserratLocal, sans-serif'}}>
       <canvas ref={canvas} width={width} height={height} style={{position: 'absolute', inset: 0, width: '100%', height: '100%',
@@ -103,6 +107,7 @@ export const Comedia: React.FC<Comedy> = (ep) => {
       {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>{line && <div style={{width: 860, textAlign: 'center', fontSize: line.small ? 78 : 96, lineHeight: 1.15, fontWeight: 900, marginTop: -200, opacity: ease((t - line.from - 0.1) / 0.3), textWrap: 'balance' as any}}>{rich(line.text)}
         {line.small && <div style={{fontSize: 46, fontWeight: 700, marginTop: 40, opacity: ease((t - line.from - 1.2) / 0.4)}}>{line.small}</div>}</div>}</AbsoluteFill>}
       {shot && <MapView shot={shot} t={t} />}
+      {note && <Sketch s={t - note.from} brainAt={note.brainAt} />}
       {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash * 0.9}} />}
       {line && (line.who === 'narrator' || line.who === 'hook') && <Subtitle line={line} t={t} down={ep.layout === 'subsBelow' && line.who !== 'hook'} />}
       {line?.tag && <Tag tag={line.tag} />}

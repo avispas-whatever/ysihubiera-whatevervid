@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {dino} from '../comedia/dino';
 
 // Escenas 3D de las portadas. Misma cámara, mismo mar y mismo sitio para el protagonista en todas;
 // cambian el cielo (que da el color de cada vídeo) y lo que se ve.
@@ -79,10 +80,11 @@ function carabela(cross = true) {
   return g;
 }
 
-export type Scene = 'titanic' | 'colon';
+export type Scene = 'titanic' | 'colon' | 'dinosaurios';
 const SKY: Record<Scene, {top: string; low: string; sea: string; sun: string; k: number; stars: boolean}> = {
   titanic: {top: '#0A1236', low: '#3A5FB0', sea: '#1D4F96', sun: '#C9DBFF', k: 2.4, stars: true},
   colon: {top: '#7A2F6B', low: '#FFB067', sea: '#1F8C9C', sun: '#FFE0B0', k: 3, stars: false},
+  dinosaurios: {top: '#0E5A6B', low: '#F7D774', sea: '#5E9A3C', sun: '#FFF0C8', k: 3, stars: false},
 };
 
 export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: Scene) {
@@ -101,6 +103,12 @@ export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: S
   if (id === 'titanic') {
     const s = titanic(); s.position.set(-1.2, 0, 0); s.rotation.y = -0.78; s.scale.setScalar(0.6); scene.add(s);
     const b = berg(); b.position.set(2.3, 0, 1.2); b.scale.setScalar(0.66); scene.add(b);
+  } else if (id === 'dinosaurios') {
+    const d = dino(scene, '#4F9A4B', '#D9D98A', '#2E6B45', 2.15); d({x: -1.1, z: 0, t: 0.6, head: 0, turn: Math.PI + 0.35, brow: 0.5, mouth: 0.75, hands: [new THREE.Vector3(-0.42, 1.3, -0.62), new THREE.Vector3(0.42, 1.3, -0.62)]});
+    for (const [x, z, k, a, b] of [[4.2, -13, 1.9, '#C9723F', '#F0CF9A'], [-6.2, -17, 2, '#5A7FB8', '#C9DCEB']] as const) dino(scene, a, b, '#5A3A2A', k)({x, z, t: x, head: 0, turn: Math.PI - x * 0.08, brow: 0.3});
+    const cono = add(scene, new THREE.ConeGeometry(13, 12, 9), mat('#7A5F55', {flatShading: true}), 11, 4, -46); cono.castShadow = false; add(scene, new THREE.ConeGeometry(2.6, 2.4, 9), mat('#FF6A2A', {emissive: '#FF4A10', emissiveIntensity: 1}), 11, 8.85, -46);
+    const roca = new THREE.Group(); roca.position.set(2.5, 1.35, 3); roca.rotation.z = 0.12; scene.add(roca); add(roca, new THREE.IcosahedronGeometry(0.62, 1), mat('#6A4A36', {flatShading: true, emissive: '#FF5A1A', emissiveIntensity: 0.5}));
+    for (let i = 0; i < 8; i++) add(roca, new THREE.SphereGeometry(0.62 - i * 0.06, 20, 14), new THREE.MeshBasicMaterial({color: i < 3 ? '#FFD27A' : '#FF8A3A', transparent: true, opacity: 0.5 - i * 0.05}), -0.35 - i * 0.42).castShadow = false;
   } else {
     const s = carabela(); s.position.set(-0.25, 0, 0); s.rotation.set(0.03, -0.5, 0.03); s.scale.setScalar(0.8); scene.add(s);
     for (const [x, z, k] of [[-6.6, -20, 0.7], [6.6, -24, 0.7]]) { const o = carabela(false); o.position.set(x, 0, z); o.rotation.y = -0.5; o.scale.setScalar(k); scene.add(o); }

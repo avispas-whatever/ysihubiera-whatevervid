@@ -19,6 +19,19 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | v11-acwi-2014 | MSCI ACWI | índice |
 | v20-alphabet-2010 | Google (Alphabet) | tecnológica |
 
+## Votaciones A/B
+Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver después?» con dos opciones (elección de Carles). Solo se ofrecen productos listos para renderizar y aún sin publicar. Los ofrecidos tienen prioridad en la siguiente tanda; Buffer no deja leer los comentarios.
+
+| Publicación | Sale | A | B |
+|---|---|---|---|
+| MSCI Emerging Markets IMI | 24-12-2026, 20:00 | Tesla | Amazon |
+| S&P 500 desde 2011 | 25-12-2026, 11:00 | 50/50 S&P 500 + MSCI World | MSCI World Small Cap |
+| Nvidia | 25-12-2026, 20:00 | Meta (Facebook) | Google |
+| IBEX 35 | 26-12-2026, 11:00 | Amazon | Microsoft |
+| MSCI Japan IMI | 26-12-2026, 20:00 | MSCI ACWI | MSCI World Small Cap |
+| Apple | 27-12-2026, 11:00 | Microsoft | Google |
+| DAX | 27-12-2026, 20:00 | Tesla | Meta (Facebook) |
+
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |
 |---|---|---|

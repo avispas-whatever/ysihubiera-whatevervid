@@ -1,7 +1,7 @@
 # ¿Y si hubiera…? · Historia
 
 **Dirección actual (Carles, 24-12-2026):** 3D desde detrás del protagonista, casi todo hechos objetivos y contrastados, con las etiquetas «Lo que pasó» e «Imaginado», y un único chascarrillo al final (dos como máximo). Nada de chistes recurrentes ni voces robóticas. El guion se le enseña antes de hacer el vídeo.
-Ejemplo vigente: `videos/h03-titanic-puente.json` (`tone: "serio"`). `h01` (línea) y `h02` (humor) son versiones descartadas.
+Ejemplo vigente: `videos/h04-titanic-luca.json` (`tone: "serio"`, narrado por Luca, de ElevenLabs; `h03` es el mismo sin voz). La grabación está en la carpeta del proyecto (`voces/elevenlabs/`, o la ruta de `VOCES_AUDIO`); `narration.clips` coloca cada corte. `h01` (línea) y `h02` (humor) son versiones descartadas.
 Es `composition: "Comedia"` (`src/comedia/`): `world.ts` son los muñecos y el decorado, `state.ts` la animación y el JSON los textos y tiempos. El render completo tarda unos 12 minutos. Voces: `python3 audio/make_voices.py videos/x.json <carpeta voces>` antes del render (necesita Kokoro, ver `voces/` del repositorio); sin ellas, los personajes murmuran. Las normas de más abajo sobre real/imaginado y fuentes valen también aquí, salvo los colores de la línea.
 
 Plantilla de la cuenta de historia alternativa. Es independiente de `../plantilla` (inversión): no comparten código.

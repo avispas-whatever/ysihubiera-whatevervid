@@ -79,8 +79,8 @@ export const Comedia: React.FC<Comedy> = (ep) => {
         {[0, 1, 2].map((i) => <div key={i} style={{position: 'absolute', left: 0, right: 0, height: 46 + i * 22, top: ((t * 1500 + i * 640) % 2100) - 100, background: '#ffffff30', backdropFilter: 'blur(6px)'}} />)}
         <svg width="300" height="180" style={{position: 'absolute', left: 390, top: 720}}><path d="M140 10L20 90L140 170ZM280 10L160 90L280 170Z" fill="#fff" stroke={INK} strokeWidth="12" strokeLinejoin="round" opacity={Math.floor(t * 5) % 2 ? 0.45 : 1} /></svg>
       </>}
-      {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>{line && <div style={{width: 860, textAlign: 'center', fontSize: line.small ? 78 : 96, lineHeight: 1.15, fontWeight: 900, marginTop: -200, opacity: ease((t - q.black - 0.1) / 0.3), textWrap: 'balance' as any}}>{rich(line.text)}
-        {line.small && <div style={{fontSize: 46, fontWeight: 700, marginTop: 40, opacity: ease((t - q.black - 1.2) / 0.4)}}>{line.small}</div>}</div>}</AbsoluteFill>}
+      {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>{line && <div style={{width: 860, textAlign: 'center', fontSize: line.small ? 78 : 96, lineHeight: 1.15, fontWeight: 900, marginTop: -200, opacity: ease((t - line.from - 0.1) / 0.3), textWrap: 'balance' as any}}>{rich(line.text)}
+        {line.small && <div style={{fontSize: 46, fontWeight: 700, marginTop: 40, opacity: ease((t - line.from - 1.2) / 0.4)}}>{line.small}</div>}</div>}</AbsoluteFill>}
       {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash * 0.9}} />}
       {line && (line.who === 'narrator' || line.who === 'hook') && <Subtitle line={line} t={t} />}
       {line?.tag && <Tag tag={line.tag} />}

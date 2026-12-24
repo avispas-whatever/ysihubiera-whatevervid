@@ -8,7 +8,7 @@
   "lines": [
     {"from": 0, "to": 3.2, "who": "hook", "text": "¿Y si el Titanic *no* se hubiera estrellado?"},
     {"from": 3.2, "to": 7, "who": "narrator", "tag": "real", "text": "14 de abril de 1912, 23:40. El vigía ve *un iceberg*.", "stat": ["450 m", "de distancia, más o menos"]},
-    {"from": 7, "to": 10.5, "who": "narrator", "tag": "real", "text": "Para desviarse necesita *más tiempo* del que tiene.", "stat": ["37 s", "para girar lo justo"]},
+    {"from": 7, "to": 10.5, "who": "narrator", "tag": "real", "text": "El barco vira a tope, pero *no llega* a esquivarlo.", "stat": ["37 s", "girando, más o menos"]},
     {"from": 10.8, "to": 12.2, "who": "captain", "text": "Mierda."},
     {"from": 14.95, "to": 19, "who": "black", "tag": "real", "text": "*1.490* muertos de 2.201 personas a bordo", "small": "Se hunde en 2 horas y 40 minutos"},
     {"from": 19, "to": 21.6, "who": "narrator", "text": "Volvamos a *un minuto antes* del aviso."},

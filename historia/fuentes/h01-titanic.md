@@ -18,3 +18,7 @@ Consultadas el 24-12-2026.
 - Que con ese margen lo esquiva, que llega en fecha y que llegan los 2.201 es ficción nuestra, y el vídeo lo marca como «Imaginado».
 
 El barco, el iceberg y las distancias hasta el choque van aproximadamente a escala; el iceberg es un dibujo, porque su tamaño no se conoce con exactitud. Nueva York no está a escala.
+
+## Notas para la versión en el puente (h03)
+- Los 37 segundos son lo que tardó el Olympic en girar dos cuartas, y el Titanic ya había girado eso al chocar. No significan que le faltaran 37 segundos: decir «el barco vira y no llega».
+- El capitán Smith **no estaba en el puente** al chocar: salió después y preguntó qué habían golpeado. Mandaba el primer oficial, William Murdoch ([informe británico](https://www.titanicinquiry.org/BOTInq/BOTReport/botRepCollision.php), [Wikipedia](https://en.wikipedia.org/wiki/William_McMaster_Murdoch)).

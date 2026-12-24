@@ -4,12 +4,12 @@ import {bundle} from '@remotion/bundler';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {load, run} from './lib.mjs';
 const [file, ...rest] = process.argv.slice(2), ep = load(file);
-const times = rest.length ? rest.map(Number) : [...ep.beats.map((b) => (b.from + b.to) / 2), ep.cues.cover + 0.2];
+const times = rest.length ? rest.map(Number) : (ep.lines ?? ep.beats).map((b) => (b.from + b.to) / 2);
 fs.rmSync('out/frames', {recursive: true, force: true}); fs.mkdirSync('out/frames', {recursive: true});
 const serveUrl = await bundle({entryPoint: `${process.cwd()}/src/index.ts`});
 const browserExecutable = process.env.REMOTION_BROWSER ?? null;
-const puppeteerInstance = await openBrowser('chrome', {browserExecutable});
-const composition = await selectComposition({serveUrl, id: 'Historia', inputProps: ep, browserExecutable, puppeteerInstance});
+const puppeteerInstance = await openBrowser('chrome', {browserExecutable, chromiumOptions: {gl: 'swangle'}});
+const composition = await selectComposition({serveUrl, id: ep.composition ?? 'Historia', inputProps: ep, browserExecutable, puppeteerInstance});
 for (const [i, t] of times.entries())
   await renderStill({serveUrl, composition, inputProps: ep, browserExecutable, puppeteerInstance, frame: Math.round(t * 30), scale: 0.5, output: `out/frames/${String(i).padStart(2, '0')}.png`});
 await puppeteerInstance.close({silent: true});

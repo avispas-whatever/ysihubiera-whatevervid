@@ -1,5 +1,8 @@
 # ¿Y si hubiera…? · Historia
 
+**Dirección actual (Carles, 24-12-2026):** humor en 3D, no divulgación. Plano desde detrás del protagonista, narrador en tercera persona, algún taco suelto, choque → rebobinado → versión alternativa → giro absurdo final que invite a comentar. No hace falta rigor histórico. Lo agradable a la vista manda.
+Es `composition: "Comedia"` (`src/comedia/`, ejemplo `videos/h02-titanic-capitan.json`): `world.ts` son los muñecos y el decorado, `state.ts` la animación y el JSON los textos y tiempos. El render completo tarda unos 12 minutos. Voces: `python3 audio/make_voices.py videos/x.json <carpeta voces>` antes del render (necesita Kokoro, ver `voces/` del repositorio); sin ellas, los personajes murmuran. Las normas de más abajo sobre real/imaginado y fuentes son del primer estilo (`h01`), que a Carles no le convenció.
+
 Plantilla de la cuenta de historia alternativa. Es independiente de `../plantilla` (inversión): no comparten código.
 Requisitos: Node 18+, Python 3 con `numpy` y `scipy`, ffmpeg.
 

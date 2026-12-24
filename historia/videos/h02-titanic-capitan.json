@@ -1,0 +1,27 @@
+{
+  "id": "h02-titanic-capitan",
+  "composition": "Comedia",
+  "episode": "capitan",
+  "duration": 45.5,
+  "cues": {"ugh": 10.5, "panic": 12.5, "crash": 14.5, "black": 14.95, "rewind": 16.5, "take2": 19.5, "dodge": 22, "brag": 25.2, "dawn": 27.2, "arms": 30.2, "statue": 32, "oh": 35.2, "crash2": 36.7, "after": 37.3},
+  "lines": [
+    {"from": 0, "to": 3, "who": "hook", "text": "¿Y si el Titanic *no* se hubiera estrellado?"},
+    {"from": 3, "to": 6, "who": "narrator", "text": "1912. Este señor conduce el *barco más grande* del mundo."},
+    {"from": 6, "to": 8.4, "who": "narrator", "text": "Y eso blanco de ahí delante *no es un hotel*."},
+    {"from": 8.4, "to": 10.5, "who": "captain", "text": "Uy, qué cubito tan mono."},
+    {"from": 10.8, "to": 12.4, "who": "captain", "text": "Mierda."},
+    {"from": 12.5, "to": 14.5, "who": "captain", "text": "¡Mierda, mierda, que me lo como!"},
+    {"from": 14.95, "to": 16.5, "who": "black", "text": "Y se lo comió."},
+    {"from": 16.5, "to": 19.5, "who": "narrator", "text": "Vale, vale. *Rebobinamos*."},
+    {"from": 19.5, "to": 22, "who": "narrator", "text": "Esta vez el capitán *se ha tomado un café*."},
+    {"from": 22, "to": 24.4, "who": "captain", "text": "¡Quita, bicho!"},
+    {"from": 25.3, "to": 27.2, "who": "captain", "text": "Soy un puto crack."},
+    {"from": 27.2, "to": 30.2, "who": "narrator", "text": "Sin choque no hay naufragio. Y sin naufragio, *no hay película*."},
+    {"from": 30.2, "to": 32.6, "who": "narrator", "text": "Así que lo de los bracitos *se lo inventa él*."},
+    {"from": 32.7, "to": 35, "who": "captain", "text": "¡Mirad, sin manos!"},
+    {"from": 35.4, "to": 36.7, "who": "captain", "text": "Mierda."},
+    {"from": 37.5, "to": 40.6, "who": "narrator", "text": "Y así fue como el Titanic *hundió la Estatua de la Libertad*."},
+    {"from": 40.6, "to": 42.6, "who": "statue", "text": "¿Me enseñas el carnet?"},
+    {"from": 42.6, "to": 45.5, "who": "narrator", "text": "¿Contra qué lo estrellamos *en el próximo*?"}
+  ]
+}

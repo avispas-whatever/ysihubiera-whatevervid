@@ -25,13 +25,13 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Publicación | Sale | A | B |
 |---|---|---|---|
 | MSCI Emerging Markets IMI | 24-12-2026, 20:00 | Tesla | Amazon |
-| S&P 500 desde 2011 | 25-12-2026, 11:00 | 50/50 S&P 500 + MSCI World | MSCI World Small Cap |
-| Nvidia | 25-12-2026, 20:00 | Meta (Facebook) | Google |
+| S&P 500 desde 2011 | 28-12-2026, 11:00 | 50/50 S&P 500 + MSCI World | MSCI World Small Cap |
+| Nvidia | 25-12-2026, 11:00 | Meta (Facebook) | Google |
 | IBEX 35 | 26-12-2026, 11:00 | Amazon | Microsoft |
 | MSCI Japan IMI | 26-12-2026, 20:00 | MSCI ACWI | MSCI World Small Cap |
 | Apple | 27-12-2026, 11:00 | Microsoft | Google |
 | DAX | 27-12-2026, 20:00 | Tesla | Meta (Facebook) |
-| S&P 500 desde 2007 | 28-12-2026, 11:00 | Google | Amazon |
+| S&P 500 desde 2007 | 25-12-2026, 20:00 | Google | Amazon |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |

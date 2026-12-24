@@ -47,7 +47,7 @@ Archivo: `historia/colon-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbn
 
 **YouTube Shorts.** Título: `¿Y si Colón se hubiera dado la vuelta? ⛵ #shorts`.
 
-### Dinosaurios (`h07-dinosaurios`), pendiente del OK de Carles al vídeo
+### Dinosaurios (`h07-dinosaurios`), aprobado por Carles el 25-12-2026
 Previsto para el 26 de diciembre a las 19:00. Archivo: `historia/dinosaurios-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 64250. Sin marca de IA, por decisión de Carles.
 
 **Instagram, TikTok y descripción de YouTube**

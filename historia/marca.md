@@ -16,6 +16,8 @@
 - YouTube «Y si hubiera pasado», 23:14, sin etiqueta de IA: https://www.youtube.com/watch?v=2RwD7aohMBo
 - TikTok: pendiente de conectar la cuenta.
 
+Decisión de Carles (24-12-2026): los próximos vídeos se publican sin etiqueta de IA, también en Instagram.
+
 Miniatura: segundo 1 (`thumbnailOffset` 1000). Los vídeos de historia nunca van en las cuentas de inversión.
 
 **Instagram y TikTok**

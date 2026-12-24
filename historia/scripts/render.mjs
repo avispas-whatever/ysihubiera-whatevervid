@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import {browserArgs, load, run} from './lib.mjs';
+const file = process.argv[2];
+if (!file) throw new Error('Uso: npm run render -- videos/h01-titanic.json');
+const ep = load(file), props = `out/${ep.id}.props.json`, raw = `out/${ep.id}.raw.wav`;
+fs.mkdirSync('out', {recursive: true}); fs.mkdirSync('public/audio', {recursive: true});
+ep.audio = `audio/${ep.id}.wav`;
+fs.writeFileSync(props, JSON.stringify(ep));
+run('python3', ['audio/make_music.py', props, raw]);
+run('ffmpeg', ['-y', '-loglevel', 'error', '-i', raw, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=9', '-ar', '48000', `public/${ep.audio}`]);
+run('npx', ['remotion', 'render', 'src/index.ts', 'Historia', `out/${ep.id}.mp4`, `--props=${props}`, '--crf=18', ...browserArgs()]);
+console.log(`OK out/${ep.id}.mp4 thumbnailOffset=${Math.round((ep.cues.cover + 0.25) * 1000)}`);

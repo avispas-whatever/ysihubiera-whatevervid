@@ -11,8 +11,12 @@
 
 ## Publicaciones
 
-### Titanic (`h05-titanic-subs-abajo`), aprobado por Carles el 24-12-2026, sin publicar
-Espera a que existan las cuentas de historia. Nunca en las de inversión. Archivo: `historia/titanic-v5-subtitulos-abajo.mp4`, en la carpeta del proyecto. Miniatura: segundo 1 (`thumbnailOffset` 1000). Marcar como contenido generado con IA.
+### Titanic (`h05-titanic-subs-abajo`), publicado el 24-12-2026
+- Instagram `ysihubiera.pasado`, 23:13, con etiqueta de IA (narración con voz sintética realista): https://www.instagram.com/reel/DhWPryko0rV/
+- YouTube «Y si hubiera pasado», 23:14, sin etiqueta de IA: https://www.youtube.com/watch?v=2RwD7aohMBo
+- TikTok: pendiente de conectar la cuenta.
+
+Miniatura: segundo 1 (`thumbnailOffset` 1000). Los vídeos de historia nunca van en las cuentas de inversión.
 
 **Instagram y TikTok**
 > ¿Y si el Titanic hubiera tenido un minuto más? 🚢

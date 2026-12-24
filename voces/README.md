@@ -30,6 +30,16 @@ $V/kokoro/venv/bin/python voces/kokoro.py --guion guion.json --salida carpeta/
 - Kokoro: `[{"id": "01", "voz": "em_alex", "velocidad": 1.1, "texto": "..."}]`. Voces: `em_alex`, `em_santa`, `ef_dora`.
 - Chatterbox: `[{"id": "01", "texto": "...", "expresividad": 0.7, "semilla": 1}]`.
 
+## ElevenLabs (de pago)
+
+`voces/elevenlabs.py` necesita el plan Starter o superior: el gratis no permite uso comercial ni usar por API las voces
+de su biblioteca. La clave es un secreto de red del entorno y el programa nunca la ve. Pendiente de probar con una clave real.
+
+```bash
+python3 voces/elevenlabs.py --voces
+python3 voces/elevenlabs.py --voz VOICE_ID --guion guion.json --salida carpeta/
+```
+
 ## Avisos
 
 - **Comprueba siempre las frases cortas** con una transcripción automática. En la prueba, Chatterbox añadió palabras

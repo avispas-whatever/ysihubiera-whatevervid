@@ -36,7 +36,7 @@ Activo nuevo: añade su color y su dibujo en `src/coverArt.tsx`. Dibujos genéri
 Cierres mensuales en EUR de ETF de acumulación (SXR8, EUNL, SXRV), tomados de digrin.com el 22-12-2026.
 Último mes cerrado: noviembre 2026. Es una sola fuente externa: contrasta los precios con el proveedor del ETF o tu bróker antes de publicar.
 El precio ya descuenta la comisión interna del ETF; no incluye bróker ni impuestos.
-La serie del S&P empieza en 2011 porque antes hay un salto sospechoso (nov. 2010).
+La serie `sp500` empieza en 2011 porque antes hay un salto sospechoso (nov. 2010). Para empezar antes usa `sp500-spy` (desde diciembre de 2006): SPY en dólares con dividendos, pasado a euros; ver `contrastes/sp500.md`.
 
 Los ejemplos 2 (2007) y 5 (2000) **no se pueden renderizar aún**: son anteriores a estos ETF.
 Hace falta una serie de rentabilidad total en EUR; impórtala con `scripts/import-csv.py`. No se ha rellenado nada a mano.

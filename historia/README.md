@@ -30,6 +30,11 @@ Si Remotion no puede descargar su navegador: `REMOTION_BROWSER=/ruta/a/chrome-he
 
 ## Portadas
 
-Diseño propuesto, pendiente de que Carles lo apruebe. Datos en `videos/portadas.json`; `npm run portadas` crea `out/portadas/<id>.png` (1080×1920).
-Todas llevan la pregunta con el tema en amarillo, el protagonista en 3D sobre el mar y el rumbo imaginado en aguamarina a trazos. Lo importante cabe entre y 240 y 1680, la parte que se ve en la cuadrícula del perfil.
-Para un vídeo nuevo: una entrada en el JSON, su escena y cielo en `src/portada/scenes.ts` y su rumbo en `ROUTE` (`src/portada/Portada.tsx`).
+Diseño aprobado por Carles el 24-12-2026. Datos en `videos/portadas.json`; `npm run portadas` crea `public/portadas/<id>.png` (1080×1920).
+Todas llevan la pregunta con el tema en amarillo, el protagonista en 3D y el rumbo imaginado en aguamarina a trazos. Lo importante cabe entre y 240 y 1680, la parte que se ve en la cuadrícula del perfil.
+
+Para un vídeo nuevo:
+
+1. Añade una entrada a `videos/portadas.json`, su escena y cielo en `src/portada/scenes.ts` y su rumbo en `ROUTE` (`src/portada/Portada.tsx`). Ejecuta `npm run portadas`.
+2. Pon `"cover": "portadas/<id>.png"` en el JSON del vídeo: la portada sale en el último medio segundo, después de `duration`.
+3. `npm run render` imprime el `thumbnailOffset` que hay que poner en Buffer.

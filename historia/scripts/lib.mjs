@@ -6,6 +6,8 @@ export function load(file) {
   const ep = JSON.parse(fs.readFileSync(file, 'utf8'));
   if (ep.lines) {
     if (ep.lines.some((l) => l.tag === 'real') && !fs.existsSync(ep.sources ?? '')) throw new Error('Hay hechos reales y falta el archivo de fuentes');
+    // La portada ocupa el último medio segundo del vídeo
+    if (ep.cover && !fs.existsSync(`public/${ep.cover}`)) throw new Error(`Falta la portada public/${ep.cover}: npm run portadas`);
     return ep;
   }
   ep.beats.forEach((b, i) => {

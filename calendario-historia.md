@@ -22,11 +22,12 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 |---|---|---|---|
 | Colón se da la vuelta (colon-v1) | Instagram | 25-12-2026, 19:00 | Programado |
 | Colón se da la vuelta (colon-v1) | YouTube | 26-12-2026, 19:00 | Programado |
+| Los dinosaurios no se extinguen (dinosaurios-v2) | Instagram | 26-12-2026, 19:00 | Programado |
+| Los dinosaurios no se extinguen (dinosaurios-v2) | YouTube | 27-12-2026, 19:03 | Programado |
 
 ## Próximos huecos
 | Instagram | YouTube | Tema | Estado |
 |---|---|---|---|
-| 26-12-2026, 19:00 | 27-12-2026, 19:03 | Los dinosaurios no se extinguen | En el hilo de guiones |
 | 27-12-2026, 19:00 | 28-12-2026, 19:06 | Por decidir | Falta guion |
 | 28-12-2026, 19:00 | 29-12-2026, 19:09 | Por decidir | Falta guion |
 | 29-12-2026, 19:00 | 30-12-2026, 19:12 | Por decidir | Falta guion |

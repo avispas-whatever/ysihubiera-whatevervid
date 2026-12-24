@@ -16,8 +16,8 @@ export function puppet(scene: THREE.Object3D, k: Look) {
   if (k.collar) { const c = mesh(new THREE.TorusGeometry(0.2, 0.085, 12, 30), mat(k.collar, {roughness: 1}), 0, 1.5, 0, torso); c.rotation.x = Math.PI / 2; c.scale.set(1.25, 1, 1); }
   mesh(cyl(0.13, 0.17, 0.14), SKIN, 0, 1.56, 0, torso);
   mesh(ball(0.235), SKIN, 0, 0.18, 0, head).scale.set(1, 1.14, 0.98);
-  mesh(ball(0.228), HAIR, 0, k.longHair ? 0.14 : 0.24, 0.05, head).scale.set(1.08, 1.05, 0.95);
-  if (k.longHair) for (const s of [-1, 1]) mesh(ball(0.11), HAIR, s * 0.2, 0.05, 0.02, head).scale.set(0.75, 1.75, 1.15);
+  mesh(ball(0.228), HAIR, 0, k.longHair ? 0.17 : 0.24, 0.05, head).scale.set(1.04, 1, 0.92);
+  if (k.longHair) for (const s of [-1, 1]) mesh(ball(0.11), HAIR, s * 0.19, 0.09, 0.02, head).scale.set(0.7, 1.5, 1.05);
   else for (const s of [-1, 1]) mesh(ball(0.062), SKIN, s * 0.245, 0.16, -0.01, head).scale.set(0.6, 1.15, 0.9);
   mesh(ball(0.2), SKIN, 0, 0, -0.1, head).scale.set(0.88, 0.85, 0.85);
   mesh(ball(0.058), mat('#E58A6B'), 0, 0.15, -0.26, head);
@@ -38,7 +38,7 @@ export function puppet(scene: THREE.Object3D, k: Look) {
     root.position.set(p.x, y, p.z); root.rotation.z = 0.02 * Math.sin(p.t * 1.3 + (p.seed ?? 0));
     torso.rotation.y = -0.45 * p.head; head.rotation.set(0.1 * p.head, -Math.PI * 0.93 * p.head, 0.05 * Math.sin(p.t * 1.7 + (p.seed ?? 0)) + smug * 0.14 * p.head);
     eyes.forEach((e) => e.scale.setScalar(1 + 0.4 * fright - 0.12 * smug));
-    brows.forEach((b, i) => { const s = i ? 1 : -1; b.position.y = 0.3 + 0.035 * fright; b.rotation.z = Math.PI / 2 - s * (0.35 * fright - 0.3 * smug); });
+    brows.forEach((b, i) => { const s = i ? 1 : -1; b.position.y = 0.3 + 0.035 * fright + (i ? 0.045 : 0.01) * smug; b.rotation.z = Math.PI / 2 - s * (0.35 * fright + 0.12 * smug); });
     mouth.scale.set(0.8 + 0.3 * p.mouth + 0.4 * smug, 0.25 + p.mouth + 0.35 * fright, 0.5);
     for (const a of arms) {
       const hand = p.hands[a.s < 0 ? 0 : 1], sh = V(p.x + a.s * 0.34, 1.4 + y, p.z), mid = sh.clone().lerp(hand, 0.5).add(V(a.s * 0.08, -0.08, 0.04));

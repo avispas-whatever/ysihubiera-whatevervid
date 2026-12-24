@@ -41,7 +41,7 @@ export function buildShip(canvas: HTMLCanvasElement, w: number, h: number) {
   const seaGeo = new THREE.PlaneGeometry(520, 520, 150, 150); seaGeo.rotateX(-Math.PI / 2); const base = (seaGeo.attributes.position.array as Float32Array).slice();
   const seaMat = mat('#1F86A8', {flatShading: true, roughness: 0.45}); const sea = mesh(seaGeo, seaMat, 0, -4.6, 0, out); sea.castShadow = sea.receiveShadow = false;
   const basic = (c: string) => new THREE.MeshBasicMaterial({color: c, fog: false, toneMapped: false, transparent: true});
-  const sun = mesh(new THREE.CircleGeometry(24, 40), basic('#FFF3C4'), -150, 62, -430, out), moon = mesh(new THREE.CircleGeometry(17, 40), basic('#F6F1DC'), 128, 150, -430, out);
+  const sun = mesh(new THREE.CircleGeometry(24, 40), basic('#FFF3C4'), -122, 66, -430, out), moon = mesh(new THREE.CircleGeometry(17, 40), basic('#F6F1DC'), -112, 104, -430, out);
   const sp: number[] = []; for (let i = 0; i < 500; i++) { const a = rnd(i) * Math.PI * 2, e = 0.03 + rnd(i + 900) * 1.1; sp.push(500 * Math.cos(e) * Math.sin(a), 500 * Math.sin(e), 500 * Math.cos(e) * Math.cos(a)); }
   const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.Float32BufferAttribute(sp, 3));
   const starMat = new THREE.PointsMaterial({color: '#fff', size: 3.4, sizeAttenuation: false, fog: false, transparent: true}); out.add(new THREE.Points(sg, starMat));
@@ -62,9 +62,9 @@ export function buildShip(canvas: HTMLCanvasElement, w: number, h: number) {
   const dk = mesh(new THREE.ExtrudeGeometry(deck, {depth: 0.2, bevelEnabled: false}), mat('#A8703F'), 0, D - 0.2, -1.05, scene); dk.rotation.x = -Math.PI / 2;
   const edge = deck.getPoints(26).slice(1); for (let i = 1; i < edge.length; i++) { const a = edge[i - 1], b = edge[i], L = a.distanceTo(b), m = mesh(box(L + 0.05, 0.75, 0.12), i % 2 ? WOOD : WOOD2, (a.x + b.x) / 2, D + 0.36, -1.05 - (a.y + b.y) / 2, scene); m.rotation.y = Math.atan2(b.y - a.y, b.x - a.x); }
   const rig = new THREE.Group(); scene.add(rig); rig.position.set(0.95, 0, -6.4);
-  mesh(cyl(0.13, 0.19, 12), WOOD2, 0, 5, 0, rig); const yard = mesh(cyl(0.07, 0.07, 5.6), WOOD2, 0, 7.6, -0.1, rig); yard.rotation.z = Math.PI / 2;
-  const sail = mesh(sailGeo(4.9, 4.4, 0.7), SAIL, 0, 5.35, -0.2, rig);
-  for (const [cw, ch] of [[0.5, 2.7], [2.7, 0.5]]) { const g = new THREE.PlaneGeometry(cw, ch, 10, 10), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const u = p.getX(i) / 2.45, v = p.getY(i) / 2.2; p.setZ(i, -0.7 * (1 - u * u) * (1 - v * v * 0.8) + 0.03); } g.computeVertexNormals(); mesh(g, RED, 0, 5.35, -0.2, rig); }
+  mesh(cyl(0.13, 0.19, 12), WOOD2, 0, 5, 0, rig); const yard = mesh(cyl(0.07, 0.07, 5.6), WOOD2, 0, 7.42, 0.95, rig); yard.rotation.z = Math.PI / 2;
+  const sail = mesh(sailGeo(4.9, 4.4, 0.7), SAIL, 0, 5.2, 0.95, rig);
+  for (const [cw, ch] of [[0.42, 2.1], [2.1, 0.42]]) { const g = new THREE.PlaneGeometry(cw, ch, 10, 10), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const u = p.getX(i) / 2.45, v = (p.getY(i) - 0.45) / 2.2; p.setZ(i, -0.7 * (1 - u * u) * (1 - v * v * 0.8) + 0.03); } g.computeVertexNormals(); mesh(g, RED, 0, 4.75, 0.95, rig); }
   sail.castShadow = false; rig.traverse((o) => { o.castShadow = false; });
   const rope = new THREE.LineBasicMaterial({color: '#4A2E17'}); for (const s of [-1, 1]) for (const k of [0, 0.45, 0.9]) scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([V(s * 3.05, D + 0.7, -4.6 - k), V(0.95, 8.6, -6.4)]), rope));
   // farol, reloj de arena y cuaderno sobre la baranda

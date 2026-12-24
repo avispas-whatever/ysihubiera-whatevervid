@@ -1,5 +1,5 @@
 import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
-import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {clamp, ease, SAFE} from '../theme';
 import {stateAt} from './state';
 import type {Comedy, Line} from './types';
@@ -108,6 +108,7 @@ export const Comedia: React.FC<Comedy> = (ep) => {
       {line?.tag && <Tag tag={line.tag} />}
       {line?.stat && <Stat line={line} t={t} up={ep.layout === 'subsBelow'} />}
       {line && speaker && <Bubble line={line} t={t} />}
+      {ep.cover && t >= ep.duration && <Img src={staticFile(ep.cover)} style={{position: 'absolute', inset: 0}} />}
       {ep.audio && <Audio src={staticFile(ep.audio)} />}
     </AbsoluteFill>
   );

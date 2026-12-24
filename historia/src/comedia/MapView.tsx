@@ -6,7 +6,7 @@ type P = [number, number];
 export type MapShot = {
   from: number; to: number; center: P; ppd: number; zoomTo?: number;
   routes?: {points: P[]; at: number; dur: number; kind: 'real' | 'imagined' | 'ghost'; icon?: 'ship' | 'potato'}[];
-  places?: {at: P; name: string; side: 'left' | 'right' | 'up' | 'down'; delay?: number}[];
+  places?: {at: P; name: string; side: 'left' | 'right' | 'up' | 'down'; delay?: number; noDot?: boolean}[];
   measure?: {a: P; b: P; at: number};
   book?: {at: number; swap: number; old: string; now: string};
 };
@@ -43,7 +43,7 @@ export const MapView: React.FC<{shot: MapShot; t: number}> = ({shot, t}) => {
           <path d={smooth(pts)} mask={`url(#${id})`} fill="none" stroke={COLORS[r.kind]} strokeWidth={r.kind === 'ghost' ? 8 : 14} strokeLinecap="round" strokeDasharray={r.kind === 'real' ? undefined : '26 24'} opacity={r.kind === 'ghost' ? 0.7 : 1} />
           {r.icon && <g transform={`translate(${x} ${y - 14 + 4 * Math.sin(t * 4)}) rotate(${4 * Math.sin(t * 3)})`}>{r.icon === 'ship' ? <Ship flip={x1 < x0} /> : <Potato />}</g>}</g>; })}
       {shot.places?.map((p, i) => { const [x, y] = xy(p.at), f = ease((s - (p.delay ?? 0)) / 0.3); if (f <= 0) return null; const [dx, dy, an] = {left: [-26, 14, 'end'], right: [26, 14, 'start'], up: [0, -34, 'middle'], down: [0, 62, 'middle']}[p.side] as [number, number, any];
-        return <g key={i} opacity={f}><circle cx={x} cy={y} r="13" fill="#FFF7E2" stroke={INK} strokeWidth="7" /><text x={x + dx} y={y + dy} textAnchor={an} fontSize="42" fontWeight="900" fill={INK} stroke="#F3E2B8" strokeWidth="10" paintOrder="stroke fill" strokeLinejoin="round">{p.name}</text></g>; })}
+        return <g key={i} opacity={f}>{!p.noDot && <circle cx={x} cy={y} r="13" fill="#FFF7E2" stroke={INK} strokeWidth="7" />}<text x={x + dx} y={y + dy} textAnchor={an} fontSize="42" fontWeight="900" fill={INK} stroke="#F3E2B8" strokeWidth="10" paintOrder="stroke fill" strokeLinejoin="round">{p.name}</text></g>; })}
       {shot.book && s > shot.book.at && (() => { const b = shot.book, a = ease((s - b.at) / 0.35), sw = ease((s - b.swap) / 0.3);
         return <g transform={`translate(520 ${800 + 500 * (1 - a)}) rotate(${-4 + 2 * Math.sin(t)}) scale(${a})`}>
           <path d="M-230 -290H215Q240 -290 240 -265V290H-230Z" fill="#8F1D2C" stroke={INK} strokeWidth="9" /><path d="M-230 252H240V290H-230Z" fill="#FFF7E2" stroke={INK} strokeWidth="7" /><path d="M-188 -286V250" stroke={INK} strokeWidth="6" opacity=".5" />

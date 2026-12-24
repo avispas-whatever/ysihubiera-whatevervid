@@ -16,6 +16,8 @@
 - YouTube «Y si hubiera pasado», 23:14, sin etiqueta de IA: https://www.youtube.com/watch?v=2RwD7aohMBo
 - TikTok: pendiente de conectar la cuenta.
 
+Decisión de Carles (24-12-2026): los próximos vídeos se publican sin etiqueta de IA, también en Instagram.
+
 Miniatura: segundo 1 (`thumbnailOffset` 1000). Los vídeos de historia nunca van en las cuentas de inversión.
 
 **Instagram y TikTok**
@@ -29,3 +31,18 @@ Miniatura: segundo 1 (`thumbnailOffset` 1000). Los vídeos de historia nunca van
 > #titanic #historia #ysihubiera #curiosidades #sabiasque
 
 **YouTube Shorts.** Título: `¿Y si el Titanic no se hubiera estrellado? 🚢 #shorts`. Descripción: el mismo texto.
+
+### Colón (`h06-colon`), pendiente del OK de Carles al vídeo
+Archivo: `historia/colon-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 58250. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si Colón se hubiera dado la vuelta? ⛵
+>
+> 🟠 Lo que pasó, según su diario.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) El Apolo 11 sin combustible B) El asteroide que pasó de largo
+>
+> #colon #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si Colón se hubiera dado la vuelta? ⛵ #shorts`.

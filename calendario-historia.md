@@ -1,10 +1,15 @@
 # Calendario del canal Historia
 
-Horas peninsulares (Europe/Madrid). Mínimo una publicación al día, a las 19:00, en Instagram (ysihubiera.pasado) y en YouTube («Y si hubiera pasado»), con el mismo vídeo y el mismo texto. TikTok está sin conectar.
+Horas peninsulares (Europe/Madrid). Mínimo una publicación al día, en Instagram (ysihubiera.pasado) a las 19:00 y en YouTube («Y si hubiera pasado») al día siguiente, con el mismo vídeo y el mismo texto. TikTok está sin conectar.
 
 Un vídeo solo se programa cuando Carles lo ha dado por bueno. El calendario del canal Inversión está en `calendario.md`.
 
 Marca de contenido generado con IA: no se pone en ninguna red, por decisión de Carles del 24-12-2026. El Titanic se publicó en Instagram con ella, antes de esa decisión.
+
+## Límite de YouTube en Buffer
+El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, el Short no se retrasa: falla con un error y hay que reintentarlo ([Buffer](https://support.buffer.com/articles/temporary-youtube-shorts-limits-Ao73PFhXaG), consultado el 24-12-2026). Por eso:
+- El Titanic salió en YouTube el 24-12-2026 a las 23:14, así que Colón va en YouTube el 26-12-2026 a las 19:00, y desde ahí YouTube lleva un día de retraso sobre Instagram.
+- En YouTube, cada vídeo se programa 3 minutos más tarde que el del día anterior, para dejar siempre más de 24 horas. Antes de programar, comprobar la hora real de salida del último.
 
 ## Publicados
 | Vídeo | Red | Fecha y hora | Enlace |
@@ -16,12 +21,12 @@ Marca de contenido generado con IA: no se pone en ninguna red, por decisión de 
 Ninguno.
 
 ## Próximos huecos
-| Fecha y hora | Tema | Estado |
-|---|---|---|
-| 25-12-2026, 19:00 | Colón se da la vuelta | Guion aprobado, vídeo en producción |
-| 26-12-2026, 19:00 | Por decidir | Falta guion |
-| 27-12-2026, 19:00 | Por decidir | Falta guion |
-| 28-12-2026, 19:00 | Por decidir | Falta guion |
-| 29-12-2026, 19:00 | Por decidir | Falta guion |
-| 30-12-2026, 19:00 | Por decidir | Falta guion |
-| 31-12-2026, 19:00 | Por decidir | Falta guion |
+| Instagram | YouTube | Tema | Estado |
+|---|---|---|---|
+| 25-12-2026, 19:00 | 26-12-2026, 19:00 | 27-12-2026, 19:03 | Colón se da la vuelta | Guion aprobado, vídeo en producción |
+| 26-12-2026, 19:00 | 27-12-2026, 19:03 | Por decidir | Falta guion |
+| 27-12-2026, 19:00 | 28-12-2026, 19:06 | Por decidir | Falta guion |
+| 28-12-2026, 19:00 | 29-12-2026, 19:09 | Por decidir | Falta guion |
+| 29-12-2026, 19:00 | 30-12-2026, 19:12 | Por decidir | Falta guion |
+| 30-12-2026, 19:00 | 31-12-2026, 19:15 | Por decidir | Falta guion |
+| 31-12-2026, 19:00 | 01-01-2027, 19:18 | Por decidir | Falta guion |

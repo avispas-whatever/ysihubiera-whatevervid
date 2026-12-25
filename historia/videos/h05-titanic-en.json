@@ -1,0 +1,48 @@
+{
+  "id": "h05-titanic-en",
+  "lang": "en",
+  "composition": "Comedia",
+  "episode": "capitan",
+  "character": "officer",
+  "layout": "subsBelow",
+  "tone": "serio",
+  "duration": 56.5,
+  "cues": {"sight": 7.52, "turn": 10.06, "ugh": 14.62, "panic": 16.02, "crash": 17.86, "black": 18.31, "rewind": 28.7, "take2": 31.58, "dodge": 34.64, "brag": 37.82, "dawn": 37.92, "punch": 49.07},
+  "lines": [
+    {"from": 0, "to": 3.43, "who": "hook", "text": "What if the Titanic had *never hit* the iceberg?"},
+    {"from": 3.43, "to": 7.52, "who": "narrator", "tag": "real", "text": "April 14, 1912, *11:40 PM*."},
+    {"from": 7.52, "to": 9.76, "who": "narrator", "tag": "real", "text": "The lookout spots *an iceberg*.", "stat": ["500 yards", "away, approx."]},
+    {"from": 9.76, "to": 14.62, "who": "narrator", "tag": "real", "text": "The officer turns hard, but the ship *can't clear it*.", "stat": ["37 s", "to turn, approx."]},
+    {"from": 14.92, "to": 16.02, "who": "captain", "text": "Shit."},
+    {"from": 18.31, "to": 22.07, "who": "black", "tag": "real", "text": "In *2 hours and 40 minutes*, the ship goes down"},
+    {"from": 22.07, "to": 28.7, "who": "black", "tag": "real", "text": "*1,490* dead out of 2,201 people on board"},
+    {"from": 28.7, "to": 31.58, "who": "narrator", "text": "Let's go back to *one minute before* the warning."},
+    {"from": 31.58, "to": 35.44, "who": "narrator", "tag": "imagined", "text": "With one more minute, there's *room to turn*.", "stat": ["0.7 miles", "away"]},
+    {"from": 35.44, "to": 37.92, "who": "narrator", "tag": "imagined", "text": "The iceberg *slides past*."},
+    {"from": 37.92, "to": 41.19, "who": "narrator", "tag": "imagined", "text": "The ship reaches *New York* right on schedule.", "stat": ["April 17", "1912"]},
+    {"from": 41.19, "to": 45.1, "who": "narrator", "tag": "real", "text": "But it *didn't carry enough lifeboats* for everyone on board.", "stat": ["1,178", "seats for 2,201 people"]},
+    {"from": 45.1, "to": 49.07, "who": "narrator", "tag": "real", "text": "The sinking led to a new rule: *lifeboats for all*.", "stat": ["1914", "London convention"]},
+    {"from": 49.07, "to": 52.61, "who": "narrator", "tag": "imagined", "text": "And with no shipwreck, *we'd never have gotten the movie!*"},
+    {"from": 52.61, "to": 56.5, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+  ],
+  "narration": {
+    "file": "titanic-narracion-dan-en.mp3",
+    "clips": [
+      {"at": 0.15, "from": 0.0, "to": 2.83},
+      {"at": 3.43, "from": 3.27, "to": 9.15},
+      {"at": 9.76, "from": 9.31, "to": 12.87},
+      {"at": 14.92, "from": 13.0, "to": 13.79},
+      {"at": 18.61, "from": 14.0, "to": 23.09},
+      {"at": 28.7, "from": 23.46, "to": 25.74},
+      {"at": 31.58, "from": 25.94, "to": 28.2},
+      {"at": 35.44, "from": 28.35, "to": 30.23},
+      {"at": 37.92, "from": 30.39, "to": 32.76},
+      {"at": 41.19, "from": 32.94, "to": 36.35},
+      {"at": 45.1, "from": 36.55, "to": 40.02},
+      {"at": 49.07, "from": 40.25, "to": 43.19},
+      {"at": 52.61, "from": 43.35, "to": 45.72}
+    ]
+  },
+  "cover": "portadas/h05-titanic-en.png",
+  "sources": "fuentes/h01-titanic.md"
+}

@@ -40,11 +40,11 @@ No se publican solos. Falta cambiar los vídeos por los de la música nueva y de
 
 | Vídeo | Instagram | YouTube | Post de Instagram | Post de YouTube |
 |---|---|---|---|---|
-| Luna soviética (luna-sovietica-v1) | 01-01-2027 | 02-01-2027, 19:21 | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
-| Neandertales (neandertales-v1) | 02-01-2027 | 03-01-2027, 19:24 | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
-| Hitler gana la guerra (hitler-gana-v1) | 03-01-2027 | 04-01-2027, 19:27 | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
-| Aztecas (aztecas-v1) | 04-01-2027 | 05-01-2027, 19:30 | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
-| Sin Luna (sin-luna-v1) | 05-01-2027 | 06-01-2027, 19:33 | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
+| Luna soviética (luna-sovietica-v2) | 01-01-2027 | 02-01-2027, 19:21 | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
+| Neandertales (neandertales-v2) | 02-01-2027 | 03-01-2027, 19:24 | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
+| Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 | 04-01-2027, 19:27 | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
+| Aztecas (aztecas-v2) | 04-01-2027 | 05-01-2027, 19:30 | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
+| Sin Luna (sin-luna-v2) | 05-01-2027 | 06-01-2027, 19:33 | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
 | Sin dinero | 06-01-2027 | 07-01-2027, 19:36 | En corrección, sin borrador | |
 | Napoleón en Rusia (napoleon-rusia-v1) | 07-01-2027 | 08-01-2027, 19:39 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
 | Continentes unidos (continentes-unidos-v1) | 08-01-2027 | 09-01-2027, 19:42 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |

@@ -33,7 +33,7 @@ Si Remotion no puede descargar su navegador: `REMOTION_BROWSER=/ruta/a/chrome-he
 Colón (`videos/h06-colon.json`) es el ejemplo. Escenarios en `WORLDS` (`src/comedia/Comedia.tsx`): `bridge` (Titanic) y `ship` (nao de 1492).
 - `src/comedia/puppet.ts`: personaje con colores, pelo y sombrero configurables; se mueve con giro de cabeza, cejas, boca y manos.
 - `src/comedia/MapView.tsx`: mapas animados desde el campo `maps` del JSON (encuadre, rutas, lugares, medida y libro), sin tocar código. Mapa base en `land.json` (Natural Earth).
-- `audio/make_soft.py` (la que usa `tone: "serio"`): música continua, sin cortes; `"music"` en el JSON elige `piano`, `marimba` o `noche`.
+- `audio/make_soft.py` (la que usa `tone: "serio"`): música continua, sin cortes; `"music"` en el JSON elige `piano`, `marimba`, `noche`, `funk`, `aventura` (la elegida por Carles el 25-12-2026) o `tropical`. Temas delicados (11S, Chernóbil, covid, peste negra): `piano`. Cada corte de `narration.clips` admite `"file"`; el final común es `sigueme-luca.mp3`.
 - `audio/make_serious.py` (antigua): sin `crash` en `cues`, usa `night`, `land`, `take2`, `dodge` y `punch`.
 - Cámara libre por planos: `stage.ts` (`view`) y la lista `shotAt` de `dino.ts`, donde cada plano tiene nombre, inicio, posición y punto de mira. Es el modelo para los vídeos nuevos.
 - Muchos escenarios en un vídeo: `roma.ts` (lista `SHOTS` con decorado, cielo, luz y cámara de cada plano) y `romaPiezas.ts` (personas con accesorios, vapor, tren, Coliseo, águila, globo terráqueo, multitudes).

@@ -63,4 +63,4 @@ Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de You
 
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| Titanic (titanic-en-v1) | Instagram | 25-12-2026, 23:00 (17:00 en Nueva York) | Programado |
+| Titanic (titanic-en-v2) | Instagram | 25-12-2026, 23:00 (17:00 en Nueva York) | Programado |

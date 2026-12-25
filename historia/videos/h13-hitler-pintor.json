@@ -4,7 +4,7 @@
   "episode": "pintor",
   "world": "pintor",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 64.5,
   "cues": {
     "fall": 3.1,
@@ -58,7 +58,7 @@
     {"from": 54.93, "to": 55.67, "who": "narrator", "tag": "imagined", "text": "¿Y *él*?"},
     {"from": 55.67, "to": 58.65, "who": "narrator", "tag": "imagined", "text": "En un museo de pueblo hay *un paisaje sin gente*."},
     {"from": 58.65, "to": 60.86, "who": "narrator", "tag": "imagined", "text": "*Nadie* se para a mirarlo."},
-    {"from": 60.86, "to": 64.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 60.86, "to": 64.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "hitler-narracion-luca.mp3",
@@ -73,7 +73,7 @@
       {"at": 42.82, "from": 42.37, "to": 47.07},
       {"at": 47.72, "from": 47.33, "to": 54.24},
       {"at": 54.93, "from": 54.46, "to": 59.79},
-      {"at": 60.86, "from": 60.04, "to": 62.37}
+      {"at": 60.86, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h13-hitler-pintor.png",

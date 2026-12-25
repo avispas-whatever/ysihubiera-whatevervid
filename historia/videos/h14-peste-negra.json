@@ -4,7 +4,7 @@
   "episode": "peste",
   "world": "peste",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "piano",
   "duration": 48.0,
   "cues": {
     "fall": 3.65,
@@ -46,7 +46,7 @@
     {"from": 34.54, "to": 37.53, "who": "narrator", "tag": "imagined", "text": "Se visita en globo, y está *prohibido bajar*."},
     {"from": 37.53, "to": 40.35, "who": "narrator", "tag": "imagined", "text": "En Notre Dame vive una familia *de osos*."},
     {"from": 40.35, "to": 44.33, "who": "narrator", "tag": "imagined", "text": "Y en una torre, cada noche, alguien *enciende una vela*."},
-    {"from": 44.33, "to": 48.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 44.33, "to": 48.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "peste-negra-narracion-luca.mp3",
@@ -61,7 +61,7 @@
       {"at": 31.38, "from": 30.38, "to": 36.22},
       {"at": 37.53, "from": 36.46, "to": 38.98},
       {"at": 40.35, "from": 39.07, "to": 42.45},
-      {"at": 44.33, "from": 42.79, "to": 45.11}
+      {"at": 44.33, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h14-peste-negra.png",

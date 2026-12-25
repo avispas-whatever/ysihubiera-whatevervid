@@ -4,7 +4,7 @@
   "episode": "pangea",
   "world": "pangea",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 54.0,
   "cues": {
     "fall": 3.03,
@@ -52,7 +52,7 @@
     {"from": 42.22, "to": 45.82, "who": "narrator", "tag": "imagined", "text": "Y en la última playa, una niña lanza *una botella* al mar."},
     {"from": 45.82, "to": 48.4, "who": "narrator", "tag": "imagined", "text": "Años después, la botella *vuelve*."},
     {"from": 48.4, "to": 49.94, "who": "narrator", "tag": "imagined", "text": "Por *el otro lado*."},
-    {"from": 49.94, "to": 54.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 49.94, "to": 54.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "continentes-unidos-narracion-luca.mp3",
@@ -68,7 +68,7 @@
       {"at": 38.44, "from": 37.69, "to": 41.18},
       {"at": 42.22, "from": 41.29, "to": 47.06},
       {"at": 48.4, "from": 47.24, "to": 48.29},
-      {"at": 49.94, "from": 48.54, "to": 50.83}
+      {"at": 49.94, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h26-continentes-unidos.png",

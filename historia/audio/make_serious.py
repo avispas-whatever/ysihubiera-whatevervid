@@ -75,10 +75,13 @@ env = np.minimum(1, np.minimum(np.arange(n) / 2400, (n - np.arange(n)) / 1200))[
 bed[i0:i0 + n] = bed[i0:i0 + n] * .3 + (filt(rev, 3500) * .8 + rise[:, None] * .22) * env
 mix = filt(bed + hits, 28, "high") * .95
 if "narration" in E:
-    path = os.path.join(os.environ.get("VOCES_AUDIO", "/mnt/project-files/voces/elevenlabs"), E["narration"]["file"])
-    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
-    src = np.frombuffer(raw, np.float32); src = src / np.sqrt(np.mean(src[np.abs(src) > .02] ** 2)) * .21; talk = np.zeros((N, 2))
+    def voice(name):                                                        # cada grabación entra con el mismo volumen
+        path = os.path.join(os.environ.get("VOCES_AUDIO", "/mnt/project-files/voces/elevenlabs"), name)
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], check=True, capture_output=True).stdout
+        x = np.frombuffer(raw, np.float32); return x / np.sqrt(np.mean(x[np.abs(x) > .02] ** 2)) * .21
+    talk = np.zeros((N, 2)); files = {n: voice(n) for n in {c.get("file", E["narration"]["file"]) for c in E["narration"]["clips"]}}
     for c in E["narration"]["clips"]:
+        src = files[c.get("file", E["narration"]["file"])]
         x = src[int(c["from"] * SR):int(c["to"] * SR)].copy(); r = int(.02 * SR); x[:r] *= np.linspace(0, 1, r); x[-r:] *= np.linspace(1, 0, r); add(talk, x, c["at"])
     env = np.clip(filt(np.abs(talk[:, 0]), 2.5, o=1) * 16, 0, 1)[:, None]
     mix = mix * .5 * (1 - .66 * env) + talk * 1.5

@@ -4,7 +4,7 @@
   "episode": "aztecas",
   "world": "aztecas",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 56.5,
   "cues": {
     "fall": 3.19,
@@ -54,7 +54,7 @@
     {"from": 44.64, "to": 47.69, "who": "narrator", "tag": "imagined", "text": "Hoy, la capital del mundo es *Tenochtitlán*."},
     {"from": 47.69, "to": 50.39, "who": "narrator", "tag": "imagined", "text": "Y en su museo hay *una armadura oxidada*."},
     {"from": 50.39, "to": 52.68, "who": "narrator", "tag": "imagined", "text": "Nadie recuerda *de quién era*."},
-    {"from": 52.68, "to": 56.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 52.68, "to": 56.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "aztecas-narracion-luca.mp3",
@@ -71,7 +71,7 @@
       {"at": 40.73, "from": 40.08, "to": 43.74},
       {"at": 44.64, "from": 44.0, "to": 46.74},
       {"at": 47.69, "from": 46.82, "to": 51.21},
-      {"at": 52.68, "from": 51.48, "to": 53.85}
+      {"at": 52.68, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h17-aztecas.png",

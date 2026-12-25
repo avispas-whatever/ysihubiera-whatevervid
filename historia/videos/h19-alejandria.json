@@ -4,7 +4,7 @@
   "episode": "biblio",
   "world": "biblio",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 56.0,
   "cues": {
     "fall": 3.35,
@@ -56,7 +56,7 @@
     {"from": 45.9, "to": 48.63, "who": "narrator", "tag": "imagined", "text": "Alguien lo abre por *la última página*."},
     {"from": 48.63, "to": 49.73, "who": "narrator", "tag": "imagined", "text": "Está *en blanco*."},
     {"from": 49.73, "to": 52.16, "who": "narrator", "tag": "imagined", "text": "Y se está *escribiendo sola*."},
-    {"from": 52.16, "to": 56.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 52.16, "to": 56.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "alejandria-narracion-luca.mp3",
@@ -73,7 +73,7 @@
       {"at": 41.12, "from": 39.89, "to": 44.38},
       {"at": 45.9, "from": 44.53, "to": 46.77},
       {"at": 48.63, "from": 46.95, "to": 49.87},
-      {"at": 52.16, "from": 50.07, "to": 52.37}
+      {"at": 52.16, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h19-alejandria.png",

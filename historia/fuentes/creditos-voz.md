@@ -32,5 +32,6 @@ Carles quiere un aviso cada 25 %: al pasar de 10.000, 20.000 y 30.000, y al lleg
 | 25-12-2026 | Atlántida (`h28`) | 372 | 11.691 |
 | 25-12-2026 | Mamuts (`h29`) | 349 | 12.040 |
 | 25-12-2026 | Sin covid (`h30`) | 368 | 12.408 |
+| 25-12-2026 | «Sígueme para más», final común (2 tomas) | 18 | 12.426 |
 
 Avisos dados: 10.000 (25-12-2026).

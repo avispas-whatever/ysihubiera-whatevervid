@@ -4,7 +4,7 @@
   "episode": "trueque",
   "world": "trueque",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 51.0,
   "cues": {
     "fall": 3.09,
@@ -50,7 +50,7 @@
     {"from": 40.85, "to": 42.92, "who": "narrator", "tag": "imagined", "text": "Y una anciana *abre la suya*."},
     {"from": 42.92, "to": 44.46, "who": "narrator", "tag": "imagined", "text": "*Está llena.*"},
     {"from": 44.46, "to": 47.12, "who": "narrator", "tag": "imagined", "text": "Nunca pidió que le devolvieran *ninguno*."},
-    {"from": 47.12, "to": 51.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 47.12, "to": 51.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "sin-dinero-narracion-luca.mp3",
@@ -65,7 +65,7 @@
       {"at": 34.02, "from": 33.45, "to": 39.99},
       {"at": 40.85, "from": 40.13, "to": 43.33},
       {"at": 44.46, "from": 43.49, "to": 45.56},
-      {"at": 47.12, "from": 45.97, "to": 48.3}
+      {"at": 47.12, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h27-sin-dinero.png",

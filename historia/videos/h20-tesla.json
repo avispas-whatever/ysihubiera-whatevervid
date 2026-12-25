@@ -4,7 +4,7 @@
   "episode": "tesla",
   "world": "tesla",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 53.5,
   "cues": {
     "fall": 3.68,
@@ -50,7 +50,7 @@
     {"from": 39.98, "to": 43.38, "who": "narrator", "tag": "imagined", "text": "Hoy, la Tierra brilla tanto que *ya no existe la noche*."},
     {"from": 43.38, "to": 45.52, "who": "narrator", "tag": "imagined", "text": "Se la ve *desde otras estrellas*."},
     {"from": 45.52, "to": 49.82, "who": "narrator", "tag": "imagined", "text": "Y desde una de ellas, alguien acaba de *encender la luz*."},
-    {"from": 49.82, "to": 53.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 49.82, "to": 53.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "tesla-narracion-luca.mp3",
@@ -65,7 +65,7 @@
       {"at": 34.74, "from": 33.59, "to": 38.53},
       {"at": 39.98, "from": 38.69, "to": 43.93},
       {"at": 45.52, "from": 43.97, "to": 47.57},
-      {"at": 49.82, "from": 47.89, "to": 50.22}
+      {"at": 49.82, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h20-tesla.png",

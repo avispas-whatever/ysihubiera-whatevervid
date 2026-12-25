@@ -4,7 +4,7 @@
   "episode": "once",
   "world": "once",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "piano",
   "duration": 60.0,
   "cues": {
     "fall": 3.33,
@@ -58,7 +58,7 @@
     {"from": 46.74, "to": 49.32, "who": "narrator", "tag": "imagined", "text": "ya asoman *por encima de las nubes*."},
     {"from": 49.32, "to": 53.08, "who": "narrator", "tag": "imagined", "text": "Y aquel martes, casi 3.000 personas *volvieron a casa*."},
     {"from": 53.08, "to": 55.93, "who": "narrator", "tag": "imagined", "text": "Nadie sabe que había *algo que recordar*."},
-    {"from": 55.93, "to": 60.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 55.93, "to": 60.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "once-s-narracion-luca.mp3",
@@ -74,7 +74,7 @@
       {"at": 39.74, "from": 39.21, "to": 43.1},
       {"at": 43.83, "from": 43.33, "to": 48.52},
       {"at": 49.32, "from": 48.64, "to": 54.65},
-      {"at": 55.93, "from": 55.1, "to": 57.41}
+      {"at": 55.93, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h12-11s.png",

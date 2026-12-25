@@ -4,7 +4,7 @@
   "episode": "internet",
   "world": "internet",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 69.0,
   "cues": {
     "fall": 2.89,
@@ -62,7 +62,7 @@
     {"from": 59.12, "to": 61.15, "who": "narrator", "tag": "imagined", "text": "para ver *el vídeo de un gato*."},
     {"from": 61.15, "to": 64.15, "who": "narrator", "tag": "imagined", "text": "Y desde el espacio, la Tierra ya *no es azul*."},
     {"from": 64.15, "to": 65.39, "who": "narrator", "tag": "imagined", "text": "Es *blanca*."},
-    {"from": 65.39, "to": 69.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 65.39, "to": 69.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "internet-narracion-luca.mp3",
@@ -79,7 +79,7 @@
       {"at": 51.17, "from": 51.52, "to": 56.74},
       {"at": 56.59, "from": 56.99, "to": 61.35},
       {"at": 61.15, "from": 61.58, "to": 65.52},
-      {"at": 65.39, "from": 65.83, "to": 68.12}
+      {"at": 65.39, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h09-sin-internet.png",

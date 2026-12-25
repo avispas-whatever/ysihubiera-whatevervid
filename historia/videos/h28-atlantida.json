@@ -4,7 +4,7 @@
   "episode": "atlan",
   "world": "atlan",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 49.5,
   "cues": {
     "fall": 2.98,
@@ -48,7 +48,7 @@
     {"from": 37.67, "to": 39.93, "who": "narrator", "tag": "imagined", "text": "Y a los niños les cuentan *una leyenda*:"},
     {"from": 39.93, "to": 43.4, "who": "narrator", "tag": "imagined", "text": "la de un pueblo que vive arriba, *donde se acaba el agua*."},
     {"from": 43.4, "to": 45.38, "who": "narrator", "tag": "imagined", "text": "Casi nadie *se la cree*."},
-    {"from": 45.38, "to": 49.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 45.38, "to": 49.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "atlantida-narracion-luca.mp3",
@@ -63,7 +63,7 @@
       {"at": 32.16, "from": 31.32, "to": 36.54},
       {"at": 37.67, "from": 36.6, "to": 42.03},
       {"at": 43.4, "from": 42.12, "to": 43.5},
-      {"at": 45.38, "from": 43.74, "to": 46.14}
+      {"at": 45.38, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h28-atlantida.png",

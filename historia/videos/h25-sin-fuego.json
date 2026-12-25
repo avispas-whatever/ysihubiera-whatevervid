@@ -4,7 +4,7 @@
   "episode": "fuego",
   "world": "fuego",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 54.5,
   "cues": {
     "fall": 2.7,
@@ -50,7 +50,7 @@
     {"from": 42.25, "to": 45.95, "who": "narrator", "tag": "imagined", "text": "Hasta que, en una tormenta, *un rayo* parte un árbol."},
     {"from": 45.95, "to": 48.71, "who": "narrator", "tag": "imagined", "text": "Una niña se acerca, y *pone las manos*."},
     {"from": 48.71, "to": 50.32, "who": "narrator", "tag": "imagined", "text": "*Está caliente.*"},
-    {"from": 50.32, "to": 54.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 50.32, "to": 54.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "sin-fuego-narracion-luca.mp3",
@@ -67,7 +67,7 @@
       {"at": 38.96, "from": 38.58, "to": 41.57},
       {"at": 42.25, "from": 41.77, "to": 47.92},
       {"at": 48.71, "from": 48.18, "to": 49.2},
-      {"at": 50.32, "from": 49.67, "to": 52.06}
+      {"at": 50.32, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h25-sin-fuego.png",

@@ -41,7 +41,7 @@ Archivo: `historia/colon-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbn
 > 🟠 Lo que pasó, según su diario.
 > 🔵 Lo imaginado, marcado en el vídeo.
 >
-> 💬 ¿Cuál quieres ver después? A) Los dinosaurios no se extinguen B) El Imperio romano nunca cae
+> 💬 ¿Cuál quieres ver después? A) Los dinosaurios no se extinguen B) El Muro de Berlín sigue en pie
 >
 > #colon #historia #ysihubiera #curiosidades #sabiasque
 
@@ -56,7 +56,7 @@ Previsto para el 26 de diciembre a las 19:00. Archivo: `historia/dinosaurios-v2.
 > 🟠 Lo que pasó, según los científicos.
 > 🔵 Lo imaginado, marcado en el vídeo.
 >
-> 💬 ¿Cuál quieres ver después? A) El Imperio romano nunca cae B) Un mundo sin internet
+> 💬 ¿Cuál quieres ver después? A) El Muro de Berlín sigue en pie B) Un mundo sin internet
 >
 > #dinosaurios #historia #ysihubiera #curiosidades #sabiasque
 

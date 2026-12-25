@@ -9,7 +9,7 @@ import {ball, box, cyl, mat, mesh, rnd} from './world';
 const DAY: [string, string] = ['#FCE3BE', '#5FB0DA'], ROOM: [string, string] = ['#3A4654', '#1F2834'], SPACE: [string, string] = ['#0B0F26', '#04050F'], NIGHT: [string, string] = ['#4B3A86', '#10163E'], SEA: [string, string] = ['#2FA3C4', '#8FE0F0'];
 const SHOTS = (q: Q): Shot[] => [
   {n: 'hook', set: 'flood', at: 0, eye: [V(1.1, 1.5, 7.4), V(0.7, 1.6, 6.4)], look: [V(0, 2.1, 0), V(0, 2, 0)], fov: 58, sky: DAY, ground: '#C9BC9E', fog: [30, 170]},
-  {n: 'lab', set: 'lab', at: q.fall, eye: [V(5.4, 6.4, 7.6), V(4.2, 5.4, 6.8)], look: [V(-0.4, 0.8, -1), V(-0.3, 1, -1)], fov: 52, sky: ROOM, light: [1, 2.2]},
+  {n: 'lab', set: 'lab', at: q.fall, eye: [V(4.7, 5, 6.2), V(3.7, 4.3, 5.7)], look: [V(-0.4, 0.8, -1), V(-0.3, 1, -1)], fov: 52, sky: ROOM, light: [1, 2.2]},
   {n: 'term', set: 'lab', at: q.term, eye: [V(-1.75, 1.85, -2), V(-1.45, 1.75, -1.75)], look: [V(0.25, 1.3, 0), V(0.25, 1.3, 0)], fov: 52, sky: ROOM, light: [1, 2.2], sun: V(-3, 5, -4)},
   {n: 'screen', set: 'lab', at: q.screen, eye: [V(0.2, 1.75, 1.75), V(0.05, 1.72, 1.4)], look: [V(0, 1.36, -1.2), V(0, 1.36, -1.2)], fov: 52, sky: ROOM, light: [0.7, 1.1]},
   {n: 'fixed', set: 'lab', at: q.fixed, eye: [V(-2.3, 1.45, -2.9), V(-2.1, 1.45, -2.7)], look: [V(0.25, 1.4, 0.1), V(0.25, 1.4, 0.1)], fov: 54, sky: ROOM, light: [1.1, 2.4], sun: V(-3, 5, -4)},

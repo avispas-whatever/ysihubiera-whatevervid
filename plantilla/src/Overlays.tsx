@@ -18,7 +18,7 @@ export const Header: React.FC<Props> = ({config}) => (
 // Cartel de línea: nombre del producto, fijo durante todo el vídeo
 export const ProductSign: React.FC<Props> = ({config}) => (
   <div style={{position: 'absolute', top: SAFE.top + 10, left: 70, background: C.lime, color: C.bg, borderRadius: 16, padding: '8px 28px', whiteSpace: 'nowrap',
-    fontSize: config.assetName.length > 22 ? 38 : 50, lineHeight: 1.2, fontWeight: 900}}>
+    fontSize: config.assetName.length > 18 ? 42 : 50, lineHeight: 1.2, fontWeight: 900}}>
     {config.assetName}
   </div>
 );

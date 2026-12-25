@@ -26,5 +26,9 @@
   {"id": "h27-sin-dinero", "hook": "¿Y si el", "title": "dinero", "sub": "nunca se hubiera inventado?", "scene": "trueque"},
   {"id": "h28-atlantida", "hook": "¿Y si la", "title": "Atlántida", "sub": "siguiera viva?", "scene": "atlantida"},
   {"id": "h29-mamuts", "hook": "¿Y si los", "title": "mamuts", "sub": "siguieran aquí?", "scene": "mamuts"},
-  {"id": "h30-sin-covid", "hook": "¿Y si", "title": "2020", "sub": "hubiera sido un año normal?", "scene": "covid"}
+  {"id": "h30-sin-covid", "hook": "¿Y si", "title": "2020", "sub": "hubiera sido un año normal?", "scene": "covid"},
+  {"id": "h09-sin-internet-en", "hook": "What if the", "title": "internet", "sub": "had never existed?", "scene": "internet"},
+  {"id": "h11-chernobil-en", "hook": "What if", "title": "Chernobyl", "sub": "had exploded twice?", "scene": "chernobil"},
+  {"id": "h12-11s-en", "hook": "What if", "title": "9/11", "sub": "had never happened?", "scene": "once"},
+  {"id": "h13-hitler-pintor-en", "hook": "What if", "title": "Hitler", "sub": "had gotten into art school?", "scene": "pintor"}
 ]

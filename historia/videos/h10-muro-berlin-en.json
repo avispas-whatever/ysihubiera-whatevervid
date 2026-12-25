@@ -5,8 +5,8 @@
   "episode": "muro",
   "world": "muro",
   "layout": "subsBelow",
-  "tone": "serio",
-  "duration": 69.0,
+  "tone": "serio", "music": "aventura",
+  "duration": 67.7,
   "cues": {
     "fall": 3.19,
     "protest": 3.19,
@@ -38,7 +38,7 @@
     "knock": 62.08,
     "punch": 62.11,
     "ask": 65.01,
-    "fin": 69.0
+    "fin": 67.7
   },
   "lines": [
     {"from": 0, "to": 3.19, "who": "hook", "text": "What if the *Berlin Wall* had never fallen?"},
@@ -67,10 +67,10 @@
     {"from": 56.66, "to": 59.01, "who": "narrator", "tag": "imagined", "text": "Nobody remembers *what's on the other side*."},
     {"from": 59.01, "to": 62.08, "who": "narrator", "tag": "imagined", "text": "And a little girl *presses her ear* to the concrete."},
     {"from": 62.08, "to": 65.01, "who": "narrator", "tag": "imagined", "text": "On the other side, *someone is knocking*."},
-    {"from": 65.01, "to": 69.0, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+    {"from": 65.01, "to": 67.7, "who": "narrator", "text": "*Follow for more*."}
   ],
   "narration": {
-    "file": "muro-narracion-dan-en.mp3",
+    "file": "muro-narracion-dan-en-sigueme.mp3",
     "clips": [
       {"at": 0.15, "from": 0.0, "to": 2.69},
       {"at": 3.19, "from": 3.22, "to": 11.07},
@@ -85,7 +85,7 @@
       {"at": 49.83, "from": 49.38, "to": 52.85},
       {"at": 53.5, "from": 53.09, "to": 58.4},
       {"at": 59.01, "from": 58.58, "to": 64.13},
-      {"at": 65.01, "from": 64.53, "to": 67.08}
+      {"at": 65.01, "from": 67.42, "to": 68.54}
     ]
   },
   "cover": "portadas/h10-muro-berlin-en.png",

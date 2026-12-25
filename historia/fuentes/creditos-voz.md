@@ -32,6 +32,11 @@ Carles quiere un aviso cada 25 %: al pasar de 10.000, 20.000 y 30.000, y al lleg
 | 25-12-2026 | Atlántida (`h28`) | 372 | 11.691 |
 | 25-12-2026 | Mamuts (`h29`) | 349 | 12.040 |
 | 25-12-2026 | Sin covid (`h30`) | 368 | 12.408 |
-| 25-12-2026 | «Sígueme para más», final común (2 tomas) | 18 | 12.426 |
+| 25-12-2026 | Sin internet en inglés (`h09-en`, voz Dan) | 489 | 12.897 |
+| 25-12-2026 | Chernóbil en inglés (`h11-en`, voz Dan) | 480 | 13.377 |
+| 25-12-2026 | 11S en inglés (`h12-en`, voz Dan) | 476 | 13.853 |
+| 25-12-2026 | Hitler en Bellas Artes en inglés (`h13-en`, voz Dan) | 461 | 14.314 |
+| 25-12-2026 | Cierre «Follow for more» en inglés, común a los seis vídeos (voz Dan) | 8 | 14.322 |
+| 25-12-2026 | «Sígueme para más», final común (2 tomas) | 18 | 14.340 |
 
 Avisos dados: 10.000 (25-12-2026).

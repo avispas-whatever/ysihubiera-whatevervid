@@ -21,13 +21,13 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| Colón se da la vuelta (colon-v1) | YouTube | 26-12-2026, 19:00 | Programado |
-| Los dinosaurios no se extinguen (dinosaurios-v2) | Instagram | 26-12-2026, 19:00 | Programado |
-| Los dinosaurios no se extinguen (dinosaurios-v2) | YouTube | 27-12-2026, 19:03 | Programado |
-| Un mundo sin internet (sin-internet-v1, recomprimido a 90 MB por el límite de 100 MB de Buffer) | Instagram | 27-12-2026, 19:00 | Programado |
-| Un mundo sin internet (sin-internet-v1) | YouTube | 28-12-2026, 19:06 | Programado |
-| El Muro de Berlín sigue en pie (muro-berlin-v2) | Instagram | 28-12-2026, 19:00 | Programado |
-| El Muro de Berlín sigue en pie (muro-berlin-v2) | YouTube | 29-12-2026, 19:09 | Programado |
+| Colón se da la vuelta (colon-v2) | YouTube | 26-12-2026, 19:00 | Programado |
+| Los dinosaurios no se extinguen (dinosaurios-v3) | Instagram | 26-12-2026, 19:00 | Programado |
+| Los dinosaurios no se extinguen (dinosaurios-v3) | YouTube | 27-12-2026, 19:03 | Programado |
+| Un mundo sin internet (sin-internet-v2, recomprimido a 90 MB por el límite de 100 MB de Buffer) | Instagram | 27-12-2026, 19:00 | Programado |
+| Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:06 | Programado |
+| El Muro de Berlín sigue en pie (muro-berlin-v3) | Instagram | 28-12-2026, 19:00 | Programado |
+| El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 29-12-2026, 19:09 | Programado |
 | Chernóbil explota dos veces (chernobil-v1) | Instagram | 29-12-2026, 19:00 | Programado |
 | Chernóbil explota dos veces (chernobil-v1) | YouTube | 30-12-2026, 19:12 | Programado |
 | El 11S no ocurre (11s-v1) | Instagram | 30-12-2026, 19:00 | Programado |

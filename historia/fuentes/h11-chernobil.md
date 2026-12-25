@@ -32,3 +32,4 @@ Consultadas el 25-12-2026.
 - La explosión del reactor 4, 26-04-1986: dato de dominio público; lo recogen la [World Nuclear Association](https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident) y [History](https://www.history.com/articles/chernobyl-disaster-timeline) (enlaces localizados, no leídos a fondo).
 - El hongo negro: [Scientific American](https://www.scientificamerican.com/article/radiation-helps-fungi-grow/) y [ScienceAlert](https://sciencealert.com/a-chernobyl-fungus-appears-to-have-evolved-an-incredible-ability). Que se «alimente» de radiación no está demostrado; el guion solo dice que crece mejor en el laboratorio.
 - Todo lo demás es ficción exagerada a propósito y va marcado como «Imaginado».
+- Versión en inglés: los 330 metros de la Torre Eiffel se dan como «over 1,080 feet» (330 m = 1.083 pies).

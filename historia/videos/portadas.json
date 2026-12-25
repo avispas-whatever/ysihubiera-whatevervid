@@ -9,5 +9,9 @@
   {"id": "h12-11s", "hook": "¿Y si el", "title": "11S", "sub": "no hubiera pasado nada?", "scene": "once"},
   {"id": "h13-hitler-pintor", "hook": "¿Y si", "title": "Hitler", "sub": "hubiera entrado en Bellas Artes?", "scene": "pintor"},
   {"id": "h10-muro-berlin-en", "hook": "What if the", "title": "Berlin Wall", "sub": "had never fallen?", "scene": "muro"},
-  {"id": "h05-titanic-en", "hook": "What if the", "title": "Titanic", "sub": "had never hit the iceberg?", "scene": "titanic"}
+  {"id": "h05-titanic-en", "hook": "What if the", "title": "Titanic", "sub": "had never hit the iceberg?", "scene": "titanic"},
+  {"id": "h09-sin-internet-en", "hook": "What if the", "title": "internet", "sub": "had never existed?", "scene": "internet"},
+  {"id": "h11-chernobil-en", "hook": "What if", "title": "Chernobyl", "sub": "had exploded twice?", "scene": "chernobil"},
+  {"id": "h12-11s-en", "hook": "What if", "title": "9/11", "sub": "had never happened?", "scene": "once"},
+  {"id": "h13-hitler-pintor-en", "hook": "What if", "title": "Hitler", "sub": "had gotten into art school?", "scene": "pintor"}
 ]

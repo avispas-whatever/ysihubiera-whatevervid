@@ -156,8 +156,8 @@ Propuesto para el 31 de diciembre a las 19:00. Archivo: `historia/hitler-pintor-
 
 Versiones en inglés de los vídeos, para Instagram `whatif.didhappen` (en el Buffer de Historia, junto a `ysihubiera.pasado`: no confundir los canales). YouTube en inglés: pendiente. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Dan (ElevenLabs, «Friendly, Relaxed & Real»), elegida por Carles el 25-12-2026.
 
-### Berlin Wall (`h10-muro-berlin-en`), pendiente de revisión de Carles
-Archivo: `historia/muro-berlin-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69250.
+### Berlin Wall (`h10-muro-berlin-en`), pedido por Carles el 25-12-2026
+Archivo: `historia-en/muro-berlin-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69250.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if the Berlin Wall had never fallen? 🧱
@@ -165,14 +165,14 @@ Archivo: `historia/muro-berlin-en-v2.mp4`, en la carpeta del proyecto. Miniatura
 > 🟠 What happened on the night of November 9, 1989.
 > 🔵 What we imagined, labeled in the video.
 >
-> 💬 What should we change next? A) Chernobyl B) A world without the internet
+> 💬 What should we change next? A) A world without the internet B) Chernobyl explodes twice
 >
 > #berlinwall #history #whatif #didyouknow #alternatehistory
 
 **YouTube Shorts.** Título: `What if the Berlin Wall had never fallen? 🧱 #shorts`.
 
 ### Titanic (`h05-titanic-en`), pedido por Carles el 25-12-2026 para `whatif.didhappen`
-Archivo: `historia/titanic-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 56750. Sin marca de IA.
+Archivo: `historia-en/titanic-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 56750. Sin marca de IA.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if the Titanic had had one more minute? 🚢
@@ -185,3 +185,63 @@ Archivo: `historia/titanic-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `t
 > #titanic #history #whatif #didyouknow #alternatehistory
 
 **YouTube Shorts.** Título: `What if the Titanic had never hit the iceberg? 🚢 #shorts`.
+
+### Internet (`h09-sin-internet-en`), pedido por Carles el 25-12-2026
+Archivo: `historia-en/sin-internet-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 71250. Sin marca de IA.
+
+**Instagram, TikTok y descripción de YouTube**
+> What if the internet had never existed? 🌐
+>
+> 🟠 What happened, starting with the first message in 1969.
+> 🔵 What we imagined, labeled in the video.
+>
+> 💬 What should we change next? A) Chernobyl explodes twice B) 9/11 never happens
+>
+> #internet #history #whatif #didyouknow #alternatehistory
+
+**YouTube Shorts.** Título: `What if the internet had never existed? 🌐 #shorts`.
+
+### Chernobyl (`h11-chernobil-en`), pedido por Carles el 25-12-2026
+Archivo: `historia-en/chernobil-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69750. Sin marca de IA.
+
+**Instagram, TikTok y descripción de YouTube**
+> What if Chernobyl had exploded twice? ☢️
+>
+> 🟠 What happened in 1986, and what the engineers feared.
+> 🔵 What we imagined, labeled in the video.
+>
+> 💬 What should we change next? A) 9/11 never happens B) Hitler gets into art school
+>
+> #chernobyl #history #whatif #didyouknow #alternatehistory
+
+**YouTube Shorts.** Título: `What if Chernobyl had exploded twice? ☢️ #shorts`.
+
+### 9/11 (`h12-11s-en`), pedido por Carles el 25-12-2026
+Archivo: `historia-en/11s-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 64750. Sin marca de IA.
+
+**Instagram, TikTok y descripción de YouTube**
+> What if nothing had happened on September 11? 🏙️
+>
+> 🟠 What happened, according to the official investigations.
+> 🔵 What we imagined, labeled in the video.
+>
+> 💬 What should we change next? A) Hitler gets into art school B) Napoleon wins at Waterloo
+>
+> #newyork #history #whatif #didyouknow #alternatehistory
+
+**YouTube Shorts.** Título: `What if nothing had happened on September 11? 🏙️ #shorts`.
+
+### Hitler (`h13-hitler-pintor-en`), pedido por Carles el 25-12-2026
+Archivo: `historia-en/hitler-pintor-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 63750. Sin marca de IA.
+
+**Instagram, TikTok y descripción de YouTube**
+> What if Hitler had gotten into art school? 🎨
+>
+> 🟠 What happened in Vienna in 1907, and what came after.
+> 🔵 What we imagined, labeled in the video.
+>
+> 💬 What should we change next? A) Napoleon wins at Waterloo B) The Black Death never arrives
+>
+> #art #history #whatif #didyouknow #alternatehistory
+
+**YouTube Shorts.** Título: `What if Hitler had gotten into art school? 🎨 #shorts`.

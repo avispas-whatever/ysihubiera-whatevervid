@@ -15,5 +15,9 @@ Carles quiere un aviso cada 25 %: al pasar de 10.000, 20.000 y 30.000, y al lleg
 | 25-12-2026 | Muro de Berlín en inglés (`h10-en`, voz Adrian) | 510 | 5.219 |
 | 25-12-2026 | Muro de Berlín en inglés (`h10-en`, voz Dan) | 510 | 5.729 |
 | 25-12-2026 | Titanic en inglés (`h05-en`, voz Dan) | 360 | 6.089 |
+| 25-12-2026 | Sin internet en inglés (`h09-en`, voz Dan) | 489 | 6.578 |
+| 25-12-2026 | Chernóbil en inglés (`h11-en`, voz Dan) | 480 | 7.058 |
+| 25-12-2026 | 11S en inglés (`h12-en`, voz Dan) | 476 | 7.534 |
+| 25-12-2026 | Hitler en Bellas Artes en inglés (`h13-en`, voz Dan) | 461 | 7.995 |
 
 Avisos dados: ninguno.

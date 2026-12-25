@@ -76,3 +76,78 @@ Previsto para el 26 de diciembre a las 19:00. Archivo: `historia/dinosaurios-v2.
 > #imperioromano #historia #ysihubiera #curiosidades #sabiasque
 
 **YouTube Shorts.** Título: `¿Y si el Imperio romano nunca hubiera caído? 🏛️ #shorts`.
+
+### Un mundo sin internet (`h09-sin-internet`), pendiente de revisión de Carles
+Propuesto para el 27 de diciembre a las 19:00. Archivo: `historia/sin-internet-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69250. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si internet nunca hubiera existido? 🌐
+>
+> 🟠 Lo que pasó, desde el primer mensaje de 1969.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) El Muro de Berlín sigue en pie B) Chernóbil
+>
+> #internet #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si internet nunca hubiera existido? 🌐 #shorts`.
+
+### El Muro de Berlín (`h10-muro-berlin`), pendiente de revisión de Carles
+Propuesto para el 28 de diciembre a las 19:00. Archivo: `historia/muro-berlin-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 73250. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si el Muro de Berlín nunca hubiera caído? 🧱
+>
+> 🟠 Lo que pasó la noche del 9 de noviembre de 1989.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) Chernóbil B) El 11S no ocurre
+>
+> #murodeberlin #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si el Muro de Berlín nunca hubiera caído? 🧱 #shorts`.
+
+### Chernóbil (`h11-chernobil`), pendiente de revisión de Carles
+Propuesto para el 29 de diciembre a las 19:00. Archivo: `historia/chernobil-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 67750. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si Chernóbil hubiera explotado dos veces? ☢️
+>
+> 🟠 Lo que pasó en 1986, con el temor real de los ingenieros.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) El 11S no ocurre B) Hitler entra en Bellas Artes
+>
+> #chernobil #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si Chernóbil hubiera explotado dos veces? ☢️ #shorts`.
+
+### 11S (`h12-11s`), pendiente de revisión de Carles
+Propuesto para el 30 de diciembre a las 19:00. Archivo: `historia/11s-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 60250. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si el 11S no hubiera pasado nada? 🏙️
+>
+> 🟠 Lo que pasó, según la comisión de investigación.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) Hitler entra en Bellas Artes B) Napoleón gana en Waterloo
+>
+> #nuevayork #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si el 11S no hubiera pasado nada? 🏙️ #shorts`.
+
+### Hitler en Bellas Artes (`h13-hitler-pintor`), pendiente de revisión de Carles
+Propuesto para el 31 de diciembre a las 19:00. Archivo: `historia/hitler-pintor-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 64750. Sin marca de IA, por decisión de Carles.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si Hitler hubiera entrado en Bellas Artes? 🎨
+>
+> 🟠 Lo que pasó en Viena en 1907 y lo que vino después.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) Napoleón gana en Waterloo B) La peste negra nunca llega
+>
+> #arte #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si Hitler hubiera entrado en Bellas Artes? 🎨 #shorts`.

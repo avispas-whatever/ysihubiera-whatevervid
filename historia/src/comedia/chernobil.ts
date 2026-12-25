@@ -22,7 +22,7 @@ const SHOTS = (q: Q): Shot[] => [
   {n: 'cloud', set: 'world', at: q.cloud, eye: [V(1, 3, 12), V(0, 2, 13.5)], look: [V(0, 0.4, 0), V(0, 0, 0)], fov: 50, sky: SPACE, light: [1, 2.6], stars: true, sun: V(-6, 5, 9)},
   {n: 'moved', set: 'cities', at: q.moved, eye: [V(0, 8.4, 30), V(0, -2.4, 26)], look: [V(0, 6, 0), V(0, -4.4, 0)], fov: 54, sky: ASH, light: [1.1, 1.8], fog: [60, 200]},
   {n: 'fungus', set: 'mold', at: q.fungus, eye: [V(3.4, 1.8, 6), V(2.2, 1.8, 5.2)], look: [V(0, 2, -1), V(0, 2, -1)], fov: 54, sky: WET, light: [0.7, 1.4], fog: [10, 44]},
-  {n: 'lab', set: 'lab', at: q.lab, eye: [V(0.05, 6.9, 1.4), V(0.05, 5.9, 1.2)], look: [V(0, 1, 0.45), V(0, 1, 0.4)], fov: 50, sky: ['#C9DDE0', '#8FB0B8'], light: [1.1, 2]},
+  {n: 'lab', set: 'lab', at: q.lab, eye: [V(0.05, 7.9, 1.4), V(0.05, 7.2, 1.2)], look: [V(0, 1, 0.45), V(0, 1, 0.4)], fov: 50, sky: ['#C9DDE0', '#8FB0B8'], light: [1.1, 2]},
   {n: 'sprout', set: 'plaza', at: q.sprout, eye: [V(3.6, 0.9, 6.6), V(2.6, 1.3, 7.8)], look: [V(0, 1.4, 0), V(0, 2.7, 0)], fov: 56, sky: ASH, light: [1.1, 1.9], fog: [30, 150]},
   {n: 'forest', set: 'forest', at: q.forest, eye: [V(-9, 9.5, 17), V(-4, 8, 16)], look: [V(0, 3.6, -7), V(0, 3.7, -7)], fov: 56, sky: ['#5E9A8C', '#1F3F5A'], light: [1.2, 1.7], fog: [24, 110], ground: '#2F6E5A'},
   {n: 'eiffel', set: 'paris', at: q.eiffel, eye: [V(5, 1.4, 44), V(-6, 2.5, 47)], look: [V(1, 16, 0), V(1, 18.5, 0)], fov: 58, sky: ['#7FA89A', '#2A4A66'], light: [1.2, 1.8], fog: [60, 260], ground: '#2F6E5A'},

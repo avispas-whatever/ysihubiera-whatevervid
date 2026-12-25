@@ -53,10 +53,10 @@ Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publica
 | Biblioteca de Alejandría (alejandria-v2) | 11-01-2027 | 12-01-2027, 19:51 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
 | Mamuts | 12-01-2027 | 13-01-2027, 19:54 | En corrección, sin borrador | |
 | Peste negra (peste-negra-v2) | 13-01-2027 | 14-01-2027, 19:57 | 6b2ebef21190b2fe84b59406 | 6b2ebf281190b2fe84b5a981 |
-| Atlántida (atlantida-v1) | 14-01-2027 | 15-01-2027, 20:00 | 6b2ebef26a8dfd2bf7e5aff5 | 6b2ebf292b0a871074ef5a07 |
-| Tesla (tesla-v1) | 15-01-2027 | 16-01-2027, 20:03 | 6b2ebef31190b2fe84b59407 | 6b2ebf2920526577bb76952d |
+| Atlántida (atlantida-v2) | 14-01-2027 | 15-01-2027, 20:00 | 6b2ebef26a8dfd2bf7e5aff5 | 6b2ebf292b0a871074ef5a07 |
+| Tesla (tesla-v2) | 15-01-2027 | 16-01-2027, 20:03 | 6b2ebef31190b2fe84b59407 | 6b2ebf2920526577bb76952d |
 | Sin covid | 16-01-2027 | 17-01-2027, 20:06 | En corrección, sin borrador | |
-| Sin petróleo (petroleo-v1) | 17-01-2027 | 18-01-2027, 20:09 | 6b2ebef320526577bb767cee | 6b2ebf299150bd720a5d3b57 |
+| Sin petróleo (petroleo-v2) | 17-01-2027 | 18-01-2027, 20:09 | 6b2ebef320526577bb767cee | 6b2ebf299150bd720a5d3b57 |
 
 ## Cuenta en inglés (Instagram whatif.didhappen)
 Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés.

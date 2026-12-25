@@ -35,15 +35,15 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:00 | Programado |
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 01-01-2027, 19:18 | Programado |
 
-## Borradores en Buffer (enero de 2027)
-No se publican solos. Falta cambiar los vídeos por los de la música nueva y después programarlos. El plan gratis admite 10 publicaciones en cola por red, así que se programan por partes. Instagram, siempre a las 19:00.
+## Enero de 2027 en Buffer
+Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publicaciones en cola por red, así que se programan por orden de fecha según se liberan huecos. Instagram, siempre a las 19:00. ✅ = ya programado; sin marca = borrador.
 
 | Vídeo | Instagram | YouTube | Post de Instagram | Post de YouTube |
 |---|---|---|---|---|
-| Luna soviética (luna-sovietica-v2) | 01-01-2027 | 02-01-2027, 19:21 | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
-| Neandertales (neandertales-v2) | 02-01-2027 | 03-01-2027, 19:24 | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
-| Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 | 04-01-2027, 19:27 | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
-| Aztecas (aztecas-v2) | 04-01-2027 | 05-01-2027, 19:30 | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
+| Luna soviética (luna-sovietica-v2) | 01-01-2027 ✅ | 02-01-2027, 19:21 ✅ | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
+| Neandertales (neandertales-v2) | 02-01-2027 ✅ | 03-01-2027, 19:24 ✅ | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
+| Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 ✅ | 04-01-2027, 19:27 ✅ | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
+| Aztecas (aztecas-v2) | 04-01-2027 ✅ | 05-01-2027, 19:30 | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
 | Sin Luna (sin-luna-v2) | 05-01-2027 | 06-01-2027, 19:33 | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
 | Sin dinero | 06-01-2027 | 07-01-2027, 19:36 | En corrección, sin borrador | |
 | Napoleón en Rusia (napoleon-rusia-v1) | 07-01-2027 | 08-01-2027, 19:39 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |

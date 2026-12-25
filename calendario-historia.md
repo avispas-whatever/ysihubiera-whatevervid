@@ -16,11 +16,11 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 |---|---|---|---|
 | Titanic | Instagram | 24-12-2026, 23:13 | https://www.instagram.com/reel/DhWPryko0rV/ |
 | Titanic | YouTube | 24-12-2026, 23:14 | https://www.youtube.com/watch?v=2RwD7aohMBo |
+| Colón se da la vuelta (colon-v1) | Instagram | 25-12-2026, 19:04 | https://www.instagram.com/reel/DhYYGH3x9es/ |
 
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| Colón se da la vuelta (colon-v1) | Instagram | 25-12-2026, 19:00 | Programado |
 | Colón se da la vuelta (colon-v1) | YouTube | 26-12-2026, 19:00 | Programado |
 | Los dinosaurios no se extinguen (dinosaurios-v2) | Instagram | 26-12-2026, 19:00 | Programado |
 | Los dinosaurios no se extinguen (dinosaurios-v2) | YouTube | 27-12-2026, 19:03 | Programado |

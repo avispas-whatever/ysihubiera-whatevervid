@@ -14,17 +14,18 @@ import {buildChernobil} from './chernobil';
 import {buildOnce} from './once';
 import {buildPintor} from './pintor';
 import {Sketch} from './Sketch';
+import {setLang, tr} from './idioma';
 
 const YELLOW = '#FFD23F', INK = '#10131F';
 const outline = {WebkitTextStroke: `16px ${INK}`, paintOrder: 'stroke fill'} as React.CSSProperties;
 const rich = (s: string) => s.split('*').map((p, i) => (i % 2 ? <span key={i} style={{color: YELLOW}}>{p}</span> : p));
 const pop = (t: number) => { const x = clamp(t / 0.22); return x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2; };
 
-const TAGS = {real: ['Lo que pasó', '#FF6B4A'], imagined: ['Imaginado', '#4DE3FF']} as const;
+const TAGS = {real: ['Lo que pasó', '#FF6B4A', 'What happened'], imagined: ['Imaginado', '#4DE3FF', 'Imagined']} as const;
 const Tag: React.FC<{tag: 'real' | 'imagined'}> = ({tag}) => (
   <div style={{position: 'absolute', top: SAFE.top + 10, left: 0, width: 1040, display: 'flex', justifyContent: 'center'}}>
     <div style={{fontSize: 34, fontWeight: 900, padding: '8px 22px', borderRadius: 14, border: `5px ${tag === 'real' ? 'solid' : 'dashed'} ${TAGS[tag][1]}`,
-      background: tag === 'real' ? TAGS[tag][1] : INK, color: tag === 'real' ? INK : TAGS[tag][1]}}>{TAGS[tag][0]}</div>
+      background: tag === 'real' ? TAGS[tag][1] : INK, color: tag === 'real' ? INK : TAGS[tag][1]}}>{tr(TAGS[tag][0], TAGS[tag][2])}</div>
   </div>
 );
 // Dato grande a la derecha del capitán
@@ -84,6 +85,7 @@ const WORLDS: Record<NonNullable<Comedy['world']>, World> = {
 };
 
 export const Comedia: React.FC<Comedy> = (ep) => {
+  setLang(ep.lang);
   const t = useCurrentFrame() / 30, {width, height} = useVideoConfig(), q = ep.cues;
   const note = ep.sketch && t >= ep.sketch.from && t < ep.sketch.to ? ep.sketch : null;
   const shot = ep.maps?.find((m) => t >= m.from && t < m.to);

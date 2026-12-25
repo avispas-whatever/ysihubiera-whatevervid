@@ -151,3 +151,22 @@ Propuesto para el 31 de diciembre a las 19:00. Archivo: `historia/hitler-pintor-
 > #arte #historia #ysihubiera #curiosidades #sabiasque
 
 **YouTube Shorts.** Título: `¿Y si Hitler hubiera entrado en Bellas Artes? 🎨 #shorts`.
+
+## Canal en inglés
+
+Versiones en inglés de los vídeos, para una cuenta aparte. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Adrian (ElevenLabs).
+
+### Berlin Wall (`h10-muro-berlin-en`), pendiente de revisión de Carles
+Archivo: `historia/muro-berlin-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 66250.
+
+**Instagram, TikTok y descripción de YouTube**
+> What if the Berlin Wall had never fallen? 🧱
+>
+> 🟠 What happened on the night of November 9, 1989.
+> 🔵 What we imagined, labeled in the video.
+>
+> 💬 What should we change next? A) Chernobyl B) A world without the internet
+>
+> #berlinwall #history #whatif #didyouknow #alternatehistory
+
+**YouTube Shorts.** Título: `What if the Berlin Wall had never fallen? 🧱 #shorts`.

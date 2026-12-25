@@ -12,5 +12,6 @@ Carles quiere un aviso cada 25 %: al pasar de 10.000, 20.000 y 30.000, y al lleg
 | 25-12-2026 | Chernóbil (`h11`) | 518 | 3.766 |
 | 25-12-2026 | 11S (`h12`) | 466 | 4.232 |
 | 25-12-2026 | Hitler en Bellas Artes (`h13`) | 477 | 4.709 |
+| 25-12-2026 | Muro de Berlín en inglés (`h10-en`, voz Adrian) | 510 | 5.219 |
 
 Avisos dados: ninguno.

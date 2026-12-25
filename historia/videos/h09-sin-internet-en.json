@@ -5,8 +5,8 @@
   "episode": "internet",
   "world": "internet",
   "layout": "subsBelow",
-  "tone": "serio",
-  "duration": 71.0,
+  "tone": "serio", "music": "aventura",
+  "duration": 70.2,
   "cues": {
     "fall": 3.2,
     "protest": 3.2,
@@ -36,7 +36,7 @@
     "punch": 64.26,
     "white": 66.05,
     "ask": 67.55,
-    "fin": 71.0
+    "fin": 70.2
   },
   "lines": [
     {"from": 0, "to": 3.2, "who": "hook", "text": "What if *the internet* had never existed?"},
@@ -63,10 +63,10 @@
     {"from": 60.92, "to": 62.81, "who": "narrator", "tag": "imagined", "text": "to watch *a cat video*."},
     {"from": 62.81, "to": 66.05, "who": "narrator", "tag": "imagined", "text": "And from space, the Earth is *no longer blue*."},
     {"from": 66.05, "to": 67.55, "who": "narrator", "tag": "imagined", "text": "It's *white*."},
-    {"from": 67.55, "to": 71.0, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+    {"from": 67.55, "to": 70.2, "who": "narrator", "text": "*Follow for more*."}
   ],
   "narration": {
-    "file": "internet-narracion-dan-en.mp3",
+    "file": "internet-narracion-dan-en-sigueme.mp3",
     "clips": [
       {"at": 0.15, "from": 0.0, "to": 2.54},
       {"at": 3.2, "from": 2.92, "to": 6.47},
@@ -91,7 +91,7 @@
       {"at": 58.22, "from": 54.85, "to": 59.07},
       {"at": 62.81, "from": 59.32, "to": 62.21},
       {"at": 66.05, "from": 62.44, "to": 63.16},
-      {"at": 67.55, "from": 63.44, "to": 65.7}
+      {"at": 67.55, "from": 66.14, "to": 67.26}
     ]
   },
   "cover": "portadas/h09-sin-internet-en.png",

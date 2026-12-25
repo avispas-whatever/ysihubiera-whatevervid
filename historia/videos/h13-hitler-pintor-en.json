@@ -5,8 +5,8 @@
   "episode": "pintor",
   "world": "pintor",
   "layout": "subsBelow",
-  "tone": "serio",
-  "duration": 63.5,
+  "tone": "serio", "music": "aventura",
+  "duration": 62.7,
   "cues": {
     "fall": 3.25,
     "protest": 3.25,
@@ -34,7 +34,7 @@
     "punch": 56.81,
     "nobody": 57.75,
     "ask": 59.96,
-    "fin": 63.5
+    "fin": 62.7
   },
   "lines": [
     {"from": 0, "to": 3.25, "who": "hook", "text": "What if *Hitler* had gotten into art school?"},
@@ -59,10 +59,10 @@
     {"from": 52.77, "to": 53.7, "who": "narrator", "tag": "imagined", "text": "And *him*?"},
     {"from": 53.7, "to": 57.75, "who": "narrator", "tag": "imagined", "text": "In a small-town museum, there's *a landscape with no people in it*."},
     {"from": 57.75, "to": 59.96, "who": "narrator", "tag": "imagined", "text": "*Nobody* stops to look at it."},
-    {"from": 59.96, "to": 63.5, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+    {"from": 59.96, "to": 62.7, "who": "narrator", "text": "*Follow for more*."}
   ],
   "narration": {
-    "file": "hitler-narracion-dan-en.mp3",
+    "file": "hitler-narracion-dan-en-sigueme.mp3",
     "clips": [
       {"at": 0.15, "from": 0.0, "to": 2.54},
       {"at": 3.25, "from": 2.97, "to": 4.86},
@@ -86,7 +86,7 @@
       {"at": 52.77, "from": 49.52, "to": 50.1},
       {"at": 53.7, "from": 50.33, "to": 54.02},
       {"at": 57.75, "from": 54.26, "to": 55.67},
-      {"at": 59.96, "from": 55.97, "to": 58.35}
+      {"at": 59.96, "from": 58.78, "to": 59.9}
     ]
   },
   "cover": "portadas/h13-hitler-pintor-en.png",

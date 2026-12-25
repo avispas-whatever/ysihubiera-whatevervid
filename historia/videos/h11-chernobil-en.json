@@ -5,8 +5,8 @@
   "episode": "chernobil",
   "world": "chernobil",
   "layout": "subsBelow",
-  "tone": "serio",
-  "duration": 69.5,
+  "tone": "serio", "music": "piano",
+  "duration": 68.6,
   "cues": {
     "fall": 3.47,
     "protest": 3.47,
@@ -36,7 +36,7 @@
     "kids": 61.47,
     "punch": 62.74,
     "ask": 65.86,
-    "fin": 69.5
+    "fin": 68.6
   },
   "lines": [
     {"from": 0, "to": 3.47, "who": "hook", "text": "What if *Chernobyl* had exploded twice?"},
@@ -62,10 +62,10 @@
     {"from": 54.5, "to": 58.52, "who": "narrator", "tag": "imagined", "text": "Today, all of Europe is a forest of *giant mushrooms*."},
     {"from": 58.52, "to": 61.47, "who": "narrator", "tag": "imagined", "text": "At night, you can see it glowing *from the Moon*."},
     {"from": 61.47, "to": 65.86, "who": "narrator", "tag": "imagined", "text": "And underground, children ask *what color the sky was*."},
-    {"from": 65.86, "to": 69.5, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+    {"from": 65.86, "to": 68.6, "who": "narrator", "text": "*Follow for more*."}
   ],
   "narration": {
-    "file": "chernobil-narracion-dan-en.mp3",
+    "file": "chernobil-narracion-dan-en-sigueme.mp3",
     "clips": [
       {"at": 0.15, "from": 0.0, "to": 2.7},
       {"at": 3.47, "from": 3.19, "to": 5.73},
@@ -89,7 +89,7 @@
       {"at": 54.5, "from": 51.25, "to": 54.94},
       {"at": 58.52, "from": 55.15, "to": 57.7},
       {"at": 61.47, "from": 57.98, "to": 61.57},
-      {"at": 65.86, "from": 61.87, "to": 64.24}
+      {"at": 65.86, "from": 64.7, "to": 65.82}
     ]
   },
   "cover": "portadas/h11-chernobil-en.png",

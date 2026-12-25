@@ -5,8 +5,8 @@
   "episode": "once",
   "world": "once",
   "layout": "subsBelow",
-  "tone": "serio",
-  "duration": 64.5,
+  "tone": "serio", "music": "piano",
+  "duration": 63.7,
   "cues": {
     "fall": 3.59,
     "protest": 3.59,
@@ -34,7 +34,7 @@
     "punch": 57.6,
     "nothing": 57.65,
     "ask": 60.99,
-    "fin": 64.5
+    "fin": 63.7
   },
   "lines": [
     {"from": 0, "to": 3.59, "who": "hook", "text": "What if *nothing had happened* on September 11?"},
@@ -59,10 +59,10 @@
     {"from": 51.23, "to": 53.65, "who": "narrator", "tag": "imagined", "text": "now they rise *above the clouds*."},
     {"from": 53.65, "to": 57.65, "who": "narrator", "tag": "imagined", "text": "And that Tuesday, nearly 3,000 people *made it home*."},
     {"from": 57.65, "to": 60.99, "who": "narrator", "tag": "imagined", "text": "Nobody knows there was *anything to remember*."},
-    {"from": 60.99, "to": 64.5, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+    {"from": 60.99, "to": 63.7, "who": "narrator", "text": "*Follow for more*."}
   ],
   "narration": {
-    "file": "once-s-narracion-dan-en.mp3",
+    "file": "once-s-narracion-dan-en-sigueme.mp3",
     "clips": [
       {"at": 0.15, "from": 0.0, "to": 2.82},
       {"at": 3.59, "from": 3.31, "to": 5.62},
@@ -86,7 +86,7 @@
       {"at": 51.23, "from": 47.98, "to": 50.07},
       {"at": 53.65, "from": 50.28, "to": 53.93},
       {"at": 57.65, "from": 54.16, "to": 56.61},
-      {"at": 60.99, "from": 57.0, "to": 59.38}
+      {"at": 60.99, "from": 59.82, "to": 60.94}
     ]
   },
   "cover": "portadas/h12-11s-en.png",

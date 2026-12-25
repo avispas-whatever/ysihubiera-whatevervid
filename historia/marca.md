@@ -157,7 +157,7 @@ Propuesto para el 31 de diciembre a las 19:00. Archivo: `historia/hitler-pintor-
 Versiones en inglés de los vídeos, para Instagram `whatif.didhappen` (en el Buffer de Historia, junto a `ysihubiera.pasado`: no confundir los canales). YouTube en inglés: pendiente. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Dan (ElevenLabs, «Friendly, Relaxed & Real»), elegida por Carles el 25-12-2026.
 
 ### Berlin Wall (`h10-muro-berlin-en`), pedido por Carles el 25-12-2026
-Archivo: `historia-en/muro-berlin-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69250.
+Archivo: `historia-en/muro-berlin-en-v3.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 67950.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if the Berlin Wall had never fallen? 🧱
@@ -172,7 +172,7 @@ Archivo: `historia-en/muro-berlin-en-v2.mp4`, en la carpeta del proyecto. Miniat
 **YouTube Shorts.** Título: `What if the Berlin Wall had never fallen? 🧱 #shorts`.
 
 ### Titanic (`h05-titanic-en`), pedido por Carles el 25-12-2026 para `whatif.didhappen`
-Archivo: `historia-en/titanic-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 56750. Sin marca de IA.
+Archivo: `historia-en/titanic-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 55550. Sin marca de IA.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if the Titanic had had one more minute? 🚢
@@ -187,7 +187,7 @@ Archivo: `historia-en/titanic-en-v1.mp4`, en la carpeta del proyecto. Miniatura:
 **YouTube Shorts.** Título: `What if the Titanic had never hit the iceberg? 🚢 #shorts`.
 
 ### Internet (`h09-sin-internet-en`), pedido por Carles el 25-12-2026
-Archivo: `historia-en/sin-internet-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 71250. Sin marca de IA.
+Archivo: `historia-en/sin-internet-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 70450. Sin marca de IA.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if the internet had never existed? 🌐
@@ -202,7 +202,7 @@ Archivo: `historia-en/sin-internet-en-v1.mp4`, en la carpeta del proyecto. Minia
 **YouTube Shorts.** Título: `What if the internet had never existed? 🌐 #shorts`.
 
 ### Chernobyl (`h11-chernobil-en`), pedido por Carles el 25-12-2026
-Archivo: `historia-en/chernobil-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69750. Sin marca de IA.
+Archivo: `historia-en/chernobil-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 68850. Sin marca de IA.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if Chernobyl had exploded twice? ☢️
@@ -217,7 +217,7 @@ Archivo: `historia-en/chernobil-en-v1.mp4`, en la carpeta del proyecto. Miniatur
 **YouTube Shorts.** Título: `What if Chernobyl had exploded twice? ☢️ #shorts`.
 
 ### 9/11 (`h12-11s-en`), pedido por Carles el 25-12-2026
-Archivo: `historia-en/11s-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 64750. Sin marca de IA.
+Archivo: `historia-en/11s-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 63950. Sin marca de IA.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if nothing had happened on September 11? 🏙️
@@ -232,7 +232,7 @@ Archivo: `historia-en/11s-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `th
 **YouTube Shorts.** Título: `What if nothing had happened on September 11? 🏙️ #shorts`.
 
 ### Hitler (`h13-hitler-pintor-en`), pedido por Carles el 25-12-2026
-Archivo: `historia-en/hitler-pintor-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 63750. Sin marca de IA.
+Archivo: `historia-en/hitler-pintor-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 62950. Sin marca de IA.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if Hitler had gotten into art school? 🎨

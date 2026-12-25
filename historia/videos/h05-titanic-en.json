@@ -6,7 +6,7 @@
   "character": "officer",
   "layout": "subsBelow",
   "tone": "serio",
-  "duration": 56.5,
+  "duration": 55.3,
   "cues": {"sight": 7.52, "turn": 10.06, "ugh": 14.62, "panic": 16.02, "crash": 17.86, "black": 18.31, "rewind": 28.7, "take2": 31.58, "dodge": 34.64, "brag": 37.82, "dawn": 37.92, "punch": 49.07},
   "lines": [
     {"from": 0, "to": 3.43, "who": "hook", "text": "What if the Titanic had *never hit* the iceberg?"},
@@ -23,10 +23,10 @@
     {"from": 41.19, "to": 45.1, "who": "narrator", "tag": "real", "text": "But it *didn't carry enough lifeboats* for everyone on board.", "stat": ["1,178", "seats for 2,201 people"]},
     {"from": 45.1, "to": 49.07, "who": "narrator", "tag": "real", "text": "The sinking led to a new rule: *lifeboats for all*.", "stat": ["1914", "London convention"]},
     {"from": 49.07, "to": 52.61, "who": "narrator", "tag": "imagined", "text": "And with no shipwreck, *we'd never have gotten the movie!*"},
-    {"from": 52.61, "to": 56.5, "who": "narrator", "text": "Which moment in history *do we change next*?"}
+    {"from": 52.61, "to": 55.3, "who": "narrator", "text": "*Follow for more*."}
   ],
   "narration": {
-    "file": "titanic-narracion-dan-en.mp3",
+    "file": "titanic-narracion-dan-en-sigueme.mp3",
     "clips": [
       {"at": 0.15, "from": 0.0, "to": 2.83},
       {"at": 3.43, "from": 3.27, "to": 9.15},
@@ -40,7 +40,7 @@
       {"at": 41.19, "from": 32.94, "to": 36.35},
       {"at": 45.1, "from": 36.55, "to": 40.02},
       {"at": 49.07, "from": 40.25, "to": 43.19},
-      {"at": 52.61, "from": 43.35, "to": 45.72}
+      {"at": 52.61, "from": 46.06, "to": 47.18}
     ]
   },
   "cover": "portadas/h05-titanic-en.png",

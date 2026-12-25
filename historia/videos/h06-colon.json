@@ -1,0 +1,37 @@
+{
+  "id": "h06-colon",
+  "composition": "Comedia",
+  "episode": "colon",
+  "layout": "subsBelow",
+  "tone": "serio",
+  "duration": 58,
+  "cues": {"protest": 9.3, "lie": 15.3, "decide": 17.8, "night": 20.8, "land": 24.1, "rewind": 25.8, "take2": 28, "turn": 28.9, "shrug": 32, "map2": 34, "dodge": 37.1, "punch": 50.1, "vanish": 52.3, "ask": 54.5},
+  "lines": [
+    {"from": 0, "to": 2.7, "who": "hook", "text": "¿Y si Colón se hubiera *dado la vuelta*?"},
+    {"from": 2.7, "to": 5.85, "who": "narrator", "tag": "real", "text": "10 de octubre de *1492*."},
+    {"from": 5.85, "to": 9.3, "who": "narrator", "tag": "real", "text": "Llevan *34 días* navegando desde Canarias.", "stat": ["34 días", "desde La Gomera"]},
+    {"from": 9.3, "to": 12.5, "who": "narrator", "tag": "real", "text": "La tripulación *no aguanta más* y protesta.", "stat": ["90", "hombres, aprox."]},
+    {"from": 12.5, "to": 15.3, "who": "narrator", "tag": "real", "text": "Ese día recorren *59 leguas*.", "stat": ["59 leguas", "según su diario"]},
+    {"from": 15.3, "to": 17.8, "who": "narrator", "tag": "real", "text": "Colón les dice que son *44*.", "stat": ["44 leguas", "les dice a ellos"]},
+    {"from": 17.8, "to": 20.8, "who": "narrator", "tag": "real", "text": "Quieren volver, pero él *decide seguir*."},
+    {"from": 20.8, "to": 25.8, "who": "narrator", "tag": "real", "text": "Menos de dos días después, a las 2 de la madrugada, *ven tierra*.", "stat": ["12 octubre", "de 1492"]},
+    {"from": 25.8, "to": 28, "who": "narrator", "text": "Volvamos al *10 de octubre*."},
+    {"from": 28, "to": 32, "who": "narrator", "tag": "imagined", "text": "Esta vez, Colón cede. Los tres barcos dan *media vuelta*."},
+    {"from": 32, "to": 34, "who": "captain", "tag": "imagined", "text": "Total, ahí no hay nada."},
+    {"from": 34, "to": 37.1, "who": "narrator", "tag": "real", "text": "Tenía tierra a unos *300 kilómetros*.", "stat": ["300 km", "aprox."]},
+    {"from": 37.1, "to": 42.5, "who": "narrator", "tag": "real", "text": "Y en 1500, el portugués *Cabral* navegaba hacia la India y acabó en *Brasil*.", "stat": ["1500", "22 de abril"]},
+    {"from": 42.5, "to": 45.8, "who": "narrator", "tag": "imagined", "text": "Quizá hoy estudiaríamos *a Cabral*, y no a Colón."},
+    {"from": 45.8, "to": 50.1, "who": "narrator", "tag": "real", "text": "La patata llegó a España *desde América*.", "stat": ["1570", "aprox."]},
+    {"from": 50.1, "to": 54.5, "who": "narrator", "tag": "imagined", "text": "Así que, sin ese viaje... *¡no habría tortilla de patatas!*"},
+    {"from": 54.5, "to": 58, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+  ],
+  "maps": [
+    {"from": 2.7, "to": 9.3, "center": [-45, 22], "ppd": 14.5, "routes": [{"points": [[-17.1, 28.1], [-30, 28], [-45, 28], [-60, 28], [-67, 26.6], [-71.7, 25.1]], "at": 0.2, "dur": 5.6, "kind": "real", "icon": "ship"}], "places": [{"at": [-17.1, 28.1], "name": "Canarias", "side": "down"}]},
+    {"from": 34, "to": 37.1, "center": [-72.7, 24.9], "ppd": 165, "routes": [{"points": [[-71.7, 25.1], [-70.6, 25.5], [-68, 25.9]], "at": 0.9, "dur": 2.4, "kind": "imagined", "icon": "ship"}], "places": [{"at": [-74.5, 24.05], "name": "Guanahaní", "side": "down"}], "measure": {"a": [-71.7, 25.1], "b": [-74.5, 24.05], "at": 0.7}},
+    {"from": 37.1, "to": 45.8, "center": [-10, 16], "ppd": 10.5, "zoomTo": 1.03, "routes": [{"points": [[-30, -3], [-27, -22], [-8, -36], [18, -37], [36, -26]], "at": 2.4, "dur": 1.2, "kind": "ghost"}, {"points": [[-9.1, 38.7], [-17, 28], [-25, 15], [-30, 0], [-36, -11], [-39.2, -16.9]], "at": 0.3, "dur": 4.3, "kind": "real", "icon": "ship"}], "places": [{"at": [-9.1, 38.7], "name": "Lisboa", "side": "right"}, {"at": [-39.2, -16.9], "name": "Brasil", "side": "left", "delay": 4.4}, {"at": [-7, -21], "name": "hacia la India", "side": "up", "delay": 2.8, "noDot": true}], "book": {"at": 5.4, "swap": 6.6, "old": "Colón", "now": "Cabral"}},
+    {"from": 45.8, "to": 50.1, "center": [-42, 18], "ppd": 12.5, "routes": [{"points": [[-72, -13], [-79, 0], [-78, 11], [-60, 24], [-35, 33], [-6, 37.4]], "at": 0.4, "dur": 2.9, "kind": "real", "icon": "potato"}], "places": [{"at": [-72, -13], "name": "Los Andes", "side": "right"}, {"at": [-6, 37.4], "name": "España", "side": "up", "delay": 2.6}], "zoomTo": 1.02}
+  ],
+  "narration": {"file": "colon-narracion-luca.mp3", "clips": [{"at": 0.15, "from": 0, "to": 2.2}, {"at": 2.8, "from": 2.5, "to": 5.5}, {"at": 5.95, "from": 5.7, "to": 8.85}, {"at": 9.4, "from": 8.95, "to": 11.85}, {"at": 12.6, "from": 11.95, "to": 14.55}, {"at": 15.4, "from": 14.6, "to": 16.7}, {"at": 17.9, "from": 16.85, "to": 19.5}, {"at": 21, "from": 19.65, "to": 24}, {"at": 25.9, "from": 24.3, "to": 25.95}, {"at": 28.1, "from": 26, "to": 29.7}, {"at": 32.1, "from": 29.85, "to": 31.5}, {"at": 34.2, "from": 31.6, "to": 34.35}, {"at": 37.2, "from": 34.45, "to": 39.6}, {"at": 42.6, "from": 39.75, "to": 42.65}, {"at": 45.9, "from": 42.8, "to": 46.75}, {"at": 50.2, "from": 46.85, "to": 50.75}, {"at": 54.7, "from": 50.85, "to": 53.2}]},
+  "cover": "portadas/h06-colon.png",
+  "sources": "fuentes/h06-colon.md"
+}

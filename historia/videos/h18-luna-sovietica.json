@@ -4,7 +4,7 @@
   "episode": "sovietica",
   "world": "sovietica",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 53.0,
   "cues": {
     "fall": 2.45,
@@ -49,7 +49,7 @@
     {"from": 40.13, "to": 42.49, "who": "narrator", "tag": "imagined", "text": "Hoy, cada planeta tiene *una bandera*."},
     {"from": 42.49, "to": 44.2, "who": "narrator", "tag": "imagined", "text": "Y todos *se vigilan*."},
     {"from": 44.2, "to": 48.98, "who": "narrator", "tag": "imagined", "text": "Y aquí abajo, una abuela le cuenta a su nieta *de qué color era la Luna*."},
-    {"from": 48.98, "to": 53.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 48.98, "to": 53.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "luna-sovietica-narracion-luca.mp3",
@@ -66,7 +66,7 @@
       {"at": 35.72, "from": 34.78, "to": 38.94},
       {"at": 40.13, "from": 39.22, "to": 42.99},
       {"at": 44.2, "from": 43.09, "to": 47.27},
-      {"at": 48.98, "from": 47.5, "to": 49.77}
+      {"at": 48.98, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h18-luna-sovietica.png",

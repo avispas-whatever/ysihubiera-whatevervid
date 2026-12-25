@@ -4,7 +4,7 @@
   "episode": "petro",
   "world": "petro",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 55.5,
   "cues": {
     "fall": 3.25,
@@ -50,7 +50,7 @@
     {"from": 47.44, "to": 48.4, "who": "narrator", "tag": "imagined", "text": "*Lo huele.*"},
     {"from": 48.4, "to": 49.83, "who": "narrator", "tag": "imagined", "text": "Mira *alrededor*."},
     {"from": 49.83, "to": 51.47, "who": "narrator", "tag": "imagined", "text": "Y lo vuelve *a tapar*."},
-    {"from": 51.47, "to": 55.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 51.47, "to": 55.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "petroleo-narracion-luca.mp3",
@@ -67,7 +67,7 @@
       {"at": 40.39, "from": 39.29, "to": 42.22},
       {"at": 43.61, "from": 42.41, "to": 48.32},
       {"at": 49.83, "from": 48.57, "to": 49.71},
-      {"at": 51.47, "from": 50.06, "to": 52.51}
+      {"at": 51.47, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h21-petroleo.png",

@@ -4,7 +4,7 @@
   "episode": "covid",
   "world": "covid",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "piano",
   "duration": 54.0,
   "cues": {
     "fall": 3.4,
@@ -52,7 +52,7 @@
     {"from": 41.09, "to": 45.56, "who": "narrator", "tag": "imagined", "text": "Pero un domingo, en una casa cualquiera, se sientan *todos a la mesa*."},
     {"from": 45.56, "to": 47.19, "who": "narrator", "tag": "imagined", "text": "*No falta nadie.*"},
     {"from": 47.19, "to": 49.91, "who": "narrator", "tag": "imagined", "text": "Y nadie sabe *la suerte que tiene*."},
-    {"from": 49.91, "to": 54.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 49.91, "to": 54.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "sin-covid-narracion-luca.mp3",
@@ -68,7 +68,7 @@
       {"at": 35.54, "from": 35.01, "to": 40.26},
       {"at": 41.09, "from": 40.54, "to": 46.29},
       {"at": 47.19, "from": 46.46, "to": 48.59},
-      {"at": 49.91, "from": 48.95, "to": 51.37}
+      {"at": 49.91, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h30-sin-covid.png",

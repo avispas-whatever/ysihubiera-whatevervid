@@ -4,7 +4,7 @@
   "episode": "neander",
   "world": "neander",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 50.5,
   "cues": {
     "fall": 3.09,
@@ -50,7 +50,7 @@
     {"from": 36.32, "to": 39.69, "who": "narrator", "tag": "imagined", "text": "Hoy, todas las familias tienen un *abuelo neandertal*."},
     {"from": 39.69, "to": 43.66, "who": "narrator", "tag": "imagined", "text": "Y en un museo, un niño neandertal *levanta la mano* y pregunta:"},
     {"from": 43.66, "to": 46.44, "who": "narrator", "tag": "imagined", "text": "¿Y si hubieran desaparecido *los otros*?"},
-    {"from": 46.44, "to": 50.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 46.44, "to": 50.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "neandertales-narracion-luca.mp3",
@@ -67,7 +67,7 @@
       {"at": 36.32, "from": 35.01, "to": 38.08},
       {"at": 39.69, "from": 38.2, "to": 41.87},
       {"at": 43.66, "from": 41.95, "to": 44.13},
-      {"at": 46.44, "from": 44.22, "to": 46.5}
+      {"at": 46.44, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h22-neandertales.png",

@@ -4,7 +4,7 @@
   "episode": "bomba",
   "world": "bomba",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 52.5,
   "cues": {
     "fall": 3.14,
@@ -48,7 +48,7 @@
     {"from": 36.95, "to": 40.21, "who": "narrator", "tag": "imagined", "text": "Hoy, nadie sabe en qué sitio *va a despertarse*."},
     {"from": 40.21, "to": 43.88, "who": "narrator", "tag": "imagined", "text": "Las ciudades se cruzan de noche, con las luces *apagadas*."},
     {"from": 43.88, "to": 48.43, "who": "narrator", "tag": "imagined", "text": "Y una niña pregunta cómo era vivir en un lugar *que no se movía*."},
-    {"from": 48.43, "to": 52.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 48.43, "to": 52.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "bomba-nazi-narracion-luca.mp3",
@@ -65,7 +65,7 @@
       {"at": 36.95, "from": 36.2, "to": 39.16},
       {"at": 40.21, "from": 39.34, "to": 42.71},
       {"at": 43.88, "from": 42.8, "to": 46.76},
-      {"at": 48.43, "from": 47.0, "to": 49.29}
+      {"at": 48.43, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h15-bomba-nazi.png",

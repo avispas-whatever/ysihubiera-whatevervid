@@ -4,7 +4,7 @@
   "episode": "sinluna",
   "world": "sinluna",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 54.0,
   "cues": {
     "fall": 4.36,
@@ -50,7 +50,7 @@
     {"from": 41.5, "to": 43.04, "who": "narrator", "tag": "imagined", "text": "Tokio, *doce*."},
     {"from": 43.04, "to": 46.36, "who": "narrator", "tag": "imagined", "text": "Hoy, el cielo está lleno de *lunas de mentira*."},
     {"from": 46.36, "to": 50.0, "who": "narrator", "tag": "imagined", "text": "Y los enamorados no se ponen de acuerdo en *cuál mirar*."},
-    {"from": 50.0, "to": 54.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 50.0, "to": 54.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "sin-luna-narracion-luca.mp3",
@@ -65,7 +65,7 @@
       {"at": 35.8, "from": 34.78, "to": 41.72},
       {"at": 43.04, "from": 41.91, "to": 44.93},
       {"at": 46.36, "from": 45.01, "to": 48.04},
-      {"at": 50.0, "from": 48.36, "to": 50.68}
+      {"at": 50.0, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h24-sin-luna.png",

@@ -4,7 +4,7 @@
   "episode": "muro",
   "world": "muro",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 73.0,
   "cues": {
     "fall": 3.29,
@@ -66,7 +66,7 @@
     {"from": 61.0, "to": 63.42, "who": "narrator", "tag": "imagined", "text": "Nadie recuerda *qué hay al otro lado*."},
     {"from": 63.42, "to": 66.2, "who": "narrator", "tag": "imagined", "text": "Y una niña *apoya la oreja* en el hormigón."},
     {"from": 66.2, "to": 68.84, "who": "narrator", "tag": "imagined", "text": "Al otro lado, *alguien está llamando*."},
-    {"from": 68.84, "to": 73.0, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 68.84, "to": 73.0, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "muro-narracion-luca.mp3",
@@ -84,7 +84,7 @@
       {"at": 54.92, "from": 55.11, "to": 58.48},
       {"at": 58.49, "from": 58.77, "to": 63.5},
       {"at": 63.42, "from": 63.75, "to": 68.72},
-      {"at": 68.84, "from": 69.17, "to": 71.6}
+      {"at": 68.84, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h10-muro-berlin.png",

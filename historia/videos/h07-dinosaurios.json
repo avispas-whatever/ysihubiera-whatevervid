@@ -4,7 +4,7 @@
   "episode": "dinosaurios",
   "world": "dino",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 64,
   "cues": {"protest": 4, "fall": 4, "hit": 8.7, "flash": 8.7, "night": 8.7, "dark": 11.1, "rewind": 16.7, "take2": 19, "flyby": 19.1, "evolve": 23.2, "burrow": 26.9, "dodge": 26.9, "elephant": 29.8, "bite": 32.6, "vanish": 32.6, "note": 34.1, "tool": 44.1, "fire": 46.7, "city": 48.1, "rule": 51.9, "museum": 55, "punch": 57.7, "ask": 60.5},
   "sketch": {"from": 34.1, "to": 44.1, "brainAt": 8.1},
@@ -31,9 +31,9 @@
     {"from": 51.9, "to": 55, "who": "narrator", "tag": "imagined", "text": "Hoy, el mundo lo gobiernan *los dinosaurios*."},
     {"from": 55, "to": 57.7, "who": "narrator", "tag": "imagined", "text": "Y en sus museos hay *un esqueleto pequeñito*:"},
     {"from": 57.7, "to": 60.5, "who": "narrator", "tag": "imagined", "text": "un mamífero que *nunca llegó a nada*."},
-    {"from": 60.5, "to": 64, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 60.5, "to": 64, "who": "narrator", "text": "*Sígueme* para más."}
   ],
-  "narration": {"file": "dinosaurios-narracion-luca.mp3", "clips": [{"at": 0.15, "from": 0, "to": 3.45}, {"at": 4, "from": 3.92, "to": 10.5}, {"at": 11.2, "from": 10.75, "to": 15.7}, {"at": 16.9, "from": 16.2, "to": 17.8}, {"at": 19.3, "from": 17.92, "to": 21.6}, {"at": 23.3, "from": 21.7, "to": 25.1}, {"at": 27, "from": 25.3, "to": 27.95}, {"at": 29.9, "from": 28.1, "to": 29.45}, {"at": 31.9, "from": 29.52, "to": 31.15}, {"at": 34.2, "from": 31.3, "to": 41.1}, {"at": 44.3, "from": 41.25, "to": 45.02}, {"at": 48.2, "from": 45.05, "to": 48.55}, {"at": 52, "from": 48.65, "to": 51.4}, {"at": 55.1, "from": 51.42, "to": 56.6}, {"at": 60.6, "from": 56.95, "to": 59.3}]},
+  "narration": {"file": "dinosaurios-narracion-luca.mp3", "clips": [{"at": 0.15, "from": 0, "to": 3.45}, {"at": 4, "from": 3.92, "to": 10.5}, {"at": 11.2, "from": 10.75, "to": 15.7}, {"at": 16.9, "from": 16.2, "to": 17.8}, {"at": 19.3, "from": 17.92, "to": 21.6}, {"at": 23.3, "from": 21.7, "to": 25.1}, {"at": 27, "from": 25.3, "to": 27.95}, {"at": 29.9, "from": 28.1, "to": 29.45}, {"at": 31.9, "from": 29.52, "to": 31.15}, {"at": 34.2, "from": 31.3, "to": 41.1}, {"at": 44.3, "from": 41.25, "to": 45.02}, {"at": 48.2, "from": 45.05, "to": 48.55}, {"at": 52, "from": 48.65, "to": 51.4}, {"at": 55.1, "from": 51.42, "to": 56.6}, {"at": 60.6, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}]},
   "cover": "portadas/h07-dinosaurios.png",
   "sources": "fuentes/h07-dinosaurios.md"
 }

@@ -4,7 +4,7 @@
   "episode": "chernobil",
   "world": "chernobil",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "piano",
   "duration": 67.5,
   "cues": {
     "fall": 3.28,
@@ -61,7 +61,7 @@
     {"from": 53.73, "to": 57.05, "who": "narrator", "tag": "imagined", "text": "Hoy, Europa entera es un bosque de *setas gigantes*."},
     {"from": 57.05, "to": 59.6, "who": "narrator", "tag": "imagined", "text": "De noche, se la ve brillar *desde la Luna*."},
     {"from": 59.6, "to": 63.68, "who": "narrator", "tag": "imagined", "text": "Y bajo tierra, los niños preguntan *de qué color era el cielo*."},
-    {"from": 63.68, "to": 67.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 63.68, "to": 67.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "chernobil-narracion-luca.mp3",
@@ -78,7 +78,7 @@
       {"at": 50.35, "from": 49.89, "to": 53.07},
       {"at": 53.73, "from": 53.24, "to": 58.91},
       {"at": 59.6, "from": 59.01, "to": 62.69},
-      {"at": 63.68, "from": 63.09, "to": 65.41}
+      {"at": 63.68, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h11-chernobil.png",

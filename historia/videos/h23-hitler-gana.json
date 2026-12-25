@@ -4,7 +4,7 @@
   "episode": "gris",
   "world": "gris",
   "layout": "subsBelow",
-  "tone": "serio",
+  "tone": "serio", "music": "aventura",
   "duration": 55.5,
   "cues": {
     "fall": 4.39,
@@ -52,7 +52,7 @@
     {"from": 41.98, "to": 44.08, "who": "narrator", "tag": "imagined", "text": "Y nadie sabe *que hubo otro*."},
     {"from": 44.08, "to": 48.98, "who": "narrator", "tag": "imagined", "text": "Hasta que una niña levanta una tabla del suelo, y encuentra *una caja de pinturas*."},
     {"from": 48.98, "to": 51.61, "who": "narrator", "tag": "imagined", "text": "Y en un muro, *pinta una flor*."},
-    {"from": 51.61, "to": 55.5, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+    {"from": 51.61, "to": 55.5, "who": "narrator", "text": "*Sígueme* para más."}
   ],
   "narration": {
     "file": "hitler-gana-narracion-luca.mp3",
@@ -68,7 +68,7 @@
       {"at": 39.52, "from": 38.27, "to": 42.49},
       {"at": 44.08, "from": 42.73, "to": 47.33},
       {"at": 48.98, "from": 47.39, "to": 49.32},
-      {"at": 51.61, "from": 49.6, "to": 51.89}
+      {"at": 51.61, "from": 0.0, "to": 1.24, "file": "sigueme-luca.mp3"}
     ]
   },
   "cover": "portadas/h23-hitler-gana.png",

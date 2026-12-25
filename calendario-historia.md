@@ -35,10 +35,28 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Hitler entra en Bellas Artes (hitler-pintor-v2) | Instagram | 31-12-2026, 19:00 | Programado |
 | Hitler entra en Bellas Artes (hitler-pintor-v2) | YouTube | 01-01-2027, 19:18 | Programado |
 
-## Próximos huecos
-| Instagram | YouTube | Tema | Estado |
-|---|---|---|---|
-| 01-01-2027, 19:00 | 02-01-2027, 19:21 | Por decidir | Falta guion |
+## Borradores en Buffer (enero de 2027)
+No se publican solos. Falta cambiar los vídeos por los de la música nueva y después programarlos. El plan gratis admite 10 publicaciones en cola por red, así que se programan por partes. Instagram, siempre a las 19:00.
+
+| Vídeo | Instagram | YouTube | Post de Instagram | Post de YouTube |
+|---|---|---|---|---|
+| Luna soviética (luna-sovietica-v1) | 01-01-2027 | 02-01-2027, 19:21 | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
+| Neandertales (neandertales-v1) | 02-01-2027 | 03-01-2027, 19:24 | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
+| Hitler gana la guerra (hitler-gana-v1) | 03-01-2027 | 04-01-2027, 19:27 | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
+| Aztecas (aztecas-v1) | 04-01-2027 | 05-01-2027, 19:30 | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
+| Sin Luna (sin-luna-v1) | 05-01-2027 | 06-01-2027, 19:33 | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
+| Sin dinero | 06-01-2027 | 07-01-2027, 19:36 | En corrección, sin borrador | |
+| Napoleón en Rusia (napoleon-rusia-v1) | 07-01-2027 | 08-01-2027, 19:39 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
+| Continentes unidos (continentes-unidos-v1) | 08-01-2027 | 09-01-2027, 19:42 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
+| La bomba atómica nazi (bomba-nazi-v1) | 09-01-2027 | 10-01-2027, 19:45 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |
+| Sin fuego (sin-fuego-v1) | 10-01-2027 | 11-01-2027, 19:48 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
+| Biblioteca de Alejandría (alejandria-v1) | 11-01-2027 | 12-01-2027, 19:51 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
+| Mamuts | 12-01-2027 | 13-01-2027, 19:54 | En corrección, sin borrador | |
+| Peste negra (peste-negra-v1) | 13-01-2027 | 14-01-2027, 19:57 | 6b2ebef21190b2fe84b59406 | 6b2ebf281190b2fe84b5a981 |
+| Atlántida (atlantida-v1) | 14-01-2027 | 15-01-2027, 20:00 | 6b2ebef26a8dfd2bf7e5aff5 | 6b2ebf292b0a871074ef5a07 |
+| Tesla (tesla-v1) | 15-01-2027 | 16-01-2027, 20:03 | 6b2ebef31190b2fe84b59407 | 6b2ebf2920526577bb76952d |
+| Sin covid | 16-01-2027 | 17-01-2027, 20:06 | En corrección, sin borrador | |
+| Sin petróleo (petroleo-v1) | 17-01-2027 | 18-01-2027, 20:09 | 6b2ebef320526577bb767cee | 6b2ebf299150bd720a5d3b57 |
 
 ## Cuenta en inglés (Instagram whatif.didhappen)
 Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés.

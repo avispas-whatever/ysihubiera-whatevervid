@@ -1,3 +1,5 @@
+import {balcones} from '../comedia/lugares';
+import {mamut} from '../comedia/fauna';
 import {ballena, peces} from '../comedia/fauna';
 import {corral, gallina} from '../comedia/fauna';
 import {enjambre, tarro} from '../comedia/kit';
@@ -99,6 +101,15 @@ export const TANDA = {
     mesh(new THREE.SphereGeometry(3.9, 40, 20, 0, P * 2, 0, P / 2), new THREE.MeshStandardMaterial({color: '#BFF0FF', transparent: true, opacity: 0.24, roughness: 0.05, depthWrite: false}), 0, 0, 0, g).castShadow = false; for (let i = 0; i < 5; i++) mesh(new THREE.TorusGeometry(3.92, 0.045, 6, 50, P), M('#E8B83A'), 0, 0, 0, g).rotation.y = i * P / 5;
     const w = ballena(s); w(0.6); w.g.scale.setScalar(0.62); w.g.position.set(1.5, 4.5, -1.6); w.g.rotation.set(0, P / 2 + 0.35, 0.1); peces(s, Array.from({length: 9}, (_, i) => [3.4 * jitter(i), 1 + 3.6 * rnd(i), 0.6 + rnd(i + 3), 0.9]))(1, 4);
     person(s, {coat: '#E8483A', trim: '#F7E6B0', skin: '#EDA982', hair: '#5A3420', hat: 'none'})({x: -1.1, z: 1.7, t: 0.6, turn: P, size: 1.15, brow: 0.9, mouth: 0.6, hands: [V(-0.6, 1.9, -0.3), V(0.6, 1.9, -0.3)]});
+  }},
+  mamuts: {sky: {top: '#5A9AD0', low: '#DCE9F2', sea: '#E4EEF6', sun: '#FFF6E0', k: 2, stars: false}, build: (s: THREE.Object3D) => {
+    city(s, [[-4.4, -0.4, -7, 4.2, 5.4, 3.6], [0, -0.4, -9, 4.4, 6, 3.6], [4.6, -0.4, -7, 4.2, 5.6, 3.6]], [facade('#E8C9A0', '#FFF0C8', '#6A5A5A', 0.25, 1, 4, 5), facade('#C9D2C8', '#FFF0C8', '#5A6068', 0.25, 3, 4, 5)], '#F2F7FB');
+    const m = mamut(s, '#8A5632', 1); m(0.6, 0, 0.35, 0.3); m.g.position.set(0.75, -0.2, -0.6); m.g.rotation.y = P - 0.35; m.g.scale.setScalar(0.88);
+    person(s, {coat: '#C8322B', trim: '#F2E6C8', skin: '#EDA982', hair: '#5A3420', hat: 'none'})({x: -1.55, z: 1.7, t: 0.6, turn: P, size: 1.15, brow: 1, mouth: 0.8, hands: [V(-0.55, 1.8, -0.4), V(0.55, 1.8, -0.4)]});
+  }},
+  covid: {sky: {top: '#4A5A9A', low: '#FFC9A0', sea: '#A8A6A4', sun: '#FFE3B8', k: 1.8, stars: false}, build: (s: THREE.Object3D) => {
+    const b = balcones(s, 3, 2, '#E3C8A6', 0.8); b.g.scale.setScalar(0.72); b.g.position.set(0, -0.3, -2.4);
+    ([['#C8322B', '#EDA982', '#3A2418'], ['#3E8E9A', '#C98A62', '#1E1712'], ['#E8A03A', '#F2C2A0', '#C98A3A'], ['#6A5AA8', '#EDA982', '#EDEDED']] as const).forEach(([c, k, h], i) => { person(s, {coat: c, trim: '#F2E6C8', skin: k, hair: h, hat: 'none', longHair: i % 2 === 0})({x: [-1.65, -0.6, 0.55, 1.6][i], z: [1.2, 1.7, 1.5, 1.1][i], t: 0.6 + i, turn: P, size: 1.12, brow: 0.7, mouth: 0.6, hands: [V(-0.5, 1.95, -0.3), V(0.5, 1.95, -0.3)]}); });
   }},
 } satisfies Record<string, {sky: Sky; build: (s: THREE.Object3D) => void}>;
 export type Tanda = keyof typeof TANDA;

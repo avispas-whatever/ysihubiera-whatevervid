@@ -28,12 +28,12 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:06 | Programado |
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | Instagram | 28-12-2026, 19:00 | Programado |
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 29-12-2026, 19:09 | Programado |
-| Chernóbil explota dos veces (chernobil-v1) | Instagram | 29-12-2026, 19:00 | Programado |
-| Chernóbil explota dos veces (chernobil-v1) | YouTube | 30-12-2026, 19:12 | Programado |
-| El 11S no ocurre (11s-v1) | Instagram | 30-12-2026, 19:00 | Programado |
-| El 11S no ocurre (11s-v1) | YouTube | 31-12-2026, 19:15 | Programado |
-| Hitler entra en Bellas Artes (hitler-pintor-v2) | Instagram | 31-12-2026, 19:00 | Programado |
-| Hitler entra en Bellas Artes (hitler-pintor-v2) | YouTube | 01-01-2027, 19:18 | Programado |
+| Chernóbil explota dos veces (chernobil-v2) | Instagram | 29-12-2026, 19:00 | Programado |
+| Chernóbil explota dos veces (chernobil-v2) | YouTube | 30-12-2026, 19:12 | Programado |
+| El 11S no ocurre (11s-v2) | Instagram | 30-12-2026, 19:00 | Programado |
+| El 11S no ocurre (11s-v2) | YouTube | 31-12-2026, 19:15 | Programado |
+| Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:00 | Programado |
+| Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 01-01-2027, 19:18 | Programado |
 
 ## Borradores en Buffer (enero de 2027)
 No se publican solos. Falta cambiar los vídeos por los de la música nueva y después programarlos. El plan gratis admite 10 publicaciones en cola por red, así que se programan por partes. Instagram, siempre a las 19:00.

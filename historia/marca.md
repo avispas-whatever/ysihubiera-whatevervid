@@ -93,7 +93,7 @@ Propuesto para el 27 de diciembre a las 19:00. Archivo: `historia/sin-internet-v
 **YouTube Shorts.** Título: `¿Y si internet nunca hubiera existido? 🌐 #shorts`.
 
 ### El Muro de Berlín (`h10-muro-berlin`), aprobado por Carles el 25-12-2026
-Propuesto para el 28 de diciembre a las 19:00. Archivo: `historia/muro-berlin-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 73250. Sin marca de IA, por decisión de Carles.
+Propuesto para el 28 de diciembre a las 19:00. Archivo: `historia/muro-berlin-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 73250. Sin marca de IA, por decisión de Carles.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si el Muro de Berlín nunca hubiera caído? 🧱
@@ -154,10 +154,10 @@ Propuesto para el 31 de diciembre a las 19:00. Archivo: `historia/hitler-pintor-
 
 ## Canal en inglés
 
-Versiones en inglés de los vídeos, para Instagram `whatif.didhappen` (en el Buffer de Historia, junto a `ysihubiera.pasado`: no confundir los canales). YouTube en inglés: pendiente. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Adrian (ElevenLabs).
+Versiones en inglés de los vídeos, para Instagram `whatif.didhappen` (en el Buffer de Historia, junto a `ysihubiera.pasado`: no confundir los canales). YouTube en inglés: pendiente. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Dan (ElevenLabs, «Friendly, Relaxed & Real»), elegida por Carles el 25-12-2026.
 
 ### Berlin Wall (`h10-muro-berlin-en`), pendiente de revisión de Carles
-Archivo: `historia/muro-berlin-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 66250.
+Archivo: `historia/muro-berlin-en-v2.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 69250.
 
 **Instagram, TikTok y descripción de YouTube**
 > What if the Berlin Wall had never fallen? 🧱
@@ -170,3 +170,18 @@ Archivo: `historia/muro-berlin-en-v1.mp4`, en la carpeta del proyecto. Miniatura
 > #berlinwall #history #whatif #didyouknow #alternatehistory
 
 **YouTube Shorts.** Título: `What if the Berlin Wall had never fallen? 🧱 #shorts`.
+
+### Titanic (`h05-titanic-en`), pedido por Carles el 25-12-2026 para `whatif.didhappen`
+Archivo: `historia/titanic-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 56750. Sin marca de IA.
+
+**Instagram, TikTok y descripción de YouTube**
+> What if the Titanic had had one more minute? 🚢
+>
+> 🟠 What happened, with figures from the 1912 British inquiry.
+> 🔵 What we imagined, labeled in the video.
+>
+> 💬 What should we change next? A) The Berlin Wall never falls B) The dinosaurs never go extinct
+>
+> #titanic #history #whatif #didyouknow #alternatehistory
+
+**YouTube Shorts.** Título: `What if the Titanic had never hit the iceberg? 🚢 #shorts`.

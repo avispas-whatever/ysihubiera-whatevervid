@@ -22,3 +22,6 @@ El barco, el iceberg y las distancias hasta el choque van aproximadamente a esca
 ## Notas para la versión en el puente (h03)
 - Los 37 segundos son lo que tardó el Olympic en girar dos cuartas, y el Titanic ya había girado eso al chocar. No significan que le faltaran 37 segundos: decir «el barco vira y no llega».
 - El capitán Smith **no estaba en el puente** al chocar: salió después y preguntó qué habían golpeado. Mandaba el primer oficial, William Murdoch ([informe británico](https://www.titanicinquiry.org/BOTInq/BOTReport/botRepCollision.php), [Wikipedia](https://en.wikipedia.org/wiki/William_McMaster_Murdoch)).
+
+## Notas para la versión en inglés (h05-titanic-en)
+- Mismas cifras, en unidades habituales allí: «500 yards» es la distancia que da el informe británico, y 1.136 m son 0,7 millas.

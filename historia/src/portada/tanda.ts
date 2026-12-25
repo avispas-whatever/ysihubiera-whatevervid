@@ -1,3 +1,5 @@
+import {iceTower} from '../comedia/neander';
+import {neand} from '../comedia/kit';
 import * as THREE from 'three';
 import {person} from '../comedia/romaPiezas';
 import {city, facade, nightFacade} from '../comedia/piezas';
@@ -17,6 +19,11 @@ export const TANDA = {
   aztecas: {sky: {top: '#7A2A3E', low: '#FFC98A', sea: '#C9A878', sun: '#FFE3B8', k: 3, stars: false}, build: (s: THREE.Object3D) => {
     piramide(s, 13, 7.6, 7).position.set(1.8, -0.2, -17); city(s, Array.from({length: 14}, (_, i) => [-15 + i * 2.4, -0.6, -27 - 3 * rnd(i), 2.3, 2.4 + 1.6 * rnd(i + 4), 2.3]), [facade('#E8CFA0', '#FFF0C8', '#6A5A5A', 0.15, 1, 4, 4), facade('#D9A98A', '#FFF0C8', '#5A5060', 0.15, 2, 4, 4)], '#A8553F');
     penacho(person(s, {coat: '#F2E6C8', trim: '#C8322B', skin: '#B87848', hair: '#1E1712', hat: 'none'}))({x: -1.2, z: 0.6, t: 0.6, turn: P + 0.2, size: 1.8, brow: -0.4, mouth: 0.2, hands: [V(-0.46, 1.05, -0.3), V(0.55, 1.6, -0.4)]}); const m = morrion(s); m.position.set(1.9, 0.35, 2); m.scale.setScalar(1.9); m.rotation.set(0.2, 0.6, 1.1);
+  }},
+  neandertales: {sky: {top: '#3E6E9A', low: '#EAF4FC', sea: '#DCECF8', sun: '#FFF3DC', k: 2.6, stars: false}, build: (s: THREE.Object3D) => {
+    for (let i = 0; i < 9; i++) iceTower(s, -8 + 2.1 * i, -13 - 4 * rnd(i), 2.6, 4 + 4.5 * rnd(i + 3), i);
+    neand(person(s, {coat: '#2C3A5E', trim: '#C8322B', skin: '#D99A74', hair: '#8A4A26', hat: 'none', collar: '#F7F2E8'}, ['beard']), '#D99A74', '#8A4A26', null)({x: -1.15, z: 2.2, t: 0.6, turn: P + 0.35, size: 2.05, brow: 0, mouth: 0.1});
+    person(s, {coat: '#E88A3A', trim: '#F2E6C8', skin: '#EDA982', hair: '#3A2418', hat: 'none', longHair: true})({x: 1.3, z: 2, t: 0.6, turn: P - 0.45, size: 1.95, brow: 0.9, mouth: 0.4});
   }},
 } satisfies Record<string, {sky: Sky; build: (s: THREE.Object3D) => void}>;
 export type Tanda = keyof typeof TANDA;

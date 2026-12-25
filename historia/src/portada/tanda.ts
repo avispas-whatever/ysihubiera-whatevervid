@@ -1,14 +1,23 @@
+import {torreTesla} from '../comedia/lugares';
+import {pelosDePunta} from '../comedia/tesla';
+import {aurora, rayo} from '../comedia/kit';
+import {estante, libro} from '../comedia/biblio';
+import {estatua} from '../comedia/napoleon';
+import {planet, face} from '../comedia/piezas';
+import {eiffel} from '../comedia/chernobil';
+import {bosque, notreDame} from '../comedia/lugares';
+import {oso} from '../comedia/fauna';
 import {placas} from '../comedia/fauna';
 import {lunaFalsa} from '../comedia/sinluna';
 import {cupula} from '../comedia/gris';
 import {iceTower} from '../comedia/neander';
 import {drain, neand} from '../comedia/kit';
 import * as THREE from 'three';
-import {person} from '../comedia/romaPiezas';
+import {crowd, jitter, person, train} from '../comedia/romaPiezas';
 import {city, facade, nightFacade} from '../comedia/piezas';
 import {morrion, penacho, piramide} from '../comedia/azteca';
 import {moonBall, n1} from '../comedia/sovietica';
-import {rnd} from '../comedia/world';
+import {ball, box, cyl, mat, mesh, rnd} from '../comedia/world';
 
 // Portadas de la tanda de enero: el cielo y lo que se ve de cada una.
 export type Sky = {top: string; low: string; sea: string; sun: string; k: number; stars: boolean};
@@ -40,6 +49,32 @@ export const TANDA = {
   }},
   pangea: {sky: {top: '#04050F', low: '#1E2A66', sea: '#0A0E24', sun: '#BFE3FF', k: 1.7, stars: true}, build: (s: THREE.Object3D) => {
     const G = placas(s, 3); G(1); const L = new THREE.PointLight('#FFFFFF', 160, 60, 1.4); L.position.set(-2, 6, 9); s.add(L); G.g.position.set(0, 2.1, -1.5); G.g.rotation.set(0.1, -P / 2 - 0.45, 0);
+  }},
+  peste: {sky: {top: '#5E7488', low: '#D9D2B8', sea: '#7A9A5A', sun: '#FFF1D0', k: 2.2, stars: false}, build: (s: THREE.Object3D) => {
+    const n = notreDame(s, 0.62); n.position.set(0, -0.4, -7); for (let i = 0; i < 34; i++) mesh(ball(0.6), mat(i % 2 ? '#5E8F3A' : '#4F7F3A', {flatShading: true}), 9.6 * jitter(i), 1.6 + 8 * rnd(i + 3) ** 1.6 * (Math.abs(jitter(i)) > 0.2 ? 1 : 0.4), 1.75, n).scale.set(1.2, 1, 0.4);
+    bosque(s, Array.from({length: 50}, (_, i) => { const a = i % 2 ? 1 : -1; return [a * (3.6 + 9 * rnd(i)), -0.4, -4 - 8 * rnd(i + 3), 0.9 + 0.6 * rnd(i + 5)]; }));
+    ([[-0.95, 0.6, P + 0.35, 1.05, '#6A4226'], [1.15, 1.2, P - 0.5, 0.62, '#9A6A40']] as [number, number, number, number, string][]).forEach(([x, z, r, k, c]) => { const o = oso(s, c); o.g.position.set(x, 0, z); o.g.rotation.y = r; o.g.scale.setScalar(k); });
+  }},
+  bomba: {sky: {top: '#5A6AA8', low: '#FFC9A0', sea: '#B8A868', sun: '#FFF1D0', k: 2, stars: false}, build: (s: THREE.Object3D) => {
+    const C = new THREE.Group(); s.add(C); C.position.set(0, 0, -4); C.scale.setScalar(0.5); C.rotation.y = -0.28;
+    mesh(box(15, 1.4, 8), mat('#5A6478'), 0, 3, 0, C); mesh(box(15.4, 0.3, 8.4), mat('#C9C2B0'), 0, 3.8, 0, C);
+    const e = eiffel(C, 1) as unknown as THREE.Object3D, B = new THREE.Box3().setFromObject(e); e.scale.multiplyScalar(17 / ((B.max.y - B.min.y) / 0.5)); e.position.set(0, 3.9, -0.6);
+    city(C, [-6.3, -4, 4, 6.3].flatMap((x, i) => [[x, 3.9, -1.8, 2, 4.4 + 0.5 * rnd(i), 3], [x, 3.9, 1.9, 2, 3.2 + 0.4 * rnd(i + 5), 3]]), [facade('#F0E4CC', '#FFF0C8', '#6A6A7A', 0.2, 4, 5, 5), facade('#E8D8BC', '#FFF0C8', '#5E6478', 0.2, 5, 5, 5)], '#5E6A7A');
+    for (const x of [-5.4, -1.8, 1.8, 5.4]) { mesh(cyl(1.7, 1.7, 0.8, 26), mat('#2A2C36'), x, 1.7, 4.1, C).rotation.x = P / 2; mesh(cyl(1, 1, 0.86, 20), mat('#C8583A'), x, 1.7, 4.1, C).rotation.x = P / 2; }
+  }},
+  napoleon: {sky: {top: '#0A1030', low: '#3A62B0', sea: '#1A2A5A', sun: '#CFE3FF', k: 1.8, stars: true}, build: (s: THREE.Object3D) => {
+    const G = planet(s, 3, '#8FC0E0', '#3A62B0', '#F4EEDC'); G.g.position.set(0, -0.9, -2); G.g.rotation.set(0.7, face(12), 0); estatua(s, 0.6).position.set(0, 1.95, -2);
+    const L = new THREE.PointLight('#FFFFFF', 90, 60, 1.4); L.position.set(-3, 7, 9); s.add(L);
+  }},
+  alejandria: {sky: {top: '#1A1210', low: '#6A4A38', sea: '#8A5A34', sun: '#FFE3A8', k: 1.7, stars: false}, build: (s: THREE.Object3D) => {
+    for (let i = 0; i < 12; i++) { const a = i % 2 ? 1 : -1, e = estante(s, 3.4, 9.5, 11, {seed: i}); e.position.set(a * 3.1, -0.5, 1 - 3.6 * Math.floor(i / 2)); e.rotation.y = -a * P / 2; } const b = estante(s, 6, 9.5, 11, {seed: 55}); b.position.set(0, -0.5, -19);
+    const l = libro(s, 0.62, 0.85); l.position.set(0.02, 1.08, 1.85); l.rotation.x = 0.45; const L = new THREE.PointLight('#FFD98A', 30, 14, 1.2); L.position.set(0, 2.3, 2.9); s.add(L);
+    person(s, {coat: '#2F8A8A', trim: '#F2E6C8', skin: '#EDA982', hair: '#5A3420', hat: 'none', longHair: true})({x: 0, z: 1.1, t: 0.6, turn: P, brow: 1, mouth: 0.7, hands: [V(-0.5, 1.05, -0.62), V(0.5, 1.05, -0.62)]});
+  }},
+  tesla: {sky: {top: '#070A1E', low: '#2A3A7A', sea: '#2A2E4A', sun: '#CFF0FF', k: 1.6, stars: true}, build: (s: THREE.Object3D) => {
+    const T = torreTesla(s, 0.62); T.g.position.set(1.5, -0.3, -5.5); T.glow(1); for (let i = 0; i < 7; i++) { const a = i / 7 * P * 2, b = rayo(s, 8, 0.05); b(0.5 + i, new THREE.Vector3(1.5 + 1.2 * Math.cos(a), 6.2, -5.5), new THREE.Vector3(1.5 + 5 * Math.cos(a), 6.6 + 2.4 * Math.sin(a), -5.5), 1, i); }
+    const au = aurora(s, 60, 14, '#5FFFB0', 0); au.g.position.set(0, 13, -26); au(1, 0.8); const L = new THREE.PointLight('#8FE8FF', 60, 40, 1.2); L.position.set(1, 6, -1); s.add(L);
+    const a = pelosDePunta(person(s, {coat: '#E8783A', trim: '#F7F2E8', skin: '#EDA982', hair: '#5A3420', hat: 'none'}), '#5A3420'); a({x: -0.9, z: 1.2, t: 0.6, turn: P + 0.2, size: 1.5, brow: 0.45, mouth: 0.6, hands: [V(-0.5, 1.7, -0.3), V(0.5, 1.7, -0.3)]});
   }},
 } satisfies Record<string, {sky: Sky; build: (s: THREE.Object3D) => void}>;
 export type Tanda = keyof typeof TANDA;

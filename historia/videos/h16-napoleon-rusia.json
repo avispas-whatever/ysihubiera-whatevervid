@@ -36,7 +36,7 @@
     {"from": 3.64, "to": 9.21, "who": "narrator", "tag": "real", "text": "*1812.* Napoleón invade Rusia con unos *600.000 hombres*.", "stat": ["600.000", "hombres"]},
     {"from": 9.21, "to": 12.55, "who": "narrator", "tag": "real", "text": "Llega a Moscú, y la encuentra *vacía y en llamas*."},
     {"from": 12.55, "to": 14.4, "who": "narrator", "tag": "real", "text": "Después llega *el frío*."},
-    {"from": 14.4, "to": 16.3, "who": "narrator", "tag": "real", "text": "Vuelven *menos de 100.000*.", "stat": ["menos de 100.000", "vuelven"]},
+    {"from": 14.4, "to": 16.3, "who": "narrator", "tag": "real", "text": "Vuelven *menos de 100.000*.", "stat": ["< 100.000", "vuelven"]},
     {"from": 16.3, "to": 17.94, "who": "narrator", "text": "Volvamos a *Moscú*."},
     {"from": 17.94, "to": 20.42, "who": "narrator", "tag": "imagined", "text": "Esta vez, el invierno *se retrasa*."},
     {"from": 20.42, "to": 22.04, "who": "narrator", "tag": "imagined", "text": "Y Rusia *se rinde*."},

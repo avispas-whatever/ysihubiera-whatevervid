@@ -44,7 +44,7 @@ export function person(scene: THREE.Object3D, look: Look, gear: Gear[] = []) {
   return Object.assign((a: Act) => {
     const seed = a.seed ?? 0, w = a.walk ?? 0; g.visible = true; g.position.set(a.x ?? 0, (a.y ?? 0) + 0.07 * w * Math.abs(Math.sin(a.t * 6 + seed)), a.z ?? 0); g.rotation.set(a.lean ?? 0, a.turn ?? 0, 0.06 * w * Math.sin(a.t * 6 + seed), 'YXZ'); g.scale.setScalar(a.size ?? 1);
     body({x: 0, z: 0, head: 0, t: a.t, seed, mouth: a.mouth ?? 0.05, brow: a.brow ?? 0, nod: a.nod, yaw: a.yaw, blink: true, hands: a.hands ?? [rest(-1), rest(1)]}); crown.rotation.set(0, 0, a.tilt ?? 0); wings.forEach((o) => { o.rotation.y = o.userData.s * (0.25 + 0.4 * Math.sin(a.t * 9 + seed)); });
-  }, {g, hide: () => { g.visible = false; }});
+  }, {g, head: body.head, torso: body.torso, hide: () => { g.visible = false; }});
 }
 
 // El juguete de vapor de Herón: caldero, dos tubos y una bola con dos boquillas; con ruedas en lo imaginado

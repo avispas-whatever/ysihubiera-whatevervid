@@ -2,5 +2,10 @@
   {"id": "h05-titanic", "hook": "¿Y si el", "title": "Titanic", "sub": "no se hubiera estrellado?", "scene": "titanic"},
   {"id": "h06-colon", "hook": "¿Y si", "title": "Colón", "sub": "se hubiera dado la vuelta?", "scene": "colon"},
   {"id": "h07-dinosaurios", "hook": "¿Y si los", "title": "dinosaurios", "sub": "no se hubieran extinguido?", "scene": "dinosaurios"},
-  {"id": "h08-imperio-romano", "hook": "¿Y si", "title": "Roma", "sub": "nunca hubiera caído?", "scene": "roma"}
+  {"id": "h08-imperio-romano", "hook": "¿Y si", "title": "Roma", "sub": "nunca hubiera caído?", "scene": "roma"},
+  {"id": "h09-sin-internet", "hook": "¿Y si", "title": "internet", "sub": "nunca hubiera existido?", "scene": "internet"},
+  {"id": "h10-muro-berlin", "hook": "¿Y si el", "title": "Muro", "sub": "de Berlín siguiera en pie?", "scene": "muro"},
+  {"id": "h11-chernobil", "hook": "¿Y si", "title": "Chernóbil", "sub": "hubiera explotado dos veces?", "scene": "chernobil"},
+  {"id": "h12-11s", "hook": "¿Y si el", "title": "11S", "sub": "no hubiera pasado nada?", "scene": "once"},
+  {"id": "h13-hitler-pintor", "hook": "¿Y si", "title": "Hitler", "sub": "hubiera entrado en Bellas Artes?", "scene": "pintor"}
 ]

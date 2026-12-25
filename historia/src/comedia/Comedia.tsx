@@ -8,6 +8,11 @@ import {buildShip} from './ship';
 import {MapView} from './MapView';
 import {buildDino} from './dino';
 import {buildRoma} from './roma';
+import {buildInternet} from './internet';
+import {buildMuro} from './muro';
+import {buildChernobil} from './chernobil';
+import {buildOnce} from './once';
+import {buildPintor} from './pintor';
 import {Sketch} from './Sketch';
 
 const YELLOW = '#FFD23F', INK = '#10131F';
@@ -68,13 +73,13 @@ const Cracks: React.FC<{x: number; y: number}> = ({x, y}) => {
 // Cada escenario recibe el lienzo y devuelve una función que dibuja el segundo t. Uno nuevo se añade aquí.
 type World = (canvas: HTMLCanvasElement, w: number, h: number, ep: Comedy) => (t: number) => void;
 const speakerAt = (ep: Comedy, t: number) => { const who = ep.lines.find((l) => t >= l.from && t < l.to)?.who; return who === 'captain' || who === 'statue' ? who : null; };
+const simple = (build: (canvas: HTMLCanvasElement, w: number, h: number) => (t: number, q: Record<string, number>) => void): World => (canvas, w, h, ep) => { const draw = build(canvas, w, h); return (t) => draw(t, ep.cues); };
 const WORLDS: Record<NonNullable<Comedy['world']>, World> = {
   bridge: (canvas, w, h, ep) => {
     const q = ep.cues, draw = buildWorld(canvas, w, h, ep.character === 'officer', q.crash2 === undefined);
     return (t) => { const who = speakerAt(ep, t); draw(t, stateAt(t, q, !!who), t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0, who); };
   },
-  dino: (canvas, w, h, ep) => { const draw = buildDino(canvas, w, h); return (t) => draw(t, ep.cues); },
-  roma: (canvas, w, h, ep) => { const draw = buildRoma(canvas, w, h); return (t) => draw(t, ep.cues); },
+  dino: simple(buildDino), roma: simple(buildRoma), internet: simple(buildInternet), muro: simple(buildMuro), chernobil: simple(buildChernobil), once: simple(buildOnce), pintor: simple(buildPintor),
   ship: (canvas, w, h, ep) => { const draw = buildShip(canvas, w, h); return (t) => draw(t, ep.cues, !!speakerAt(ep, t)); },
 };
 

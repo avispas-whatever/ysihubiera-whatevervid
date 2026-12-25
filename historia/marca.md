@@ -62,8 +62,8 @@ Previsto para el 26 de diciembre a las 19:00. Archivo: `historia/dinosaurios-v2.
 
 **YouTube Shorts.** Título: `¿Y si los dinosaurios no se hubieran extinguido? 🦖 #shorts`.
 
-### Imperio romano (`h08-imperio-romano`), pendiente del OK de Carles al vídeo
-Previsto para el 27 de diciembre a las 19:00. Archivo: `historia/imperio-romano-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 75250. Sin marca de IA, por decisión de Carles.
+### Imperio romano (`h08-imperio-romano`), DESCARTADO por Carles el 25-12-2026: no publicar
+ Archivo: `historia/imperio-romano-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 75250. Sin marca de IA, por decisión de Carles.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si el Imperio romano nunca hubiera caído? 🏛️

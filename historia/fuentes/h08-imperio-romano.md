@@ -1,6 +1,6 @@
 # Guion: ¿Y si el Imperio romano nunca hubiera caído?
 
-Guion aprobado por Carles el 25-12-2026. Vídeo de 75 segundos.
+Vídeo DESCARTADO por Carles el 25-12-2026: no publicar.
 
 **🟠 Lo que pasó**
 1. Año 476. El emperador romano de Occidente es un chaval: tiene entre 10 y 15 años.

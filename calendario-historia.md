@@ -24,12 +24,16 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Colón se da la vuelta (colon-v1) | YouTube | 26-12-2026, 19:00 | Programado |
 | Los dinosaurios no se extinguen (dinosaurios-v2) | Instagram | 26-12-2026, 19:00 | Programado |
 | Los dinosaurios no se extinguen (dinosaurios-v2) | YouTube | 27-12-2026, 19:03 | Programado |
+| Un mundo sin internet (sin-internet-v1, recomprimido a 90 MB por el límite de 100 MB de Buffer) | Instagram | 27-12-2026, 19:00 | Programado |
+| Un mundo sin internet (sin-internet-v1) | YouTube | 28-12-2026, 19:06 | Programado |
+| El Muro de Berlín sigue en pie (muro-berlin-v1) | Instagram | 28-12-2026, 19:00 | Programado |
+| El Muro de Berlín sigue en pie (muro-berlin-v1) | YouTube | 29-12-2026, 19:09 | Programado |
+| Chernóbil explota dos veces (chernobil-v1) | Instagram | 29-12-2026, 19:00 | Programado |
+| Chernóbil explota dos veces (chernobil-v1) | YouTube | 30-12-2026, 19:12 | Programado |
+| El 11S no ocurre (11s-v1) | Instagram | 30-12-2026, 19:00 | Programado |
+| El 11S no ocurre (11s-v1) | YouTube | 31-12-2026, 19:15 | Programado |
 
 ## Próximos huecos
 | Instagram | YouTube | Tema | Estado |
 |---|---|---|---|
-| 27-12-2026, 19:00 | 28-12-2026, 19:06 | Por decidir | Falta guion |
-| 28-12-2026, 19:00 | 29-12-2026, 19:09 | Por decidir | Falta guion |
-| 29-12-2026, 19:00 | 30-12-2026, 19:12 | Por decidir | Falta guion |
-| 30-12-2026, 19:00 | 31-12-2026, 19:15 | Por decidir | Falta guion |
-| 31-12-2026, 19:00 | 01-01-2027, 19:18 | Por decidir | Falta guion |
+| 31-12-2026, 19:00 | 01-01-2027, 19:18 | Hitler entra en Bellas Artes | En corrección (ventanas de los edificios) |

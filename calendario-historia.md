@@ -39,3 +39,10 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Instagram | YouTube | Tema | Estado |
 |---|---|---|---|
 | 01-01-2027, 19:00 | 02-01-2027, 19:21 | Por decidir | Falta guion |
+
+## Cuenta en inglés (Instagram whatif.didhappen)
+Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés.
+
+| Vídeo | Red | Fecha y hora | Estado |
+|---|---|---|---|
+| Titanic (titanic-en-v1) | Instagram | 25-12-2026, 23:00 (17:00 en Nueva York) | Programado |

@@ -7,6 +7,7 @@ import {wall} from '../comedia/muro';
 import {mushroom} from '../comedia/chernobil';
 import {twins} from '../comedia/once';
 import {easel} from '../comedia/pintor';
+import {TANDA, type Sky, type Tanda} from './tanda';
 
 // Escenas 3D de las portadas. Misma cámara, mismo mar y mismo sitio para el protagonista en todas;
 // cambian el cielo (que da el color de cada vídeo) y lo que se ve.
@@ -87,8 +88,9 @@ function carabela(cross = true) {
   return g;
 }
 
-export type Scene = 'titanic' | 'colon' | 'dinosaurios' | 'roma' | 'internet' | 'muro' | 'chernobil' | 'once' | 'pintor';
-const SKY: Record<Scene, {top: string; low: string; sea: string; sun: string; k: number; stars: boolean}> = {
+type Propia = 'titanic' | 'colon' | 'dinosaurios' | 'roma' | 'internet' | 'muro' | 'chernobil' | 'once' | 'pintor';
+export type Scene = Propia | Tanda;
+const SKY: Record<Propia, Sky> = {
   titanic: {top: '#0A1236', low: '#3A5FB0', sea: '#1D4F96', sun: '#C9DBFF', k: 2.4, stars: true},
   colon: {top: '#7A2F6B', low: '#FFB067', sea: '#1F8C9C', sun: '#FFE0B0', k: 3, stars: false},
   roma: {top: '#6B1F3A', low: '#F6B26B', sea: '#C9A45E', sun: '#FFE3B8', k: 3, stars: false},
@@ -101,7 +103,7 @@ const SKY: Record<Scene, {top: string; low: string; sea: string; sun: string; k:
 };
 
 export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: Scene) {
-  const S = SKY[id], r = new THREE.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true, alpha: true});
+  const S = skyOf(id), r = new THREE.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true, alpha: true});
   r.setPixelRatio(1); r.setSize(w, h, false); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
   r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15;
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(38, w / h, 0.1, 400);
@@ -113,7 +115,8 @@ export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: S
   const g = new THREE.PlaneGeometry(260, 150, 170, 120); g.rotateX(-Math.PI / 2); const p = g.attributes.position;
   for (let i = 0; i < p.count; i++) p.setY(i, 0.16 * Math.sin(p.getX(i) * 0.9 + p.getZ(i) * 0.5) + 0.14 * Math.sin(p.getZ(i) * 1.3 - p.getX(i) * 0.4) + 0.12 * rnd(i));
   add(scene, g, mat(S.sea, {flatShading: true, roughness: 0.45}), 0, 0, -55);
-  if (id === 'titanic') {
+  if (id in TANDA) TANDA[id as Tanda].build(scene);
+  else if (id === 'titanic') {
     const s = titanic(); s.position.set(-1.2, 0, 0); s.rotation.y = -0.78; s.scale.setScalar(0.6); scene.add(s);
     const b = berg(); b.position.set(2.3, 0, 1.2); b.scale.setScalar(0.66); scene.add(b);
   } else if (id === 'roma') {
@@ -150,4 +153,4 @@ export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: S
   r.render(scene, cam);
   return S;
 }
-export const skyOf = (id: Scene) => SKY[id];
+export const skyOf = (id: Scene): Sky => (id in TANDA ? TANDA[id as Tanda].sky : SKY[id as Propia]);

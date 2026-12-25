@@ -14,6 +14,7 @@ import {buildChernobil} from './chernobil';
 import {buildOnce} from './once';
 import {buildPintor} from './pintor';
 import {Sketch} from './Sketch';
+import {MUNDOS, type Mundo} from './mundos';
 import {setLang, tr} from './idioma';
 
 const YELLOW = '#FFD23F', INK = '#10131F';
@@ -81,6 +82,7 @@ const WORLDS: Record<NonNullable<Comedy['world']>, World> = {
     return (t) => { const who = speakerAt(ep, t); draw(t, stateAt(t, q, !!who), t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0, who); };
   },
   dino: simple(buildDino), roma: simple(buildRoma), internet: simple(buildInternet), muro: simple(buildMuro), chernobil: simple(buildChernobil), once: simple(buildOnce), pintor: simple(buildPintor),
+  ...(Object.fromEntries(Object.entries(MUNDOS).map(([k, b]) => [k, simple(b)])) as Record<Mundo, World>),
   ship: (canvas, w, h, ep) => { const draw = buildShip(canvas, w, h); return (t) => draw(t, ep.cues, !!speakerAt(ep, t)); },
 };
 

@@ -9,7 +9,7 @@ const YELLOW = '#FFD23F', INK = '#10131F';
 const outline = (n: number) => ({WebkitTextStroke: `${n}px ${INK}`, paintOrder: 'stroke fill'}) as React.CSSProperties;
 
 // El rumbo imaginado, en aguamarina y a trazos, como en los vídeos
-const ROUTE: Record<Scene, {d: string; tip: [number, number, number]}> = {
+const ROUTE: Partial<Record<Scene, {d: string; tip: [number, number, number]}>> = {
   titanic: {d: 'M300 1490C480 1500 560 1610 850 1600', tip: [895, 1598, -2]},
   colon: {d: 'M330 1610H680C850 1610 850 1490 680 1490H470', tip: [430, 1490, 180]},
   roma: {d: 'M180 1620C420 1550 640 1550 850 1600', tip: [890, 1612, 14]},
@@ -26,7 +26,7 @@ export const Portada: React.FC<Cover> = ({hook, title, sub, scene}) => {
   const [wait] = useState(() => delayRender('fuente')), [ready, setReady] = useState(false);
   useState(() => new FontFace('MontserratLocal', `url(${staticFile('fonts/Montserrat.ttf')})`, {weight: '100 900'}).load().then((f) => { (document.fonts as any).add(f); setReady(true); }));
   useEffect(() => { if (ready) continueRender(wait); }, [ready, wait]);
-  const route = ROUTE[scene], size = Math.min(215, 1390 / title.length);
+  const route = ROUTE[scene] ?? ROUTE.pintor!, size = Math.min(215, 1390 / title.length);
   return (
     <AbsoluteFill style={{background: `linear-gradient(${sky.top} 12%, ${sky.low} 68%)`, fontFamily: 'MontserratLocal, sans-serif', color: '#fff', textAlign: 'center'}}>
       {sky.stars ? Array.from({length: 90}, (_, i) => <div key={i} style={{position: 'absolute', left: (i * 397) % 1080, top: (i * 613) % 1080, width: 3 + (i % 3) * 2, height: 3 + (i % 3) * 2, borderRadius: 9, background: '#fff', opacity: 0.35 + (i % 4) * 0.15}} />) : null}

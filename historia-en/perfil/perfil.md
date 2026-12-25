@@ -1,7 +1,8 @@
-# Historia en inglés: perfil (propuesta, 25-12-2026)
+# Historia en inglés: perfil
 
 - Nombre: What If It Happened?
-- Usuario: whatif.ithappened (alternativas: whatifit.hadhappened, whatif.itwas)
+- Usuario de Instagram: whatif.didhappen (creado el 25-12-2026, conectado al Buffer de Historia)
+- YouTube: pendiente; usar el mismo usuario
 - Foto: foto-perfil.png (la misma que el canal español)
 - Cabecera de YouTube: cabecera-youtube.png (2560×1440, texto dentro de la zona segura)
 

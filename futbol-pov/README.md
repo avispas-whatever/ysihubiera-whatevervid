@@ -18,4 +18,5 @@ Las posiciones exactas entre esos puntos son una aproximación.
     # movimiento: CMU mocap, en ~/w/a/bvh: 09_01, 10_05 y 16_35 (github.com/una-dinosauria/cmu-mocap)
     EXPO=-2.2 v/bin/python scene.py salida "range(372)" 540 6    # carpeta, fotogramas, ancho, muestras
     v/bin/python sound.py sonido.wav
+Con `VIEW=mate` la cámara va en un compañero que corre al lado (mejor que los ojos del goleador: se ve la jugada entera).
 Unos 6 s por fotograma a 540 px con 4 núcleos.

@@ -199,7 +199,7 @@ def skinm(c):
 SK=[skinm(c) for c in((.50,.29,.20),(.42,.23,.15),(.56,.34,.25),(.13,.065,.04))]
 HM=[mat('hair',c,.55)[0] for c in((.018,.011,.007),(.05,.028,.014),(.012,.009,.008))]
 eye,_,_=mat('eye',(.75,.72,.68),.15);iris,_,_=mat('iris',(.05,.03,.015),.1);BT=[mat('boot',c,.3,spec=.6)[0] for c in((.75,.10,.02),(.6,.75,.02),(.02,.02,.02),(.02,.25,.6),(.8,.8,.8))]
-BOD={}
+BOD={};DS=1
 def body(h,race):
     k=(round(h,2),race)
     if k not in BOD: BOD[k]=Body(Human(.6,h,race),RIG)
@@ -281,7 +281,7 @@ class Player:
         O=s.off
         MM=np.array([s.b.M[b] for b in s.b.h.bones])[s.dom];X=V[s.src]+np.einsum('nij,nj->ni',MM,O)
         if dive>0:
-            a=1.25*dive;Rz=ax([0,0,1],-a);X=X@Rz.T;X[:,1]+=.12*dive+.35*math.sin(math.pi*min(1,dive*.9))*.6;X[:,0]+=1.0*dive if False else .75*dive;X[:,1]-=min(0,X[:,1].min())
+            a=(1.25*dive)*DS;Rz=ax([0,0,1],-a);X=X@Rz.T;X[:,1]+=.12*dive+.35*math.sin(math.pi*min(1,dive*.9))*.6;X[:,0]+=.75*dive*DS;X[:,1]-=min(0,X[:,1].min())
         f=np.array([math.cos(yw),math.sin(yw)]);l=np.array([-f[1],f[0]])
         tr=lambda Q:np.c_[Q[:,2:3]*f+Q[:,0:1]*l+p.xy[i],Q[:,1]]
         r=(tr(X),tr(ey[None])[0]);s.cache[i]=r
@@ -290,7 +290,12 @@ class Player:
     def set(s,i):
         a=s.verts(i-1)[0] if i else s.verts(i)[0];c=s.verts(i+1)[0];V=s.verts(i)[0];me=s.o.data
         me.vertices.foreach_set('co',V.astype(np.float32).ravel());me.attributes['velocity'].data.foreach_set('vector',((c-a)*FPS/2).astype(np.float32).ravel());me.update()
-ME.h=1.72;ME.race='caucasian';ME.seed=0;ME.lunge=();pov=Player(ME,0,True);PS=[Player(p,i+1) for i,p in enumerate(pl)]
+MATE=os.environ.get('VIEW')=='mate'
+VP=ME
+if MATE:
+    VP=PL.P('companero','B',[(0,2,-24),(3,14,-25),(5,24.5,-24),(6.5,30.3,-20.8),(7.2,32.3,-17.6),(8,35.0,-14.2),(9,37.6,-11.0),(10.35,39.4,-9.3),(11.5,40.4,-8.6),(12.4,41,-8.2)],seed=20,h=1.76);VP.finish(ball)
+    q=np.arctan2(ME.xy[:,1]-VP.xy[:,1],ME.xy[:,0]-VP.xy[:,0]);q=np.unwrap(q);VP.yaw=q
+ME.h=1.72;ME.race='caucasian';ME.seed=0;ME.lunge=();pov=Player(VP,0,True);PS=[Player(p,i+1) for i,p in enumerate(pl+([ME] if MATE else []))if not(MATE and p.name in('SanJose','Rakitic'))]
 # ---------- balon
 bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=5,radius=.11);bo=bpy.context.object;V=np.array([v.co for v in bo.data.vertices])/.11
 ph=(1+5**.5)/2;IC=np.array([(0,a,b*ph) for a in(-1,1) for b in(-1,1)]+[(a,b*ph,0) for a in(-1,1) for b in(-1,1)]+[(b*ph,0,a) for a in(-1,1) for b in(-1,1)])/math.sqrt(1+ph*ph);dt=np.sort(V@IC.T,1)[:,::-1]
@@ -302,7 +307,7 @@ for i in range(N):
 # ---------- camara = ojos
 from scipy.ndimage import gaussian_filter1d as gf
 eyes=np.array([pov.verts(i)[1] for i in range(N)]);pov.cache.clear();sm=gf(eyes,5,axis=0,mode='nearest');E_=sm+(eyes-sm)*.55;E_[:,2]=gf(E_[:,2],.8)
-f=np.c_[np.cos(ME.yaw),np.sin(ME.yaw)];E_[:,:2]+=f*.06
+f=np.c_[np.cos(VP.yaw),np.sin(VP.yaw)];E_[:,:2]+=f*.06
 near=np.array([52.5,-2.6,.9]);fwd=ME.xy+f*7;w=np.interp(t,[0,.4,1.2,2,5,5.6,6.5,7.2,8.6,9.2,9.7,10.2,10.5,12.4],[.35,.3,.45,.25,.3,.55,.5,.25,.3,.45,.2,.45,.05,0]);wg=np.interp(t,[7,8.6,9.4,9.8,10.35,10.6,12.4],[0,.35,.3,.8,.75,1,1])
 tg=np.c_[fwd,np.full(N,1.15)];tg=tg*(1-wg[:,None])+near*wg[:,None];
 def ya(v):return np.unwrap(np.arctan2(v[:,1],v[:,0]))
@@ -312,9 +317,12 @@ for p,a,b_,g_ in((pl[0],-1,1.75,.8),(pl[1],4.6,5.9,.6),(pl[2],5.9,6.9,.55),(pl[3
     q=np.arctan2(p.xy[:,1]-E_[:,1],p.xy[:,0]-E_[:,0]);DU+=np.angle(np.exp(1j*(q-y1)))*g_*np.clip((t-a)/.5,0,1)*np.clip((b_-t)/.35,0,1)
 DU=np.clip(DU,-.7,.7)
 yaw=gf(y1+(y2-y1)*w*.35+DU,5);pit=gf(np.radians(-21)*np.interp(t,[0,9.2,10.3,10.8],[1,1,.8,.3])+p1*.5+(p2-p1)*w*.45,4)
+if MATE:
+    tm=np.c_[ME.xy,np.full(N,1.0)]*.62+np.c_[ball[:,:2],np.full(N,.5)]*.38;w3=np.interp(t,[6,8.5,10.3,10.7],[.0,.05,.15,.6])[:,None];tm=tm*(1-w3)+np.array([52.5,-1.5,1.0])*w3;d1=tm-E_
+    yaw=gf(ya(d1),4)-.03;pit=gf(np.arctan2(d1[:,2],np.linalg.norm(d1[:,:2],axis=1)),6)-math.radians(9)
 nz=lambda s,a:gf(rng.normal(0,1,N),s)*a*math.sqrt(s*3.5)
-amp=.3+np.clip(ME.v/8,0,1);dz=(eyes-sm)[:,2];pit+=nz(2,.007)*amp-gf(dz,1)*.35;yaw+=nz(3,.010)*amp;rol=gf(np.gradient(yaw)*FPS,5)*-.05+nz(3,.010)*amp+np.sin(2*np.pi*pov.ph)*.018*np.clip(ME.v/6,0,1)
-cam=bpy.data.cameras.new('c');cam.sensor_fit='VERTICAL';cam.angle=math.radians(98);cam.clip_start=.12;cam.clip_end=400;co=bpy.data.objects.new('c',cam);S.collection.objects.link(co);S.camera=co;co.rotation_mode='QUATERNION'
+amp=.3+np.clip(VP.v/8,0,1);dz=(eyes-sm)[:,2];pit+=nz(2,.007)*amp-gf(dz,1)*.35;yaw+=nz(3,.010)*amp;rol=gf(np.gradient(yaw)*FPS,5)*-.05+nz(3,.010)*amp+np.sin(2*np.pi*pov.ph)*.018*np.clip(VP.v/6,0,1)
+cam=bpy.data.cameras.new('c');cam.sensor_fit='VERTICAL';cam.angle=math.radians(74 if MATE else 84);cam.clip_start=.12;cam.clip_end=400;co=bpy.data.objects.new('c',cam);S.collection.objects.link(co);S.camera=co;co.rotation_mode='QUATERNION'
 from mathutils import Matrix,Quaternion;pq=None
 for i in range(N):
     F_=np.array([math.cos(pit[i])*math.cos(yaw[i]),math.cos(pit[i])*math.sin(yaw[i]),math.sin(pit[i])]);r=np.cross(F_,[0,0,1]);r/=np.linalg.norm(r);u=np.cross(r,F_);cr,sr=math.cos(rol[i]),math.sin(rol[i]);r,u=r*cr+u*sr,u*cr-r*sr

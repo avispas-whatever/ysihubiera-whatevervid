@@ -54,6 +54,7 @@ pl=[
  P('Aduriz',R,[(0,-8,-5),(12,5,-8)],seed=12), P('Pique',B,[(0,-12,-6),(12,6,-6)],seed=13,h=1.92),
  P('portero','K',[(0,46,-1.0),(5,48.5,-1.8),(7.5,50.0,-2.9),(9.2,50.7,-3.0),(10.2,50.6,-2.75),(12,50.6,-2.75)],face=[(0,.3),(5,0),(12,0)],crouch=[(0,0),(7,.4),(9,.9),(12,.9)],seed=14,h=1.87)]
 for p in pl:p.finish(ball)
+k=[p for p in pl if p.name=='portero'][0]; i0=int(SHOT*FPS); k.yaw[i0:]=k.yaw[i0]  # no gira al pasar el balon
 if __name__=='__main__':
     import matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
     f,a=plt.subplots(1,2,figsize=(17,9)); a[0].plot(*M.xy.T,'b');a[0].plot(ball[:,0],ball[:,1],'k.',ms=2)

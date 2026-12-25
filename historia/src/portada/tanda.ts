@@ -1,3 +1,7 @@
+import {ballena, peces} from '../comedia/fauna';
+import {corral, gallina} from '../comedia/fauna';
+import {enjambre, tarro} from '../comedia/kit';
+import {arbolTorre} from '../comedia/petroleo';
 import {torreTesla} from '../comedia/lugares';
 import {pelosDePunta} from '../comedia/tesla';
 import {aurora, rayo} from '../comedia/kit';
@@ -75,6 +79,26 @@ export const TANDA = {
     const T = torreTesla(s, 0.62); T.g.position.set(1.5, -0.3, -5.5); T.glow(1); for (let i = 0; i < 7; i++) { const a = i / 7 * P * 2, b = rayo(s, 8, 0.05); b(0.5 + i, new THREE.Vector3(1.5 + 1.2 * Math.cos(a), 6.2, -5.5), new THREE.Vector3(1.5 + 5 * Math.cos(a), 6.6 + 2.4 * Math.sin(a), -5.5), 1, i); }
     const au = aurora(s, 60, 14, '#5FFFB0', 0); au.g.position.set(0, 13, -26); au(1, 0.8); const L = new THREE.PointLight('#8FE8FF', 60, 40, 1.2); L.position.set(1, 6, -1); s.add(L);
     const a = pelosDePunta(person(s, {coat: '#E8783A', trim: '#F7F2E8', skin: '#EDA982', hair: '#5A3420', hat: 'none'}), '#5A3420'); a({x: -0.9, z: 1.2, t: 0.6, turn: P + 0.2, size: 1.5, brow: 0.45, mouth: 0.6, hands: [V(-0.5, 1.7, -0.3), V(0.5, 1.7, -0.3)]});
+  }},
+  petroleo: {sky: {top: '#4A8AC0', low: '#FFE3C8', sea: '#8FB25A', sun: '#FFF1D0', k: 2.2, stars: false}, build: (s: THREE.Object3D) => {
+    [[-3.4, -7, 5.4, 0.8], [0.4, -9, 7.4, 1], [3.8, -7.5, 5.8, 0.85], [-6.4, -12, 7, 0.95], [7, -13, 7.4, 0.95]].forEach(([x, z, H, r], i) => arbolTorre(s, H, r, i).position.set(x, -0.4, z));
+    person(s, {coat: '#E8583A', trim: '#F7F2E8', skin: '#EDA982', hair: '#5A3420', hat: 'none', longHair: true})({x: -0.6, z: 1.6, t: 0.6, turn: P + 0.2, size: 1.45, brow: 0.7, mouth: 0.5, hands: [V(-0.46, 1.05, -0.3), V(0.55, 1.95, -0.3)]});
+  }},
+  sinfuego: {sky: {top: '#04060F', low: '#1A2A3A', sea: '#1E2E2A', sun: '#C8FF6A', k: 1.1, stars: true}, build: (s: THREE.Object3D) => {
+    const j = tarro(s, 1.5); j.position.set(0.08, 1.05, 2.4); const L = new THREE.PointLight('#C8FF6A', 11, 16, 1.2); L.position.set(0.1, 2.1, 3.2); s.add(L);
+    person(s, {coat: '#3E8E9A', trim: '#F2E6C8', skin: '#EDA982', hair: '#5A3420', hat: 'none', longHair: true})({x: 0, z: 1.2, t: 0.6, turn: P, size: 1.5, brow: 0.7, mouth: 0.35, hands: [V(-0.3, 1.1, -0.72), V(0.42, 1.1, -0.72)]});
+    enjambre(s, 34, 0.06)(3, new THREE.Vector3(0, 4.4, -1), new THREE.Vector3(4, 2.6, 2.4));
+  }},
+  trueque: {sky: {top: '#5A9AD0', low: '#FFE3B8', sea: '#A8B86A', sun: '#FFF1D0', k: 2.2, stars: false}, build: (s: THREE.Object3D) => {
+    city(s, [[-3.4, -0.4, -7, 4, 5.2, 3.6], [1.2, -0.4, -8, 4, 6.2, 3.6], [5.4, -0.4, -8, 3.6, 5, 3.6]], [facade('#E8C9A0', '#FFF0C8', '#6A5A5A', 0.25, 1, 4, 5), facade('#C9D2C8', '#FFF0C8', '#5A6068', 0.25, 3, 4, 5)], '#A8553F');
+    corral(s, Array.from({length: 170}, (_, i) => [9 * jitter(i) * 1.3, 0, -5 + 7.4 * rnd(i + 200), 0.9, jitter(i) * 2])); const g = gallina(s); g.g.position.set(-1.4, 2.0, 1.75); g.g.rotation.y = P; g.g.scale.setScalar(1.2);
+    person(s, {coat: '#3E8E9A', trim: '#F2E6C8', skin: '#EDA982', hair: '#5A3420', hat: 'none'})({x: -0.6, z: 1.3, t: 0.6, turn: P, size: 1.5, brow: 0.8, mouth: 0.6, hands: [V(-0.5, 1.05, -0.35), V(0.55, 1.3, -0.45)]});
+  }},
+  atlantida: {sky: {top: '#0A3E6A', low: '#1E8AB0', sea: '#8A9A78', sun: '#D9F6FF', k: 1.9, stars: false}, build: (s: THREE.Object3D) => {
+    const M = (c: string) => mat(c), g = new THREE.Group(); s.add(g); g.position.set(0.2, -0.2, -3); for (let i = 0; i < 26; i++) { const a = i * 2.4, r = 3.1 * Math.sqrt(i / 26), H = 1.2 + 2.2 * (1.2 - r / 3.4) * (0.6 + 0.6 * rnd(i)); mesh(cyl(0.26, 0.32, H, 14), new THREE.MeshStandardMaterial({color: '#FFE3A0', emissive: '#FFB84A', emissiveIntensity: 0.35}), r * Math.cos(a), H / 2, r * Math.sin(a), g); mesh(ball(0.34), M(['#E8785A', '#7FD6D0', '#E8B83A'][i % 3]), r * Math.cos(a), H, r * Math.sin(a), g); }
+    mesh(new THREE.SphereGeometry(3.9, 40, 20, 0, P * 2, 0, P / 2), new THREE.MeshStandardMaterial({color: '#BFF0FF', transparent: true, opacity: 0.24, roughness: 0.05, depthWrite: false}), 0, 0, 0, g).castShadow = false; for (let i = 0; i < 5; i++) mesh(new THREE.TorusGeometry(3.92, 0.045, 6, 50, P), M('#E8B83A'), 0, 0, 0, g).rotation.y = i * P / 5;
+    const w = ballena(s); w(0.6); w.g.scale.setScalar(0.62); w.g.position.set(1.5, 4.5, -1.6); w.g.rotation.set(0, P / 2 + 0.35, 0.1); peces(s, Array.from({length: 9}, (_, i) => [3.4 * jitter(i), 1 + 3.6 * rnd(i), 0.6 + rnd(i + 3), 0.9]))(1, 4);
+    person(s, {coat: '#E8483A', trim: '#F7E6B0', skin: '#EDA982', hair: '#5A3420', hat: 'none'})({x: -1.1, z: 1.7, t: 0.6, turn: P, size: 1.15, brow: 0.9, mouth: 0.6, hands: [V(-0.6, 1.9, -0.3), V(0.6, 1.9, -0.3)]});
   }},
 } satisfies Record<string, {sky: Sky; build: (s: THREE.Object3D) => void}>;
 export type Tanda = keyof typeof TANDA;

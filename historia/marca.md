@@ -154,7 +154,7 @@ Propuesto para el 31 de diciembre a las 19:00. Archivo: `historia/hitler-pintor-
 
 ## Canal en inglés
 
-Versiones en inglés de los vídeos, para una cuenta aparte. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Adrian (ElevenLabs).
+Versiones en inglés de los vídeos, para Instagram `whatif.didhappen` (en el Buffer de Historia, junto a `ysihubiera.pasado`: no confundir los canales). YouTube en inglés: pendiente. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Adrian (ElevenLabs).
 
 ### Berlin Wall (`h10-muro-berlin-en`), pendiente de revisión de Carles
 Archivo: `historia/muro-berlin-en-v1.mp4`, en la carpeta del proyecto. Miniatura: `thumbnailOffset` 66250.

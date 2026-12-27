@@ -19,12 +19,12 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Colón se da la vuelta (colon-v1) | Instagram | 25-12-2026, 19:04 | https://www.instagram.com/reel/DhYYGH3x9es/ |
 | Colón se da la vuelta (colon-v2) | YouTube | 26-12-2026, 19:03 | https://www.youtube.com/shorts/ef2hsdi-IIg |
 | Los dinosaurios no se extinguen (dinosaurios-v3) | Instagram | 26-12-2026, 19:07 | https://www.instagram.com/reel/Dha9HExtm4p/ |
+| Un mundo sin internet (sin-internet-v2) | Instagram | 27-12-2026, 19:11 | https://www.instagram.com/reel/DhdiAjBBeFr/ |
+| Los dinosaurios no se extinguen (dinosaurios-v3) | YouTube | 27-12-2026, 19:15 | https://www.youtube.com/shorts/FqJ05lBHfgg |
 
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| Los dinosaurios no se extinguen (dinosaurios-v3) | YouTube | 27-12-2026, 19:15 | Programado |
-| Un mundo sin internet (sin-internet-v2, recomprimido a 90 MB por el límite de 100 MB de Buffer) | Instagram | 27-12-2026, 19:00 | Programado |
 | Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:21 | Programado |
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | Instagram | 28-12-2026, 19:00 | Programado |
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 29-12-2026, 19:27 | Programado |
@@ -44,8 +44,8 @@ Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publica
 | Neandertales (neandertales-v2) | 02-01-2027 ✅ | 03-01-2027, 19:57 ✅ | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
 | Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 ✅ | 04-01-2027, 20:03 ✅ | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
 | Aztecas (aztecas-v2) | 04-01-2027 ✅ | 05-01-2027, 20:09 ✅ | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
-| Sin Luna (sin-luna-v2) | 05-01-2027 ✅ | 06-01-2027, 20:15 | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
-| Sin dinero (sin-dinero-v3) | 06-01-2027 | 07-01-2027, 20:21 | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
+| Sin Luna (sin-luna-v2) | 05-01-2027 ✅ | 06-01-2027, 20:15 ✅ | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
+| Sin dinero (sin-dinero-v3) | 06-01-2027 ✅ | 07-01-2027, 20:21 | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
 | Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 | 08-01-2027, 20:27 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
 | Continentes unidos (continentes-unidos-v2) | 08-01-2027 | 09-01-2027, 20:33 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
 | La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 | 10-01-2027, 20:39 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |

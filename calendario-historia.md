@@ -64,3 +64,8 @@ Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de You
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
 | Titanic (titanic-en-v2) | Instagram | 25-12-2026, 23:03 | https://www.instagram.com/reel/DhYzZCoB-85/ |
+| Muro de Berlín (muro-berlin-en-v3) | Instagram | 27-12-2026, 12:15 | publicándose (6b30f3397b4f623d9263315e) |
+| Sin internet (sin-internet-en-v2) | Instagram | 28-12-2026, 20:00 | programado (6b30f3443e18cd5004a4769d) |
+| Chernóbil (chernobil-en-v2) | Instagram | 29-12-2026, 20:00 | programado (6b30f344bdeb193644aa93b3) |
+| 11S (11s-en-v2) | Instagram | 30-12-2026, 20:00 | programado (6b30f3453e18cd5004a477d9) |
+| Hitler pintor (hitler-pintor-en-v2) | Instagram | 31-12-2026, 20:00 | programado (6b30f3457ef1858d850ee0cc) |

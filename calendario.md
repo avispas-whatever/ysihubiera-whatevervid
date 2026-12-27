@@ -11,6 +11,20 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en
 | v03-msciworld-2010 | MSCI World | TikTok | 22-12-2026, 20:38 | https://tiktok.com/@ysihubiera.invertido/video/7722214669552831783 | Zona segura y portada |
 | v07-bitcoin-2015 | Bitcoin | Instagram | 23-12-2026, 11:03 | https://www.instagram.com/reel/DhSXcTPtMjW/ | Zona hasta y 1440, tilín suave |
 | v07-bitcoin-2015 | Bitcoin | TikTok | 23-12-2026, 11:02 | https://tiktok.com/@ysihubiera.invertido/video/7722437371450363175 | Zona hasta y 1440, tilín suave |
+| v06-oro-2011 | Oro | Instagram | 23-12-2026, 20:06 | https://www.instagram.com/reel/DhTVhapvtFh/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v06-oro-2011 | Oro | TikTok | 23-12-2026, 20:04 | https://www.tiktok.com/@ysihubiera.invertido/video/7722576991949688103 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v04-nasdaq-2015 | Nasdaq-100 | Instagram | 24-12-2026, 11:06 | https://www.instagram.com/reel/DhU8diKSZN5/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v04-nasdaq-2015 | Nasdaq-100 | TikTok | 24-12-2026, 11:04 | https://www.tiktok.com/@ysihubiera.invertido/video/7722808794736069921 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v05-emergentes-2015 | MSCI Emerging Markets IMI | Instagram | 24-12-2026, 20:06 | https://www.instagram.com/reel/DhV6T3no6YV/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v05-emergentes-2015 | MSCI Emerging Markets IMI | TikTok | 24-12-2026, 20:04 | https://www.tiktok.com/@ysihubiera.invertido/video/7722948298046491937 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v13-nvidia-2015 | Nvidia | Instagram | 25-12-2026, 11:06 | https://www.instagram.com/reel/DhXhQfsMnNo/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v13-nvidia-2015 | Nvidia | TikTok | 25-12-2026, 11:03 | https://www.tiktok.com/@ysihubiera.invertido/video/7723179999515249953 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v21-sp500-2007 | S&P 500 desde 2007 | Instagram | 25-12-2026, 20:05 | https://www.instagram.com/reel/DhYe9gYO--x/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v21-sp500-2007 | S&P 500 desde 2007 | TikTok | 25-12-2026, 20:02 | https://www.tiktok.com/@ysihubiera.invertido/video/7723318931716410657 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v14-ibex35-2014 | IBEX 35 | Instagram | 26-12-2026, 11:06 | https://www.instagram.com/reel/DhaGGaoMNRU/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v14-ibex35-2014 | IBEX 35 | TikTok | 26-12-2026, 11:04 | https://www.tiktok.com/@ysihubiera.invertido/video/7723551042117438753 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v12-japon-2012 | MSCI Japan IMI | Instagram | 26-12-2026, 20:08 | https://www.instagram.com/reel/DhbEExuOgG9/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v12-japon-2012 | MSCI Japan IMI | TikTok | 26-12-2026, 20:05 | https://www.tiktok.com/@ysihubiera.invertido/video/7723690742115290407 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 
 ## Programados en Buffer
 Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y el mismo texto.
@@ -22,13 +36,6 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
-| v06-oro-2011 | Oro | 23-12-2026, 20:00 (publicado) |
-| v04-nasdaq-2015 | Nasdaq-100 | 24-12-2026, 11:00 (publicado) |
-| v05-emergentes-2015 | MSCI Emerging Markets IMI | 24-12-2026, 20:00 (publicado) |
-| v13-nvidia-2015 | Nvidia | 25-12-2026, 11:00 |
-| v21-sp500-2007 | S&P 500 desde 2007 | 25-12-2026, 20:00 |
-| v14-ibex35-2014 | IBEX 35 | 26-12-2026, 11:00 |
-| v12-japon-2012 | MSCI Japan IMI | 26-12-2026, 20:00 |
 | v15-apple-2010 | Apple | 27-12-2026, 11:00 |
 | v09-dax-2010 | DAX | 27-12-2026, 20:00 |
 | v02-sp500-2011 | S&P 500 desde 2011 | 28-12-2026, 11:00 |
@@ -47,7 +54,7 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | Orden | Vídeo | Producto | Fecha y hora | Estado |
 |---|---|---|---|---|
 | 1 | v01-sp500-2015 | S&P 500 | 24-12-2026, 23:31 | https://www.youtube.com/watch?v=Mb1gZAf4NTQ |
-| 2 | v03-msciworld-2010 | MSCI World | 26-12-2026, 20:00 | programado |
+| 2 | v03-msciworld-2010 | MSCI World | 26-12-2026, 20:03 | https://www.youtube.com/shorts/G6lAh2hdCQc |
 | 3 | v07-bitcoin-2015 | Bitcoin | 27-12-2026, 20:00 | programado |
 | 4 | v06-oro-2011 | Oro | 28-12-2026, 20:00 | programado |
 | 5 | v04-nasdaq-2015 | Nasdaq-100 | 29-12-2026, 20:00 | programado |
@@ -57,7 +64,7 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 9 | v14-ibex35-2014 | IBEX 35 | 02-01-2027, 20:00 | programado |
 | 10 | v12-japon-2012 | MSCI Japan IMI | 03-01-2027, 20:00 | programado |
 | 11 | v15-apple-2010 | Apple | 04-01-2027, 20:00 | programado |
-| 12 | v09-dax-2010 | DAX | sin fecha | pendiente de hueco en la cola |
+| 12 | v09-dax-2010 | DAX | 05-01-2027, 20:00 | programado |
 | 13 | v02-sp500-2011 | S&P 500 desde 2011 | sin fecha | pendiente de hueco en la cola |
 | 14 | v16-tesla-2012 | Tesla | sin fecha | pendiente |
 | 15 | v10-smallcaps-2014 | MSCI World Small Cap | sin fecha | pendiente |

@@ -10,6 +10,7 @@ Marca de contenido generado con IA: no se pone en ninguna red, por decisión de 
 El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, el Short no se retrasa: falla con un error y hay que reintentarlo ([Buffer](https://support.buffer.com/articles/temporary-youtube-shorts-limits-Ao73PFhXaG), consultado el 24-12-2026). Por eso:
 - El Titanic salió en YouTube el 24-12-2026 a las 23:14, así que Colón va en YouTube el 26-12-2026 a las 19:00, y desde ahí YouTube lleva un día de retraso sobre Instagram.
 - En YouTube, cada vídeo se programa 6 minutos más tarde que el del día anterior (desde el 27-12-2026 a las 19:15). Buffer publica entre 3 y 8 minutos después de la hora fijada y el margen anterior, de 3 minutos, se quedaba corto. Antes de programar, comprobar la hora real de salida del último.
+- Hay además un límite diario común a todos los usuarios de Buffer, que se reinicia a las 9:00 (hora de Madrid). El 28-12-2026 a las 21:41 Buffer no dejó programar Shorts («maximum… in a day (0)»), probablemente por eso: se reintenta por la mañana.
 
 ## Publicados
 | Vídeo | Red | Fecha y hora | Enlace |
@@ -21,12 +22,12 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Los dinosaurios no se extinguen (dinosaurios-v3) | Instagram | 26-12-2026, 19:07 | https://www.instagram.com/reel/Dha9HExtm4p/ |
 | Un mundo sin internet (sin-internet-v2) | Instagram | 27-12-2026, 19:11 | https://www.instagram.com/reel/DhdiAjBBeFr/ |
 | Los dinosaurios no se extinguen (dinosaurios-v3) | YouTube | 27-12-2026, 19:15 | https://www.youtube.com/shorts/FqJ05lBHfgg |
+| El Muro de Berlín sigue en pie (muro-berlin-v3) | Instagram | 28-12-2026, 19:16 | https://www.instagram.com/reel/DhgHRenB2Ix/ |
+| Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:21 | https://www.youtube.com/shorts/mnywdG7Mneg |
 
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:21 | Programado |
-| El Muro de Berlín sigue en pie (muro-berlin-v3) | Instagram | 28-12-2026, 19:00 | Programado |
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 29-12-2026, 19:27 | Programado |
 | Chernóbil explota dos veces (chernobil-v2) | Instagram | 29-12-2026, 19:00 | Programado |
 | Chernóbil explota dos veces (chernobil-v2) | YouTube | 30-12-2026, 19:33 | Programado |
@@ -46,7 +47,7 @@ Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publica
 | Aztecas (aztecas-v2) | 04-01-2027 ✅ | 05-01-2027, 20:09 ✅ | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
 | Sin Luna (sin-luna-v2) | 05-01-2027 ✅ | 06-01-2027, 20:15 ✅ | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
 | Sin dinero (sin-dinero-v3) | 06-01-2027 ✅ | 07-01-2027, 20:21 | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
-| Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 | 08-01-2027, 20:27 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
+| Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 ✅ | 08-01-2027, 20:27 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
 | Continentes unidos (continentes-unidos-v2) | 08-01-2027 | 09-01-2027, 20:33 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
 | La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 | 10-01-2027, 20:39 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |
 | Sin fuego (sin-fuego-v2) | 10-01-2027 | 11-01-2027, 20:45 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
@@ -65,7 +66,7 @@ Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de You
 |---|---|---|---|
 | Titanic (titanic-en-v2) | Instagram | 25-12-2026, 23:03 | https://www.instagram.com/reel/DhYzZCoB-85/ |
 | Muro de Berlín (muro-berlin-en-v3) | Instagram | 27-12-2026, 12:17 | https://www.instagram.com/reel/DhczLkxTeZS/ |
-| Sin internet (sin-internet-en-v2) | Instagram | 28-12-2026, 20:00 | programado (6b30f3443e18cd5004a4769d) |
+| Sin internet (sin-internet-en-v2) | Instagram | 28-12-2026, 20:08 | https://www.instagram.com/reel/DhgNmEZxRCn/ |
 | Chernóbil (chernobil-en-v2) | Instagram | 29-12-2026, 20:00 | programado (6b30f344bdeb193644aa93b3) |
 | 11S (11s-en-v2) | Instagram | 30-12-2026, 20:00 | programado (6b30f3453e18cd5004a477d9) |
 | Hitler pintor (hitler-pintor-en-v2) | Instagram | 31-12-2026, 20:00 | programado (6b30f3457ef1858d850ee0cc) |

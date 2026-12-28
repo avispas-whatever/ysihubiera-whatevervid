@@ -1,0 +1,17 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "cocacola",
+  "assetName": "Coca-Cola",
+  "monthlyContribution": 250,
+  "startYear": 2010,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido en Coca-Cola 250 €/mes desde 2010?",
+  "events": [
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

@@ -25,6 +25,10 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en
 | v14-ibex35-2014 | IBEX 35 | TikTok | 26-12-2026, 11:04 | https://www.tiktok.com/@ysihubiera.invertido/video/7723551042117438753 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v12-japon-2012 | MSCI Japan IMI | Instagram | 26-12-2026, 20:08 | https://www.instagram.com/reel/DhbEExuOgG9/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v12-japon-2012 | MSCI Japan IMI | TikTok | 26-12-2026, 20:05 | https://www.tiktok.com/@ysihubiera.invertido/video/7723690742115290407 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v15-apple-2010 | Apple | Instagram | 27-12-2026, 11:05 | https://www.instagram.com/reel/Dhcqwirsm9w/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v15-apple-2010 | Apple | TikTok | 27-12-2026, 11:04 | https://tiktok.com/@ysihubiera.invertido/video/7723922248280608033 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v09-dax-2010 | DAX | Instagram | 27-12-2026, 20:10 | https://www.instagram.com/reel/Dhdo5-bK_60/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v09-dax-2010 | DAX | TikTok | 27-12-2026, 20:06 | https://tiktok.com/@ysihubiera.invertido/video/7724062036811894055 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 
 ## Programados en Buffer
 Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y el mismo texto.
@@ -36,12 +40,16 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
-| v15-apple-2010 | Apple | 27-12-2026, 11:00 |
-| v09-dax-2010 | DAX | 27-12-2026, 20:00 |
 | v02-sp500-2011 | S&P 500 desde 2011 | 28-12-2026, 11:00 |
 | v16-tesla-2012 | Tesla | 28-12-2026, 20:00 |
 | v10-smallcaps-2014 | MSCI World Small Cap | 29-12-2026, 11:00 |
 | v18-amazon-2010 | Amazon | 29-12-2026, 20:00 |
+| v11-acwi-2014 | MSCI ACWI | 30-12-2026, 11:00 |
+| v19-microsoft-2010 | Microsoft | 30-12-2026, 20:00 |
+| v08-sp500-msciworld-2012 | S&P 500 + MSCI World (50/50) | 31-12-2026, 11:00 |
+| v20-alphabet-2010 | Google (Alphabet) | 31-12-2026, 20:00 |
+| v22-cocacola-2010 | Coca-Cola | 01-01-2027, 11:00 |
+| v17-meta-2014 | Meta (Facebook) | 01-01-2027, 20:00 |
 
 ## YouTube
 Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A
@@ -55,7 +63,7 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 |---|---|---|---|---|
 | 1 | v01-sp500-2015 | S&P 500 | 24-12-2026, 23:31 | https://www.youtube.com/watch?v=Mb1gZAf4NTQ |
 | 2 | v03-msciworld-2010 | MSCI World | 26-12-2026, 20:03 | https://www.youtube.com/shorts/G6lAh2hdCQc |
-| 3 | v07-bitcoin-2015 | Bitcoin | 27-12-2026, 20:00 | programado |
+| 3 | v07-bitcoin-2015 | Bitcoin | 27-12-2026, 20:03 | https://www.youtube.com/shorts/P4G8zGfVvmE |
 | 4 | v06-oro-2011 | Oro | 28-12-2026, 20:00 | programado |
 | 5 | v04-nasdaq-2015 | Nasdaq-100 | 29-12-2026, 20:00 | programado |
 | 6 | v05-emergentes-2015 | MSCI Emerging Markets IMI | 30-12-2026, 20:00 | programado |
@@ -65,7 +73,13 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 10 | v12-japon-2012 | MSCI Japan IMI | 03-01-2027, 20:00 | programado |
 | 11 | v15-apple-2010 | Apple | 04-01-2027, 20:00 | programado |
 | 12 | v09-dax-2010 | DAX | 05-01-2027, 20:00 | programado |
-| 13 | v02-sp500-2011 | S&P 500 desde 2011 | sin fecha | pendiente de hueco en la cola |
+| 13 | v02-sp500-2011 | S&P 500 desde 2011 | 06-01-2027, 20:00 | programado |
 | 14 | v16-tesla-2012 | Tesla | sin fecha | pendiente |
 | 15 | v10-smallcaps-2014 | MSCI World Small Cap | sin fecha | pendiente |
 | 16 | v18-amazon-2010 | Amazon | sin fecha | pendiente |
+| 17 | v11-acwi-2014 | MSCI ACWI | sin fecha | pendiente |
+| 18 | v19-microsoft-2010 | Microsoft | sin fecha | pendiente |
+| 19 | v08-sp500-msciworld-2012 | S&P 500 + MSCI World (50/50) | sin fecha | pendiente |
+| 20 | v20-alphabet-2010 | Google (Alphabet) | sin fecha | pendiente |
+| 21 | v22-cocacola-2010 | Coca-Cola | sin fecha | pendiente |
+| 22 | v17-meta-2014 | Meta (Facebook) | sin fecha | pendiente |

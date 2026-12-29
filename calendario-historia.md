@@ -10,7 +10,7 @@ Marca de contenido generado con IA: no se pone en ninguna red, por decisión de 
 El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, el Short no se retrasa: falla con un error y hay que reintentarlo ([Buffer](https://support.buffer.com/articles/temporary-youtube-shorts-limits-Ao73PFhXaG), consultado el 24-12-2026). Por eso:
 - El Titanic salió en YouTube el 24-12-2026 a las 23:14, así que Colón va en YouTube el 26-12-2026 a las 19:00, y desde ahí YouTube lleva un día de retraso sobre Instagram.
 - En YouTube, cada vídeo se programa 6 minutos más tarde que el del día anterior (desde el 27-12-2026 a las 19:15). Buffer publica entre 3 y 8 minutos después de la hora fijada y el margen anterior, de 3 minutos, se quedaba corto. Antes de programar, comprobar la hora real de salida del último.
-- Hay además un límite diario común a todos los usuarios de Buffer, que se reinicia a las 9:00 (hora de Madrid). El 28-12-2026 a las 21:41 Buffer no dejó programar Shorts («maximum… in a day (0)»), probablemente por eso: se reintenta por la mañana.
+- Hay además un límite diario común a todos los usuarios de Buffer, que se reinicia a las 9:00 (hora de Madrid). El 28-12-2026 a las 21:41 Buffer no dejó programar Shorts («maximum… in a day (0)»), y el 29-12-2026 a las 9:23 sí. Los Shorts se programan por la mañana, después de las 9:00.
 
 ## Publicados
 | Vídeo | Red | Fecha y hora | Enlace |
@@ -46,7 +46,7 @@ Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publica
 | Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 ✅ | 04-01-2027, 20:03 ✅ | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
 | Aztecas (aztecas-v2) | 04-01-2027 ✅ | 05-01-2027, 20:09 ✅ | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
 | Sin Luna (sin-luna-v2) | 05-01-2027 ✅ | 06-01-2027, 20:15 ✅ | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
-| Sin dinero (sin-dinero-v3) | 06-01-2027 ✅ | 07-01-2027, 20:21 | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
+| Sin dinero (sin-dinero-v3) | 06-01-2027 ✅ | 07-01-2027, 20:21 ✅ | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
 | Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 ✅ | 08-01-2027, 20:27 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
 | Continentes unidos (continentes-unidos-v2) | 08-01-2027 | 09-01-2027, 20:33 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
 | La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 | 10-01-2027, 20:39 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |

@@ -29,6 +29,10 @@ Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en
 | v15-apple-2010 | Apple | TikTok | 27-12-2026, 11:04 | https://tiktok.com/@ysihubiera.invertido/video/7723922248280608033 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v09-dax-2010 | DAX | Instagram | 27-12-2026, 20:10 | https://www.instagram.com/reel/Dhdo5-bK_60/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v09-dax-2010 | DAX | TikTok | 27-12-2026, 20:06 | https://tiktok.com/@ysihubiera.invertido/video/7724062036811894055 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v02-sp500-2011 | S&P 500 desde 2011 | Instagram | 28-12-2026, 11:08 | https://www.instagram.com/reel/DhfP9txAlxV/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v02-sp500-2011 | S&P 500 desde 2011 | TikTok | 28-12-2026, 11:05 | https://tiktok.com/@ysihubiera.invertido/video/7724293478884068641 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v16-tesla-2012 | Tesla | Instagram | 28-12-2026, 20:11 | https://www.instagram.com/reel/DhgNzGMSY0i/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v16-tesla-2012 | Tesla | TikTok | 28-12-2026, 20:06 | https://tiktok.com/@ysihubiera.invertido/video/7724433130806988065 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 
 ## Programados en Buffer
 Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y el mismo texto.
@@ -40,8 +44,6 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
-| v02-sp500-2011 | S&P 500 desde 2011 | 28-12-2026, 11:00 |
-| v16-tesla-2012 | Tesla | 28-12-2026, 20:00 |
 | v10-smallcaps-2014 | MSCI World Small Cap | 29-12-2026, 11:00 |
 | v18-amazon-2010 | Amazon | 29-12-2026, 20:00 |
 | v11-acwi-2014 | MSCI ACWI | 30-12-2026, 11:00 |
@@ -64,7 +66,7 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 1 | v01-sp500-2015 | S&P 500 | 24-12-2026, 23:31 | https://www.youtube.com/watch?v=Mb1gZAf4NTQ |
 | 2 | v03-msciworld-2010 | MSCI World | 26-12-2026, 20:03 | https://www.youtube.com/shorts/G6lAh2hdCQc |
 | 3 | v07-bitcoin-2015 | Bitcoin | 27-12-2026, 20:03 | https://www.youtube.com/shorts/P4G8zGfVvmE |
-| 4 | v06-oro-2011 | Oro | 28-12-2026, 20:00 | programado |
+| 4 | v06-oro-2011 | Oro | 28-12-2026, 20:05 | https://www.youtube.com/shorts/mszzc1v6JUA |
 | 5 | v04-nasdaq-2015 | Nasdaq-100 | 29-12-2026, 20:00 | programado |
 | 6 | v05-emergentes-2015 | MSCI Emerging Markets IMI | 30-12-2026, 20:00 | programado |
 | 7 | v13-nvidia-2015 | Nvidia | 31-12-2026, 20:00 | programado |

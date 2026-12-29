@@ -59,6 +59,7 @@ Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_Jv
 Plan (24-12-2026): los mismos vídeos y en el mismo orden que en Instagram, tres al día (11:00, 15:00 y 20:00) hasta alcanzarlo, y después a la vez en las tres redes, a las 11:00 y a las 20:00.
 Límite: Buffer publica 1 Short cada 24 horas por canal en el plan gratis y 3 en uno de pago. Con 3 al día desde el 25-12-2026 se igualarían el 29-12-2026 a las 20:00; con 1 al día no se igualan nunca. Mientras dure el límite, sale uno al día a las 20:00 (el 25-12-2026 no sale ninguno: no habrían pasado 24 horas y Buffer daría error).
 Opción preparada el 24-12-2026: programarlos a mano en YouTube Studio, tres al día del 25 al 29-12-2026 (orden 2 a 16). Si se programan allí, hay que quitar esos mismos de la cola de Buffer para no duplicarlos.
+Pausa (visto el 29-12-2026): cuando Buffer agota su cupo diario compartido, el plan gratis no deja programar Shorts hasta las 09:00 (error «maximum number of posts… (0)»). Basta con reintentarlo después de esa hora.
 Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Studio.
 
 | Orden | Vídeo | Producto | Fecha y hora | Estado |
@@ -76,7 +77,7 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 11 | v15-apple-2010 | Apple | 04-01-2027, 20:00 | programado |
 | 12 | v09-dax-2010 | DAX | 05-01-2027, 20:00 | programado |
 | 13 | v02-sp500-2011 | S&P 500 desde 2011 | 06-01-2027, 20:00 | programado |
-| 14 | v16-tesla-2012 | Tesla | sin fecha | pendiente |
+| 14 | v16-tesla-2012 | Tesla | 07-01-2027, 20:00 | programado |
 | 15 | v10-smallcaps-2014 | MSCI World Small Cap | sin fecha | pendiente |
 | 16 | v18-amazon-2010 | Amazon | sin fecha | pendiente |
 | 17 | v11-acwi-2014 | MSCI ACWI | sin fecha | pendiente |

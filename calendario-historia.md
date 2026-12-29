@@ -11,6 +11,7 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 - El Titanic salió en YouTube el 24-12-2026 a las 23:14, así que Colón va en YouTube el 26-12-2026 a las 19:00, y desde ahí YouTube lleva un día de retraso sobre Instagram.
 - En YouTube, cada vídeo se programa 6 minutos más tarde que el del día anterior (desde el 27-12-2026 a las 19:15). Buffer publica entre 3 y 8 minutos después de la hora fijada y el margen anterior, de 3 minutos, se quedaba corto. Antes de programar, comprobar la hora real de salida del último.
 - Hay además un límite diario común a todos los usuarios de Buffer, que se reinicia a las 9:00 (hora de Madrid). El 28-12-2026 a las 21:41 Buffer no dejó programar Shorts («maximum… in a day (0)»), y el 29-12-2026 a las 9:23 sí. Los Shorts se programan por la mañana, después de las 9:00.
+- El Muro falló en YouTube el 29-12-2026 a las 19:27 por el límite diario, aunque habían pasado más de 24 horas desde el anterior. Por eso los Shorts pasan a salir por la mañana, desde el 30-12-2026 a las 9:10, justo después del reinicio, y cada día 6 minutos más tarde.
 
 ## Publicados
 | Vídeo | Red | Fecha y hora | Enlace |
@@ -24,40 +25,40 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Los dinosaurios no se extinguen (dinosaurios-v3) | YouTube | 27-12-2026, 19:15 | https://www.youtube.com/shorts/FqJ05lBHfgg |
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | Instagram | 28-12-2026, 19:16 | https://www.instagram.com/reel/DhgHRenB2Ix/ |
 | Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:21 | https://www.youtube.com/shorts/mnywdG7Mneg |
+| Chernóbil explota dos veces (chernobil-v2) | Instagram | 29-12-2026, 19:22 | https://www.instagram.com/reel/Dhishs2hvgE/ |
 
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 29-12-2026, 19:27 | Programado |
-| Chernóbil explota dos veces (chernobil-v2) | Instagram | 29-12-2026, 19:00 | Programado |
-| Chernóbil explota dos veces (chernobil-v2) | YouTube | 30-12-2026, 19:33 | Programado |
+| El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 30-12-2026, 09:10 | Falló el 29-12; por mover |
+| Chernóbil explota dos veces (chernobil-v2) | YouTube | 31-12-2026, 09:16 | Por mover |
 | El 11S no ocurre (11s-v2) | Instagram | 30-12-2026, 19:00 | Programado |
-| El 11S no ocurre (11s-v2) | YouTube | 31-12-2026, 19:39 | Programado |
+| El 11S no ocurre (11s-v2) | YouTube | 01-01-2027, 09:22 | Por mover |
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:00 | Programado |
-| Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 01-01-2027, 19:45 | Programado |
+| Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 02-01-2027, 09:28 | Por mover |
 
 ## Enero de 2027 en Buffer
 Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publicaciones en cola por red, así que se programan por orden de fecha según se liberan huecos. Instagram, siempre a las 19:00. ✅ = ya programado; sin marca = borrador.
 
 | Vídeo | Instagram | YouTube | Post de Instagram | Post de YouTube |
 |---|---|---|---|---|
-| Luna soviética (luna-sovietica-v2) | 01-01-2027 ✅ | 02-01-2027, 19:51 ✅ | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
-| Neandertales (neandertales-v2) | 02-01-2027 ✅ | 03-01-2027, 19:57 ✅ | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
-| Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 ✅ | 04-01-2027, 20:03 ✅ | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
-| Aztecas (aztecas-v2) | 04-01-2027 ✅ | 05-01-2027, 20:09 ✅ | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
-| Sin Luna (sin-luna-v2) | 05-01-2027 ✅ | 06-01-2027, 20:15 ✅ | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
-| Sin dinero (sin-dinero-v3) | 06-01-2027 ✅ | 07-01-2027, 20:21 ✅ | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
-| Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 ✅ | 08-01-2027, 20:27 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
-| Continentes unidos (continentes-unidos-v2) | 08-01-2027 | 09-01-2027, 20:33 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
-| La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 | 10-01-2027, 20:39 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |
-| Sin fuego (sin-fuego-v2) | 10-01-2027 | 11-01-2027, 20:45 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
-| Biblioteca de Alejandría (alejandria-v2) | 11-01-2027 | 12-01-2027, 20:51 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
-| Mamuts (mamuts-v3) | 12-01-2027 | 13-01-2027, 20:57 | 6b2ecfc673b72b98a4d16bbf | 6b2ecfc71190b2fe84bb35b0 |
-| Peste negra (peste-negra-v2) | 13-01-2027 | 14-01-2027, 21:03 | 6b2ebef21190b2fe84b59406 | 6b2ebf281190b2fe84b5a981 |
-| Atlántida (atlantida-v2) | 14-01-2027 | 15-01-2027, 21:09 | 6b2ebef26a8dfd2bf7e5aff5 | 6b2ebf292b0a871074ef5a07 |
-| Tesla (tesla-v2) | 15-01-2027 | 16-01-2027, 21:15 | 6b2ebef31190b2fe84b59407 | 6b2ebf2920526577bb76952d |
-| Sin covid (sin-covid-v3) | 16-01-2027 | 17-01-2027, 21:21 | 6b2ecfc7b240e18b87a5a6a8 | 6b2ecfc720526577bb7c8647 |
-| Sin petróleo (petroleo-v2) | 17-01-2027 | 18-01-2027, 21:27 | 6b2ebef320526577bb767cee | 6b2ebf299150bd720a5d3b57 |
+| Luna soviética (luna-sovietica-v2) | 01-01-2027 ✅ | 03-01-2027, 09:34 ✅ | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
+| Neandertales (neandertales-v2) | 02-01-2027 ✅ | 04-01-2027, 09:40 ✅ | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
+| Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 ✅ | 05-01-2027, 09:46 ✅ | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
+| Aztecas (aztecas-v2) | 04-01-2027 ✅ | 06-01-2027, 09:52 ✅ | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
+| Sin Luna (sin-luna-v2) | 05-01-2027 ✅ | 07-01-2027, 09:58 ✅ | 6b2ebef020526577bb767aa8 | 6b2ebf269150bd720a5d3660 |
+| Sin dinero (sin-dinero-v3) | 06-01-2027 ✅ | 08-01-2027, 10:04 ✅ | 6b2ecfc573b72b98a4d16bbd | 6b2ecfc61190b2fe84bb34a7 |
+| Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 ✅ | 09-01-2027, 10:10 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
+| Continentes unidos (continentes-unidos-v2) | 08-01-2027 ✅ | 10-01-2027, 10:16 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
+| La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 | 11-01-2027, 10:22 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |
+| Sin fuego (sin-fuego-v2) | 10-01-2027 | 12-01-2027, 10:28 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
+| Biblioteca de Alejandría (alejandria-v2) | 11-01-2027 | 13-01-2027, 10:34 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
+| Mamuts (mamuts-v3) | 12-01-2027 | 14-01-2027, 10:40 | 6b2ecfc673b72b98a4d16bbf | 6b2ecfc71190b2fe84bb35b0 |
+| Peste negra (peste-negra-v2) | 13-01-2027 | 15-01-2027, 10:46 | 6b2ebef21190b2fe84b59406 | 6b2ebf281190b2fe84b5a981 |
+| Atlántida (atlantida-v2) | 14-01-2027 | 16-01-2027, 10:52 | 6b2ebef26a8dfd2bf7e5aff5 | 6b2ebf292b0a871074ef5a07 |
+| Tesla (tesla-v2) | 15-01-2027 | 17-01-2027, 10:58 | 6b2ebef31190b2fe84b59407 | 6b2ebf2920526577bb76952d |
+| Sin covid (sin-covid-v3) | 16-01-2027 | 18-01-2027, 11:04 | 6b2ecfc7b240e18b87a5a6a8 | 6b2ecfc720526577bb7c8647 |
+| Sin petróleo (petroleo-v2) | 17-01-2027 | 19-01-2027, 11:10 | 6b2ebef320526577bb767cee | 6b2ebf299150bd720a5d3b57 |
 
 ## Cuenta en inglés (Instagram whatif.didhappen)
 Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés.
@@ -67,6 +68,6 @@ Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de You
 | Titanic (titanic-en-v2) | Instagram | 25-12-2026, 23:03 | https://www.instagram.com/reel/DhYzZCoB-85/ |
 | Muro de Berlín (muro-berlin-en-v3) | Instagram | 27-12-2026, 12:17 | https://www.instagram.com/reel/DhczLkxTeZS/ |
 | Sin internet (sin-internet-en-v2) | Instagram | 28-12-2026, 20:08 | https://www.instagram.com/reel/DhgNmEZxRCn/ |
-| Chernóbil (chernobil-en-v2) | Instagram | 29-12-2026, 20:00 | programado (6b30f344bdeb193644aa93b3) |
+| Chernóbil (chernobil-en-v2) | Instagram | 29-12-2026, 20:10 | https://www.instagram.com/reel/DhiynM7sTYj/ |
 | 11S (11s-en-v2) | Instagram | 30-12-2026, 20:00 | programado (6b30f3453e18cd5004a477d9) |
 | Hitler pintor (hitler-pintor-en-v2) | Instagram | 31-12-2026, 20:00 | programado (6b30f3457ef1858d850ee0cc) |

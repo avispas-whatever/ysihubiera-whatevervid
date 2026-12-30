@@ -26,5 +26,10 @@
   {"id": "h27-sin-dinero", "hook": "¿Y si el", "title": "dinero", "sub": "nunca se hubiera inventado?", "scene": "trueque"},
   {"id": "h28-atlantida", "hook": "¿Y si la", "title": "Atlántida", "sub": "siguiera viva?", "scene": "atlantida"},
   {"id": "h29-mamuts", "hook": "¿Y si los", "title": "mamuts", "sub": "siguieran aquí?", "scene": "mamuts"},
-  {"id": "h30-sin-covid", "hook": "¿Y si", "title": "2020", "sub": "hubiera sido un año normal?", "scene": "covid"}
+  {"id": "h30-sin-covid", "hook": "¿Y si", "title": "2020", "sub": "hubiera sido un año normal?", "scene": "covid"},
+  {"id": "h31-carolina", "hook": "¿Y si", "title": "EE. UU.", "sub": "se hubiera bombardeado a sí mismo?", "scene": "carolina"},
+  {"id": "h32-mongoles", "hook": "¿Y si los", "title": "mongoles", "sub": "hubieran conquistado Europa?", "scene": "mongol"},
+  {"id": "h33-tormenta-solar", "hook": "¿Y si el", "title": "Sol", "sub": "hubiera apagado el mundo entero?", "scene": "toldo"},
+  {"id": "h34-submarino", "hook": "¿Y si el mundo", "title": "se acaba", "sub": "en 1962?", "scene": "subma"},
+  {"id": "h35-petrov", "hook": "¿Y si", "title": "una nube", "sub": "hubiera empezado la Tercera Guerra Mundial?", "scene": "nubes"}
 ]

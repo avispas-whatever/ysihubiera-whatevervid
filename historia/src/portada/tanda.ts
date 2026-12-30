@@ -1,4 +1,6 @@
-import {balcones} from '../comedia/lugares';
+import {jinete, submarino, yurta} from '../comedia/enero';
+import {bomba, misil, paracaidas} from '../comedia/enero';
+import {balcones, bigBen, libertad} from '../comedia/lugares';
 import {mamut} from '../comedia/fauna';
 import {ballena, peces} from '../comedia/fauna';
 import {corral, gallina} from '../comedia/fauna';
@@ -19,8 +21,8 @@ import {cupula} from '../comedia/gris';
 import {iceTower} from '../comedia/neander';
 import {drain, neand} from '../comedia/kit';
 import * as THREE from 'three';
-import {crowd, jitter, person, train} from '../comedia/romaPiezas';
-import {city, facade, nightFacade} from '../comedia/piezas';
+import {canvasTex, crowd, jitter, person, train} from '../comedia/romaPiezas';
+import {city, cloud, facade, nightFacade} from '../comedia/piezas';
 import {morrion, penacho, piramide} from '../comedia/azteca';
 import {moonBall, n1} from '../comedia/sovietica';
 import {ball, box, cyl, mat, mesh, rnd} from '../comedia/world';
@@ -110,6 +112,25 @@ export const TANDA = {
   covid: {sky: {top: '#4A5A9A', low: '#FFC9A0', sea: '#A8A6A4', sun: '#FFE3B8', k: 1.8, stars: false}, build: (s: THREE.Object3D) => {
     const b = balcones(s, 3, 2, '#E3C8A6', 0.8); b.g.scale.setScalar(0.72); b.g.position.set(0, -0.3, -2.4);
     ([['#C8322B', '#EDA982', '#3A2418'], ['#3E8E9A', '#C98A62', '#1E1712'], ['#E8A03A', '#F2C2A0', '#C98A3A'], ['#6A5AA8', '#EDA982', '#EDEDED']] as const).forEach(([c, k, h], i) => { person(s, {coat: c, trim: '#F2E6C8', skin: k, hair: h, hat: 'none', longHair: i % 2 === 0})({x: [-1.65, -0.6, 0.55, 1.6][i], z: [1.2, 1.7, 1.5, 1.1][i], t: 0.6 + i, turn: P, size: 1.12, brow: 0.7, mouth: 0.6, hands: [V(-0.5, 1.95, -0.3), V(0.5, 1.95, -0.3)]}); });
+  }},
+  carolina: {sky: {top: '#2A2A5E', low: '#FF9A6A', sea: '#6E8A4A', sun: '#FFE0B0', k: 2.1, stars: true}, build: (s: THREE.Object3D) => {
+    const g = new THREE.Group(); s.add(g); g.position.set(0.1, 1.7, 0); g.rotation.z = 0.1; g.scale.setScalar(0.95); bomba(g, 1.15); paracaidas(g, 2.5, 3.6, '#F7F2E8', '#C8322B').position.y = 1.9;
+    for (const [x, z, c, k, h] of [[-1.5, 1.4, '#3E6E9A', 1.1, '#C98A3A'], [1.5, 1.5, '#C8584A', 1.05, '#5A2E1A']] as const) person(s, {coat: c, trim: '#F2E6C8', skin: '#EDA982', hair: h, hat: 'none', longHair: x > 0})({x, z, t: 0.6 + x, turn: P, size: k, brow: 1, mouth: 0.8, hands: [V(-0.45, 1.75, -0.3), V(0.45, 1.75, -0.3)]});
+  }},
+  mongol: {sky: {top: '#4A6AA8', low: '#FFC98A', sea: '#9AB45A', sun: '#FFF0C0', k: 2.1, stars: false}, build: (s: THREE.Object3D) => {
+    bigBen(s, 0.62); s.children[s.children.length - 1].position.set(2.6, -0.3, -8); for (const [x, z, c] of [[-4.4, -7, '#2F6FB0'], [6.4, -12, '#C8322B']] as const) yurta(s, 1.1, '#F2EAD8', c).position.set(x, -0.3, z);
+    ([[-1.35, 0.3, '#2F6FB0', '#7A4E2E', 0.35], [0.95, 0.9, '#C8322B', '#E8DFCF', -0.25]] as const).forEach(([x, z, c, h, r], i) => { const j = jinete(s, c, h, {hat: i ? '#E8AE3C' : '#C8322B'}); j(0.6 + i, 0.3); j.g.position.set(x, -0.2, z); j.g.rotation.y = P + r; j.g.scale.setScalar(0.92); });
+  }},
+  toldo: {sky: {top: '#05040F', low: '#2A1626', sea: '#1A1020', sun: '#FFE0B0', k: 2.2, stars: true}, build: (s: THREE.Object3D) => {
+    const e = planet(s, 2.1, '#2C86B8', '#7FA650'); e.g.position.set(0.2, 1.5, 0); e.g.rotation.set(0.35, face(5), 0); const m = canvasTex(1024, 512, (c) => { for (let i = 0; i < 24; i++) { c.fillStyle = i % 2 ? '#F2E4C4' : '#D9703A'; c.fillRect(i * 1024 / 24, 0, 44, 512); } });
+    const o = new THREE.Mesh(new THREE.SphereGeometry(2.18, 60, 30, 0, 7, 0, P * 0.42), m); o.position.set(0.2, 1.5, 0); s.add(o); const sun = new THREE.Mesh(new THREE.SphereGeometry(6, 40, 30), new THREE.MeshBasicMaterial({color: '#FFB02E', fog: false, toneMapped: false})); sun.position.set(-7.5, 8.5, -16); s.add(sun); const hl = new THREE.Mesh(new THREE.SphereGeometry(6.9, 40, 30), new THREE.MeshBasicMaterial({color: '#FF8A2E', transparent: true, opacity: 0.35, side: THREE.BackSide, depthWrite: false, fog: false})); hl.position.copy(sun.position); s.add(hl);
+  }},
+  subma: {sky: {top: '#3FA8C0', low: '#1F6E8E', sea: '#C9B88A', sun: '#E8FAFF', k: 2, stars: false}, build: (s: THREE.Object3D) => {
+    libertad(s, 0.5).position.set(2.2, -0.8, -7); const b = submarino(s, '#E8AE3C', {windows: 4, belly: '#A8702A'}); b(0.6, 0.6); b.g.position.set(-0.1, 1.6, 0.2); b.g.rotation.y = P / 2 + 0.35; b.g.scale.setScalar(0.62); const f = peces(s, [[-1.8, 3.1, 1, 0.8], [1.5, 0.6, 1.4, 0.9], [-1.4, 0.2, 1.6, 1], [1.7, 3.2, 0.6, 0.7]]); f(0, 9, 0);
+  }},
+  nubes: {sky: {top: '#4FA8D8', low: '#E3F4F2', sea: '#8DB85A', sun: '#FFF2C0', k: 2, stars: false}, build: (s: THREE.Object3D) => {
+    const c = cloud(s, 0.42, '#FFFFFF', '#CFE6F2', 1); c.position.set(0, 3.1, -1.4); for (const e of [-1, 1]) { mesh(ball(0.24), mat('#FFFFFF', {roughness: 0.2}), e * 0.42, 3.2, 0.25, s); mesh(ball(0.12), mat('#14121A', {roughness: 0.1}), e * 0.42, 3.16, 0.44, s); mesh(box(0.42, 0.08, 0.08), mat('#6A7A90'), e * 0.42, 3.56, 0.36, s).rotation.z = -e * 0.35; } mesh(new THREE.TorusGeometry(0.13, 0.045, 8, 20), mat('#4A5468'), 0, 2.76, 0.4, s);
+    ([[-1.55, -0.32], [0, 0], [1.55, 0.32]] as const).forEach(([x, r], i) => { const m = misil(s, 0.36); m.g.position.set(x, -0.2 + 0.25 * (i % 2 ? 0 : 1), 0.9); m.g.rotation.z = -x * 0.0 + (r ? r : 0); m.fire(0.3 + i, 1); });
   }},
 } satisfies Record<string, {sky: Sky; build: (s: THREE.Object3D) => void}>;
 export type Tanda = keyof typeof TANDA;

@@ -410,7 +410,84 @@ Propuesto para el 17 de enero a las 19:00. Archivo: `historia/petroleo-v2.mp4`. 
 
 **YouTube Shorts.** Título: `¿Y si casi todo lo que tocas no existiera? 🛢️ #shorts`.
 
+### Bomba de Carolina del Norte (`h31-carolina`), pendiente de revisión de Carles
+Propuesto para el 18 de enero a las 19:00. Archivo: `historia/carolina-v1.mp4`. Miniatura: `thumbnailOffset` 52250.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si Estados Unidos se hubiera bombardeado a sí mismo? 💣
+>
+> 🟠 Lo que pasó la madrugada del 24 de enero de 1961.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) Los mongoles conquistan Europa B) El Sol apaga el planeta
+>
+> #bombanuclear #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si Estados Unidos se hubiera bombardeado a sí mismo? 💣 #shorts`.
+
+### Mongoles (`h32-mongoles`), pendiente de revisión de Carles
+Propuesto para el 19 de enero a las 19:00. Archivo: `historia/mongoles-v1.mp4`. Miniatura: `thumbnailOffset` 49250.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si los mongoles hubieran conquistado Europa? 🐎
+>
+> 🟠 Lo que pasó en 1241, a las puertas de Viena.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) El Sol apaga el planeta B) El mundo se acaba en 1962
+>
+> #mongoles #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si los mongoles hubieran conquistado Europa? 🐎 #shorts`.
+
+### Tormenta solar de 2012 (`h33-tormenta-solar`), pendiente de revisión de Carles
+Propuesto para el 20 de enero a las 19:00. Archivo: `historia/tormenta-solar-v1.mp4`. Miniatura: `thumbnailOffset` 49250.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si el Sol hubiera apagado el mundo entero? ☀️
+>
+> 🟠 Lo que pasó el 23 de julio de 2012.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) El mundo se acaba en 1962 B) Una nube empieza la Tercera Guerra Mundial
+>
+> #tormentasolar #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si el Sol hubiera apagado el mundo entero? ☀️ #shorts`.
+
+### Submarino B-59 (`h34-submarino`), pendiente de revisión de Carles
+Propuesto para el 21 de enero a las 19:00. Archivo: `historia/submarino-v1.mp4`. Miniatura: `thumbnailOffset` 55250.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si el mundo se hubiera acabado en 1962? 🌊
+>
+> 🟠 Lo que pasó el 27 de octubre de 1962.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) Una nube empieza la Tercera Guerra Mundial B) Los mongoles conquistan Europa
+>
+> #guerrafria #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si el mundo se hubiera acabado en 1962? 🌊 #shorts`.
+
+### Petrov (`h35-petrov`), pendiente de revisión de Carles
+Propuesto para el 22 de enero a las 19:00. Archivo: `historia/petrov-v1.mp4`. Miniatura: `thumbnailOffset` 50750.
+
+**Instagram, TikTok y descripción de YouTube**
+> ¿Y si una nube hubiera empezado la Tercera Guerra Mundial? ☁️
+>
+> 🟠 Lo que pasó el 26 de septiembre de 1983.
+> 🔵 Lo imaginado, marcado en el vídeo.
+>
+> 💬 ¿Cuál quieres ver después? A) Estados Unidos se bombardea a sí mismo B) El mundo se acaba en 1962
+>
+> #petrov #historia #ysihubiera #curiosidades #sabiasque
+
+**YouTube Shorts.** Título: `¿Y si una nube hubiera empezado la Tercera Guerra Mundial? ☁️ #shorts`.
+
 ## Canal en inglés
+
+**Parado por Carles el 30-12-2026:** no funciona; no se crean más vídeos en inglés.
 
 Versiones en inglés de los vídeos, para Instagram `whatif.didhappen` (en el Buffer de Historia, junto a `ysihubiera.pasado`: no confundir los canales). YouTube en inglés: pendiente. Se crean con `"lang": "en"` en el JSON (etiquetas «What happened» e «Imagined» y rótulos de la escena con `tr()` de `src/comedia/idioma.ts`). Voz: Dan (ElevenLabs, «Friendly, Relaxed & Real»), elegida por Carles el 25-12-2026.
 

@@ -1,3 +1,8 @@
+import {buildNubes} from './nubes';
+import {buildSubma} from './subma';
+import {buildToldo} from './toldo';
+import {buildMongol} from './mongol';
+import {buildCarolina} from './carolina';
 import {buildCovid} from './covid';
 import {buildMamutes} from './mamutes';
 import {buildAtlan} from './atlan';
@@ -16,5 +21,5 @@ import {buildNeander} from './neander';
 import {buildAzteca} from './azteca';
 import {buildSovietica} from './sovietica';
 // Mundos de la tanda de enero. Para añadir uno: su archivo y una línea aquí.
-export const MUNDOS = {sovietica: buildSovietica, covid: buildCovid, mamut: buildMamutes, atlan: buildAtlan, trueque: buildTrueque, fuego: buildFuego, petro: buildPetroleo, tesla: buildTesla, biblio: buildBiblio, napo: buildNapoleon, bomba: buildBomba, peste: buildPeste, pangea: buildPangea, sinluna: buildSinLuna, gris: buildGris, neander: buildNeander, aztecas: buildAzteca};
+export const MUNDOS = {sovietica: buildSovietica, nubes: buildNubes, subma: buildSubma, toldo: buildToldo, mongol: buildMongol, carolina: buildCarolina, covid: buildCovid, mamut: buildMamutes, atlan: buildAtlan, trueque: buildTrueque, fuego: buildFuego, petro: buildPetroleo, tesla: buildTesla, biblio: buildBiblio, napo: buildNapoleon, bomba: buildBomba, peste: buildPeste, pangea: buildPangea, sinluna: buildSinLuna, gris: buildGris, neander: buildNeander, aztecas: buildAzteca};
 export type Mundo = keyof typeof MUNDOS;

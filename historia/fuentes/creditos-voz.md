@@ -33,5 +33,10 @@ Carles quiere un aviso cada 25 %: al pasar de 10.000, 20.000 y 30.000, y al lleg
 | 25-12-2026 | Mamuts (`h29`) | 349 | 12.040 |
 | 25-12-2026 | Sin covid (`h30`) | 368 | 12.408 |
 | 25-12-2026 | «Sígueme para más», final común (2 tomas) | 18 | 12.426 |
+| 30-12-2026 | Carolina del Norte (`h31`) | 360 | 12.786 |
+| 30-12-2026 | Mongoles (`h32`) | 343 | 13.129 |
+| 30-12-2026 | Tormenta solar (`h33`) | 318 | 13.447 |
+| 30-12-2026 | Submarino B-59 (`h34`) | 384 | 13.831 |
+| 30-12-2026 | Petrov (`h35`) | 346 | 14.177 |
 
 Avisos dados: 10.000 (25-12-2026).

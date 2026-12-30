@@ -89,7 +89,7 @@ export const Destination: React.FC<Props & {t: number}> = ({result, arrive, last
     <div style={box(370, {background: C.lime, color: C.bg, borderRadius: 26, padding: '14px 26px 16px', textAlign: 'center', transform: `scale(${0.7 + 0.3 * s})`, boxShadow: `0 0 60px ${C.lime}66`})}>
       <div style={{fontSize: 33, lineHeight: 1.2, fontWeight: 900}}>ESTACIÓN DESTINO · HOY</div>
       <div style={{fontSize: Math.min(122, 1300 / value.length), fontWeight: 900, letterSpacing: -5, lineHeight: 1.1}}>{value}</div>
-      <div style={{fontSize: value.length > 9 ? 31 : 34, lineHeight: 1.2, fontWeight: 800, whiteSpace: 'nowrap'}}>Aportado {eur(result.paid)} · Ganancia {result.gain >= 0 ? '+' : '−'}{eur(Math.abs(result.gain))}</div>
+      <div style={{fontSize: value.length > 9 ? 31 : 34, lineHeight: 1.2, fontWeight: 800, whiteSpace: 'nowrap'}}>Aportado {eur(result.paid)} · {result.gain >= 0 ? 'Ganancia +' : 'Pérdida −'}{eur(Math.abs(result.gain))}</div>
       <div style={{fontSize: 25, lineHeight: 1.2, fontWeight: 700, marginTop: 4, opacity: 0.75}}>Último cierre mensual: {monthName(lastDate)}</div>
     </div>
   );

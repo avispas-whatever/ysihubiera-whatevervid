@@ -23,6 +23,12 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | v35-nike-2010 | Nike desde 2010 | marca |
 | v36-apple-nvidia-2015 | 50/50 Apple + Nvidia | combinación |
 | v37-jpmorgan-2007 | JPMorgan desde 2007 | banco |
+| v38-visa-2010 | Visa desde 2010 | medio de pago |
+| v42-amazon-alphabet-2010 | 50/50 Amazon + Google | combinación |
+| v39-paypal-2015 (NO programar todavía: contrastando julio a diciembre de 2015) | PayPal desde julio de 2015 | medio de pago |
+| v40-starbucks-2010 | Starbucks desde 2010 | marca |
+| v43-sp500-90-bitcoin-10-2015 | 90/10 S&P 500 + bitcoin | combinación |
+| v41-mastercard-2010 | Mastercard desde 2010 | medio de pago |
 
 ## Votaciones A/B
 Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver después?» con dos opciones (elección de Carles). Solo se ofrecen productos listos para renderizar y aún sin publicar. Los ofrecidos tienen prioridad en la siguiente tanda; Buffer no deja leer los comentarios.
@@ -54,7 +60,6 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |
 |---|---|---|
-| Visa, Mastercard, Starbucks | V, MA, SBUX | ya contrastadas (`contrastes/bancos-y-marcas.md`); falta importar, dibujo y JSON |
 | Inditex | ITX.MC | muy conocida en España. 2021-2025 cuadra con portfolioslab.com; falta fuente de 2015 a 2020 |
 | Santander | SAN.MC | desde 2015 el acumulado se separa un 10 % de la acción de Nueva York (chartrow.com): 2017, 2020 y otros; no usar hasta aclararlo |
 | Repsol, Telefónica, Iberdrola | REP.MC, TEF.MC, IBE.MC | Telefónica sirve como historia de caída |
@@ -66,10 +71,10 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Monetario | XEON.DE | «dinero parado» |
 
 ## Combinaciones (`plantilla/scripts/combinar.py`, reequilibrio mensual; dilo en el texto)
-Ya hechas: ver «Listos para renderizar». Por hacer: 80/20 MSCI World y MSCI Emerging Markets IMI (el nombre completo no cabe en el cartel) · siete grandes tecnológicas a partes iguales.
+Ya hechas: ver «Listos para renderizar». Por hacer: 80/20 MSCI World y MSCI Emerging Markets IMI (el nombre completo no cabe en el cartel) · siete grandes tecnológicas a partes iguales (desde 2014), 50/50 Visa + Mastercard y 80/20 S&P 500 + oro: las tres se ofrecen en las votaciones del 7 de enero y usan datos ya contrastados.
 
 ## Otros ganchos
 Café diario: 45 €/mes (1,50 € al día) · mismo producto con otro año de inicio · tres dosis: 50, 250 y 500 €/mes.
 
 ## Sin datos válidos todavía
-PayPal (cotiza desde julio de 2015) y Twitter / X (dejó de cotizar en 2022). FTSE All-World (el ETF de acumulación es de 2019), REITs, aristócratas del dividendo y bonos. Los duelos necesitan una segunda línea en la plantilla.
+Twitter / X (dejó de cotizar en 2022). FTSE All-World (el ETF de acumulación es de 2019), REITs, aristócratas del dividendo y bonos. Los duelos necesitan una segunda línea en la plantilla.

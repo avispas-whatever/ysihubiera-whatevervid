@@ -12,6 +12,7 @@ export function build(file) {
   if (!(c.monthlyContribution > 0)) errors.push('"monthlyContribution" debe ser > 0');
   if (!Number.isInteger(c.startYear)) errors.push('"startYear" debe ser un año entero');
   if (c.startYear > 2015) errors.push('"startYear" no puede ser posterior a 2015');
+  if (c.startMonth !== undefined && !(Number.isInteger(c.startMonth) && c.startMonth >= 1 && c.startMonth <= 12)) errors.push('"startMonth" debe ser un mes de 1 a 12');
   if (!Array.isArray(c.events) || c.events.some(e => !/^\d{4}-\d{2}$/.test(e.date) || !e.label))
     errors.push('"events" debe ser una lista de {date:"AAAA-MM", label}');
   if (c.hook?.length > 100) errors.push('"hook" demasiado largo (máx. 100 caracteres)');
@@ -21,7 +22,7 @@ export function build(file) {
   if (errors.length) throw new Error(errors.join('\n'));
   const data = JSON.parse(fs.readFileSync(path, 'utf8'));
   if (c.currency !== data.currency) throw new Error(`La serie está en ${data.currency}, no en ${c.currency}`);
-  const start = `${c.startYear}-01`;
+  const start = `${c.startYear}-${String(c.startMonth ?? 1).padStart(2, '0')}`; // startMonth: solo si el activo empezó a cotizar a mitad de año
   if (data.points[0].date > start)
     throw new Error(`Sin datos: ${data.ticker} empieza en ${data.points[0].date} y se pide ${start}. Importa una serie de rentabilidad total en EUR (ver README).`);
   const pts = data.points.filter(p => p.date >= start);
@@ -47,7 +48,7 @@ export function build(file) {
   const duration = Math.round((Math.max(20, arrive + 4.8) + COVER) * FPS) / FPS;
   const coverMs = Math.round((duration - COVER / 2) * 1000);
   const stations = months.map((m, i) => ({ i, year: +m.date.slice(0, 4), t: i * secPerMonth }))
-    .filter(s => s.i % 12 === 0)
+    .filter(s => s.i === 0 || months[s.i].date.endsWith('-01'))
     .map(s => ({ ...s, crisis: c.events.some(e => +e.date.slice(0, 4) === s.year) }));
   const final = months[last];
   return { config: c, months, stations, secPerMonth, arrive, duration, coverStart: duration - COVER, coverMs,

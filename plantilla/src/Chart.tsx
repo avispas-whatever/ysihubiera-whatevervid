@@ -84,7 +84,7 @@ export const Chart: React.FC<Props & {t: number}> = ({months, stations, config, 
             {age > 0 && age < 0.6 && <circle cx={px} cy={py} r={22 + age * 90} fill="none" stroke={color} strokeWidth="5" opacity={1 - age / 0.6} />}
             <circle cx={px} cy={py} r="18" fill={s.crisis ? C.red : C.bg} stroke={s.crisis ? '#fff' : color} strokeWidth="7" />
             <line x1={px} x2={px} y1={BOT - 9} y2={BOT + 9} stroke={color} strokeWidth="5" />
-            {(n % every === 0) && <text x={Math.max(px, X0 + 32)} y={BOT + 44} textAnchor="middle" fill={s.crisis ? C.red : '#fff'} fontSize="30" fontWeight="800">{s.year}</text>}
+            {(n % every === 0) && !(config.startMonth && n && px < X0 + 122) && <text x={Math.max(px, X0 + 32)} y={BOT + 44} textAnchor="middle" fill={s.crisis ? C.red : '#fff'} fontSize="30" fontWeight="800">{s.year}</text>}
           </g>
         );
       })}

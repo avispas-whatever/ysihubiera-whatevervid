@@ -66,13 +66,15 @@ Opción preparada el 24-12-2026: programarlos a mano en YouTube Studio, tres al 
 Pausa (visto el 29-12-2026): cuando Buffer agota su cupo diario compartido, el plan gratis no deja programar Shorts hasta las 09:00 (error «maximum number of posts… (0)»). Basta con reintentarlo después de esa hora.
 Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Studio.
 
+**En pausa desde el 30-12-2026.** Buffer ha dejado de publicar Shorts automáticos con el plan gratis por un límite temporal de Google; con un plan de pago permite 5 cada 24 horas por canal (https://support.buffer.com/articles/temporary-youtube-shorts-limits-Ao73PFhXaG). Cambiar la hora no lo arregla. Las fechas de la tabla que siguen como «programado» previsiblemente fallarán; no se borran ni se mueven hasta que Carles decida cómo seguir. Sustituye a los límites descritos arriba.
+
 | Orden | Vídeo | Producto | Fecha y hora | Estado |
 |---|---|---|---|---|
 | 1 | v01-sp500-2015 | S&P 500 | 24-12-2026, 23:31 | https://www.youtube.com/watch?v=Mb1gZAf4NTQ |
 | 2 | v03-msciworld-2010 | MSCI World | 26-12-2026, 20:03 | https://www.youtube.com/shorts/G6lAh2hdCQc |
 | 3 | v07-bitcoin-2015 | Bitcoin | 27-12-2026, 20:03 | https://www.youtube.com/shorts/P4G8zGfVvmE |
 | 4 | v06-oro-2011 | Oro | 28-12-2026, 20:05 | https://www.youtube.com/shorts/mszzc1v6JUA |
-| 5 | v04-nasdaq-2015 | Nasdaq-100 | 29-12-2026, 20:00 | programado |
+| 5 | v04-nasdaq-2015 | Nasdaq-100 | 29-12-2026, 20:00 | no salió (límite de Buffer) |
 | 6 | v05-emergentes-2015 | MSCI Emerging Markets IMI | 30-12-2026, 20:00 | programado |
 | 7 | v13-nvidia-2015 | Nvidia | 31-12-2026, 20:00 | programado |
 | 8 | v21-sp500-2007 | S&P 500 desde 2007 | 01-01-2027, 20:00 | programado |

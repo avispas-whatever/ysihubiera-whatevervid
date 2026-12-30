@@ -1,6 +1,6 @@
 # Calendario
 
-Horas peninsulares (Europe/Madrid). Dos publicaciones al día, 11:00 y 20:00, en Instagram y en TikTok (@ysihubiera.invertido en las dos). TikTok está conectado en Buffer desde el 22-12-2026 y YouTube desde el 24-12-2026 (ver «YouTube» al final).
+Horas peninsulares (Europe/Madrid). Desde el 30-12-2026, tres publicaciones al día, 11:00, 15:00 y 20:00 (antes dos, 11:00 y 20:00), en Instagram y en TikTok (@ysihubiera.invertido en las dos). TikTok está conectado en Buffer desde el 22-12-2026 y YouTube desde el 24-12-2026 (ver «YouTube» al final).
 
 ## Publicados
 | Vídeo | Producto | Red | Fecha y hora | Enlace | Diseño |
@@ -47,15 +47,15 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v10-smallcaps-2014 | MSCI World Small Cap | 29-12-2026, 11:00 |
 | v18-amazon-2010 | Amazon | 29-12-2026, 20:00 |
 | v11-acwi-2014 | MSCI ACWI | 30-12-2026, 11:00 |
-| v19-microsoft-2010 | Microsoft | 30-12-2026, 20:00 |
-| v08-sp500-msciworld-2012 | S&P 500 + MSCI World (50/50) | 31-12-2026, 11:00 |
-| v20-alphabet-2010 | Google (Alphabet) | 31-12-2026, 20:00 |
-| v22-cocacola-2010 | Coca-Cola | 01-01-2027, 11:00 |
-| v17-meta-2014 | Meta (Facebook) | 01-01-2027, 20:00 |
-| v25-sp500-oro-2011 | S&P 500 + oro (50/50) | 02-01-2027, 11:00 |
-| v24-netflix-2012 | Netflix | 02-01-2027, 20:00 |
-| v23-mcdonalds-2012 | McDonald's | 03-01-2027, 11:00 |
-| v26-ibex35-sp500-2014 | IBEX 35 + S&P 500 (50/50) | 03-01-2027, 20:00 |
+| v19-microsoft-2010 | Microsoft | 30-12-2026, 15:00 |
+| v08-sp500-msciworld-2012 | S&P 500 + MSCI World (50/50) | 30-12-2026, 20:00 |
+| v20-alphabet-2010 | Google (Alphabet) | 31-12-2026, 11:00 |
+| v22-cocacola-2010 | Coca-Cola | 31-12-2026, 15:00 |
+| v17-meta-2014 | Meta (Facebook) | 31-12-2026, 20:00 |
+| v25-sp500-oro-2011 | S&P 500 + oro (50/50) | 01-01-2027, 11:00 |
+| v24-netflix-2012 | Netflix | 01-01-2027, 15:00 |
+| v23-mcdonalds-2012 | McDonald's | 01-01-2027, 20:00 |
+| v26-ibex35-sp500-2014 | IBEX 35 + S&P 500 (50/50) | 02-01-2027, 11:00 |
 
 ## YouTube
 Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A

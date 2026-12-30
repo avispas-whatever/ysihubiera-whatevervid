@@ -1,0 +1,21 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "cartera-msciworld-bitcoin",
+  "assetName": "MSCI World + bitcoin",
+  "monthlyContribution": 250,
+  "startYear": 2015,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes, 95 % MSCI World y 5 % bitcoin, desde 2015?",
+  "events": [
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    },
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

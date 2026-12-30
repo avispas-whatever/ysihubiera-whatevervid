@@ -1,0 +1,17 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "mcdonalds",
+  "assetName": "McDonald's",
+  "monthlyContribution": 250,
+  "startYear": 2012,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en McDonald's desde 2012?",
+  "events": [
+    {
+      "date": "2020-03",
+      "label": "COVID"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

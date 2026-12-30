@@ -5,19 +5,15 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 
 **Nombres:** en el cartel, el gancho y el texto va siempre el nombre exacto del índice, nunca uno genérico como «bolsa japonesa», «emergentes» o «small caps».
 
+**Cartel:** máximo unos 21 caracteres; con más, tapa «LA LÍNEA DEL DINERO». En las combinaciones el reparto va en el gancho y en el texto, no en el cartel.
+
 **Portada:** cada activo nuevo necesita su color y su dibujo en `plantilla/src/coverArt.tsx`, y cada publicación su `thumbnailOffset` (ver `plantilla/README.md`).
 
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|
-| v16-tesla-2012 | Tesla | tecnológica |
-| v18-amazon-2010 | Amazon | tecnológica |
-| v08-sp500-msciworld-2012 | 50/50 S&P 500 + MSCI World | combinación |
-| v17-meta-2014 | Meta (Facebook) | tecnológica |
-| v10-smallcaps-2014 | MSCI World Small Cap | índice |
-| v19-microsoft-2010 | Microsoft | tecnológica |
-| v11-acwi-2014 | MSCI ACWI | índice |
-| v20-alphabet-2010 | Google (Alphabet) | tecnológica |
+| v27-nasdaq100-oro-2015 | 50/50 Nasdaq-100 + oro | combinación |
+| v28-msciworld-bitcoin-2015 | 95/5 MSCI World + bitcoin | combinación |
 
 ## Votaciones A/B
 Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver después?» con dos opciones (elección de Carles). Solo se ofrecen productos listos para renderizar y aún sin publicar. Los ofrecidos tienen prioridad en la siguiente tanda; Buffer no deja leer los comentarios.
@@ -27,18 +23,31 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | MSCI Emerging Markets IMI | 24-12-2026, 20:00 | Tesla | Amazon |
 | S&P 500 desde 2011 | 28-12-2026, 11:00 | 50/50 S&P 500 + MSCI World | MSCI World Small Cap |
 | Nvidia | 25-12-2026, 11:00 | Meta (Facebook) | Google |
+| S&P 500 desde 2007 | 25-12-2026, 20:00 | Google | Amazon |
 | IBEX 35 | 26-12-2026, 11:00 | Amazon | Microsoft |
 | MSCI Japan IMI | 26-12-2026, 20:00 | MSCI ACWI | MSCI World Small Cap |
 | Apple | 27-12-2026, 11:00 | Microsoft | Google |
 | DAX | 27-12-2026, 20:00 | Tesla | Meta (Facebook) |
-| S&P 500 desde 2007 | 25-12-2026, 20:00 | Google | Amazon |
+| Tesla | 28-12-2026, 20:00 | MSCI ACWI | Microsoft |
+| MSCI World Small Cap | 29-12-2026, 11:00 | MSCI ACWI | 50/50 S&P 500 + MSCI World |
+| Amazon | 29-12-2026, 20:00 | Google | Meta (Facebook) |
+| MSCI ACWI | 30-12-2026, 11:00 | Coca-Cola | McDonald's |
+| Microsoft | 30-12-2026, 20:00 | Google | Netflix |
+| 50/50 S&P 500 + MSCI World | 31-12-2026, 11:00 | 50/50 S&P 500 + oro | 50/50 IBEX 35 + S&P 500 |
+| Google (Alphabet) | 31-12-2026, 20:00 | Meta (Facebook) | Netflix |
+| Coca-Cola | 01-01-2027, 11:00 | McDonald's | 95/5 MSCI World + bitcoin |
+| Meta (Facebook) | 01-01-2027, 20:00 | Netflix | 50/50 S&P 500 + oro |
+| 50/50 S&P 500 + oro | 02-01-2027, 11:00 | Netflix | McDonald's |
+| Netflix | 02-01-2027, 20:00 | McDonald's | 50/50 Nasdaq-100 + oro |
+| McDonald's | 03-01-2027, 11:00 | 50/50 IBEX 35 + S&P 500 | 95/5 MSCI World + bitcoin |
+| 50/50 IBEX 35 + S&P 500 | 03-01-2027, 20:00 | 50/50 Nasdaq-100 + oro | 95/5 MSCI World + bitcoin |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |
 |---|---|---|
-| Inditex | ITX.MC | muy conocida en España |
-| Santander, Repsol, Telefónica, Iberdrola | SAN.MC, REP.MC, TEF.MC, IBE.MC | Telefónica sirve como historia de caída |
-| Coca-Cola, McDonald's, Netflix | CCC3.DE, MDO.DE, NFC.DE | Netflix: revisar splits |
+| Inditex | ITX.MC | muy conocida en España. 2021-2025 cuadra con portfolioslab.com; falta fuente de 2015 a 2020 |
+| Santander | SAN.MC | desde 2015 el acumulado se separa un 10 % de la acción de Nueva York (chartrow.com): 2017, 2020 y otros; no usar hasta aclararlo |
+| Repsol, Telefónica, Iberdrola | REP.MC, TEF.MC, IBE.MC | Telefónica sirve como historia de caída |
 | STOXX Europe 600 Oil & Gas | EXH1.DE | combustibles |
 | STOXX Europe 600 Basic Resources | EXV6.DE | materiales |
 | STOXX Europe 600 Banks | EXV1.DE | |
@@ -47,7 +56,7 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Monetario | XEON.DE | «dinero parado» |
 
 ## Combinaciones (`plantilla/scripts/combinar.py`, reequilibrio mensual; dilo en el texto)
-80/20 MSCI World y MSCI Emerging Markets IMI · 50/50 S&P 500 y oro · 95/5 MSCI World y bitcoin · 50/50 IBEX 35 y S&P 500 · siete grandes tecnológicas a partes iguales.
+Ya hechas: ver «Listos para renderizar». Por hacer: 80/20 MSCI World y MSCI Emerging Markets IMI (el nombre completo no cabe en el cartel) · siete grandes tecnológicas a partes iguales.
 
 ## Otros ganchos
 Café diario: 45 €/mes (1,50 € al día) · mismo producto con otro año de inicio · tres dosis: 50, 250 y 500 €/mes.

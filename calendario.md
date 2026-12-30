@@ -52,6 +52,10 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v20-alphabet-2010 | Google (Alphabet) | 31-12-2026, 20:00 |
 | v22-cocacola-2010 | Coca-Cola | 01-01-2027, 11:00 |
 | v17-meta-2014 | Meta (Facebook) | 01-01-2027, 20:00 |
+| v25-sp500-oro-2011 | S&P 500 + oro (50/50) | 02-01-2027, 11:00 |
+| v24-netflix-2012 | Netflix | 02-01-2027, 20:00 |
+| v23-mcdonalds-2012 | McDonald's | 03-01-2027, 11:00 |
+| v26-ibex35-sp500-2014 | IBEX 35 + S&P 500 (50/50) | 03-01-2027, 20:00 |
 
 ## YouTube
 Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A
@@ -86,3 +90,7 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 20 | v20-alphabet-2010 | Google (Alphabet) | sin fecha | pendiente |
 | 21 | v22-cocacola-2010 | Coca-Cola | sin fecha | pendiente |
 | 22 | v17-meta-2014 | Meta (Facebook) | sin fecha | pendiente |
+| 23 | v25-sp500-oro-2011 | S&P 500 + oro (50/50) | sin fecha | pendiente |
+| 24 | v24-netflix-2012 | Netflix | sin fecha | pendiente |
+| 25 | v23-mcdonalds-2012 | McDonald's | sin fecha | pendiente |
+| 26 | v26-ibex35-sp500-2014 | IBEX 35 + S&P 500 (50/50) | sin fecha | pendiente |

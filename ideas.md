@@ -12,10 +12,6 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|
-| v23-mcdonalds-2012 | McDonald's | consumo |
-| v24-netflix-2012 | Netflix | tecnológica |
-| v25-sp500-oro-2011 | 50/50 S&P 500 + oro | combinación |
-| v26-ibex35-sp500-2014 | 50/50 IBEX 35 + S&P 500 | combinación, España |
 | v27-nasdaq100-oro-2015 | 50/50 Nasdaq-100 + oro | combinación |
 | v28-msciworld-bitcoin-2015 | 95/5 MSCI World + bitcoin | combinación |
 
@@ -41,6 +37,10 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Google (Alphabet) | 31-12-2026, 20:00 | Meta (Facebook) | Netflix |
 | Coca-Cola | 01-01-2027, 11:00 | McDonald's | 95/5 MSCI World + bitcoin |
 | Meta (Facebook) | 01-01-2027, 20:00 | Netflix | 50/50 S&P 500 + oro |
+| 50/50 S&P 500 + oro | 02-01-2027, 11:00 | Netflix | McDonald's |
+| Netflix | 02-01-2027, 20:00 | McDonald's | 50/50 Nasdaq-100 + oro |
+| McDonald's | 03-01-2027, 11:00 | 50/50 IBEX 35 + S&P 500 | 95/5 MSCI World + bitcoin |
+| 50/50 IBEX 35 + S&P 500 | 03-01-2027, 20:00 | 50/50 Nasdaq-100 + oro | 95/5 MSCI World + bitcoin |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |

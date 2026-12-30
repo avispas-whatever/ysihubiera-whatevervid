@@ -10,7 +10,7 @@ Marca de contenido generado con IA: no se pone en ninguna red, por decisión de 
 El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, el Short no se retrasa: falla con un error y hay que reintentarlo ([Buffer](https://support.buffer.com/articles/temporary-youtube-shorts-limits-Ao73PFhXaG), consultado el 24-12-2026). Por eso:
 - El Titanic salió en YouTube el 24-12-2026 a las 23:14, así que Colón va en YouTube el 26-12-2026 a las 19:00, y desde ahí YouTube lleva un día de retraso sobre Instagram.
 - En YouTube, cada vídeo se programa 6 minutos más tarde que el del día anterior (desde el 27-12-2026 a las 19:15). Buffer publica entre 3 y 8 minutos después de la hora fijada y el margen anterior, de 3 minutos, se quedaba corto. Antes de programar, comprobar la hora real de salida del último.
-- **Desde el 29-12-2026 el plan gratis de Buffer no publica Shorts automáticos** («Automatic publishing to YouTube is not available on the Free plan right now»). Los que siguen en cola fallarán y no hay fecha de vuelta. En planes de pago sí funciona, hasta 5 cada 24 horas. Pendiente de lo que decida Carles; las horas de YouTube de más abajo son las previstas, no están confirmadas.
+- **Desde el 29-12-2026 el plan gratis de Buffer no publica Shorts automáticos** («Automatic publishing to YouTube is not available on the Free plan right now»). Los que siguen en cola fallarán y no hay fecha de vuelta. En planes de pago sí funciona, hasta 5 cada 24 horas. Carles decidió el 30-12-2026 **pausar YouTube** hasta que Buffer lo reactive. Todos los Shorts pendientes están en borrador y las fechas de YouTube de más abajo ya no valen, solo el orden.
 
 ## Publicados
 | Vídeo | Red | Fecha y hora | Enlace |
@@ -29,12 +29,12 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
-| El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 30-12-2026, 09:10 | Falló el 29-12; parado |
-| Chernóbil explota dos veces (chernobil-v2) | YouTube | 31-12-2026, 09:16 | Parado |
+| El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 30-12-2026, 09:10 | En pausa, borrador (6b2e508020526577bb4f9547) |
+| Chernóbil explota dos veces (chernobil-v2) | YouTube | 31-12-2026, 09:16 | En pausa, borrador (6b2e508020526577bb4f95d1) |
 | El 11S no ocurre (11s-v2) | Instagram | 30-12-2026, 19:00 | Programado |
-| El 11S no ocurre (11s-v2) | YouTube | 01-01-2027, 09:22 | Parado |
+| El 11S no ocurre (11s-v2) | YouTube | 01-01-2027, 09:22 | En pausa, borrador (6b2e50816a8dfd2bf7be0cd1) |
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:00 | Programado |
-| Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 02-01-2027, 09:28 | Parado |
+| Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 02-01-2027, 09:28 | En pausa, borrador (6b2e5d993b7750b7ea89477c) |
 
 ## Enero de 2027 en Buffer
 Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publicaciones en cola por red, así que se programan por orden de fecha según se liberan huecos. Instagram, siempre a las 19:00. ✅ = ya programado; sin marca = borrador.

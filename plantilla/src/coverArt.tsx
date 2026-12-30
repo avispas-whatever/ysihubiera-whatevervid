@@ -18,6 +18,8 @@ const tower = (x: number, w: number, h: number, c: string) => (
     {Array.from({length: Math.floor((h - 40) / 62)}, (_, k) => <path key={k} d={`M${x + 24} ${230 - h + 46 + k * 62}H${x + w - 24}`} stroke={K} strokeWidth="18" strokeDasharray="20 14" />)}</g>
 );
 
+const skyline = <g>{[[-240, 104, 270, '#FF7A85'], [-122, 112, 400, '#fff'], [4, 104, 320, '#FF7A85'], [122, 118, 460, '#fff']].map(([x, w, h, c]) => tower(x as number, w as number, h as number, c as string))}</g>;
+
 export const ART: Record<string, {tint: string; art: React.ReactNode}> = {
   bitcoin: {tint: '#F7A83B', art: <g><circle r="250" fill="#F7A83B" /><circle r="205" fill="none" stroke={K} strokeWidth="14" />
     <path d="M-62 -110V110M-62 -110H22a52 52 0 0 1 0 105H-62M-62 -5H36a57 57 0 0 1 0 115H-62M-28 -150V-110M22 -150V-110M-28 110V150M22 110V150" fill="none" stroke={K} strokeWidth="36" strokeLinejoin="round" /></g>},
@@ -27,7 +29,8 @@ export const ART: Record<string, {tint: string; art: React.ReactNode}> = {
   apple: {tint: '#E4E9F2', art: <g><rect x="-135" y="-245" width="270" height="490" rx="48" fill="#E4E9F2" /><rect x="-109" y="-219" width="218" height="438" rx="26" fill={K} />
     <rect x="-38" y="-200" width="76" height="22" rx="11" fill="#E4E9F2" />{[0, 1, 2, 3, 4, 5, 6, 7, 8].map((k) => <rect key={k} x={-83 + (k % 3) * 60} y={-140 + Math.floor(k / 3) * 66} width="46" height="46" rx="12" fill={[C.lime, C.violet, '#6CC5FF', '#F7A83B', '#FF7A85', '#FFD34D', '#6CC5FF', C.lime, C.violet][k]} />)}
     <path d="M-45 192H45" stroke="#E4E9F2" strokeWidth="10" strokeLinecap="round" /></g>},
-  sp500: {tint: '#FF7A85', art: <g>{[[-240, 104, 270, '#FF7A85'], [-122, 112, 400, '#fff'], [4, 104, 320, '#FF7A85'], [122, 118, 460, '#fff']].map(([x, w, h, c]) => tower(x as number, w as number, h as number, c as string))}</g>},
+  sp500: {tint: '#FF7A85', art: skyline},
+  'sp500-spy': {tint: '#FF7A85', art: skyline},
   nasdaq100: {tint: '#5FE3E0', art: <g><rect x="-245" y="-200" width="490" height="330" rx="34" fill="#5FE3E0" /><rect x="-215" y="-170" width="430" height="270" rx="14" fill={K} />
     <path d="M-150 -100L-80 -35L-150 30M-40 36H70" fill="none" stroke="#5FE3E0" strokeWidth="30" strokeLinecap="round" strokeLinejoin="round" /><path d="M0 130V215M-110 215H110" stroke="#5FE3E0" strokeWidth="34" strokeLinecap="round" /></g>},
   msciworld: {tint: '#6CC5FF', art: globe('#6CC5FF')},
@@ -54,4 +57,13 @@ export const ART: Record<string, {tint: string; art: React.ReactNode}> = {
   'cartera-ibex35-sp500': {tint: '#FFB08A', art: <g><path d="M-14 -240A240 240 0 0 0 -14 240Z" fill="#FFC93C" /><path d="M14 -240A240 240 0 0 1 14 240Z" fill="#FF7A85" /></g>},
   'cartera-nasdaq100-oro': {tint: '#CFE59A', art: <g><path d="M-14 -240A240 240 0 0 0 -14 240Z" fill="#5FE3E0" /><path d="M14 -240A240 240 0 0 1 14 240Z" fill="#FFD34D" /></g>},
   'cartera-msciworld-bitcoin': {tint: '#A9D8FF', art: <g><path d="M0 0L0 -240A240 240 0 1 0 74 -228Z" fill="#6CC5FF" /><path d="M10 -30V-262A240 240 0 0 1 84 -250Z" fill="#F7A83B" /></g>},
+  bankofamerica: {tint: '#8FB8FF', art: <g fill="#8FB8FF"><path d="M0 -235L240 -105H-240Z" /><rect x="-225" y="-85" width="450" height="34" rx="6" />{[-170, -57, 57, 170].map((x) => <rect key={x} x={x - 28} y="-35" width="56" height="190" rx="6" fill="#fff" />)}<rect x="-240" y="172" width="480" height="48" rx="8" /><circle cy="-150" r="22" fill={K} /></g>},
+  disney: {tint: '#C3A6FF', art: <g fill="#C3A6FF"><path d="M-220 225V0H-120V60H-70V-40H70V60H120V0H220V225Z" /><path d="M-235 0L-170 -125L-105 0ZM105 0L170 -125L235 0Z" fill="#fff" /><path d="M-85 -40L0 -215L85 -40Z" fill="#fff" /><path d="M0 -215V-250L52 -232L0 -214" fill="#FFD34D" /><path d="M-42 225V140A42 42 0 0 1 42 140V225Z" fill={K} />{[-170, 170].map((x) => <rect key={x} x={x - 14} y="50" width="28" height="52" rx="14" fill={K} />)}<rect x="-14" y="0" width="28" height="52" rx="14" fill={K} /></g>},
+  bbva: {tint: '#6FC3FF', art: <g><rect x="-245" y="-155" width="490" height="310" rx="40" fill="#6FC3FF" /><rect x="-245" y="-95" width="490" height="62" fill={K} /><rect x="-195" y="15" width="100" height="78" rx="14" fill="#FFD34D" /><path d="M-50 40H190M-50 84H110" stroke="#fff" strokeWidth="24" strokeLinecap="round" /></g>},
+  'cartera-sp500-70-msciworld-30': {tint: '#E6A0E8', art: <g><path d="M0 0L0 -240A240 240 0 1 1 -228 74Z" fill="#FF7A85" /><path d="M-16 -12L-244 62A240 240 0 0 1 -16 -252Z" fill="#6CC5FF" /></g>},
+  amd: {tint: '#FF9A5C', art: <g><path d="M-150 -110H150Q225 -110 240 20L250 120Q250 180 195 180Q160 180 130 140L95 90H-95L-130 140Q-160 180 -195 180Q-250 180 -250 120L-240 20Q-225 -110 -150 -110Z" fill="#FF9A5C" /><path d="M-130 -60V40M-180 -10H-80" stroke={K} strokeWidth="34" strokeLinecap="round" />{[[130, -50], [130, 30], [90, -10], [170, -10]].map(([x, y]) => <circle key={`${x}${y}`} cx={x} cy={y} r="20" fill={K} />)}</g>},
+  'cartera-cocacola-mcdonalds': {tint: '#FF9066', art: <g><path d="M-14 -240A240 240 0 0 0 -14 240Z" fill="#FF6A5E" /><path d="M14 -240A240 240 0 0 1 14 240Z" fill="#FFB547" /></g>},
+  nike: {tint: '#FFA36B', art: <g><path d="M-235 -110Q-190 -70 -130 -110L-95 -150Q-20 -60 90 -10Q230 20 240 100H-235Z" fill="#FFA36B" /><path d="M-240 118H245Q240 175 190 175H-200Q-240 175 -240 118Z" fill="#fff" /><path d="M-62 -50L-20 -92M-14 -18L26 -58M40 8L74 -30" stroke={K} strokeWidth="20" strokeLinecap="round" /></g>},
+  'cartera-apple-nvidia': {tint: '#B4E6B8', art: <g><path d="M-14 -240A240 240 0 0 0 -14 240Z" fill="#E4E9F2" /><path d="M14 -240A240 240 0 0 1 14 240Z" fill="#7BE08A" /></g>},
+  jpmorgan: {tint: '#E3BE8A', art: <g><rect x="-235" y="-235" width="470" height="450" rx="46" fill="#E3BE8A" /><rect x="-180" y="-180" width="360" height="340" rx="26" fill={K} /><circle cy="-10" r="105" fill="none" stroke="#E3BE8A" strokeWidth="26" /><path d="M0 -115V95M-105 -10H105M-74 -84L74 64M74 -84L-74 64" stroke="#E3BE8A" strokeWidth="20" /><circle cy="-10" r="34" fill="#fff" /><rect x="-190" y="215" width="80" height="30" rx="8" fill="#E3BE8A" /><rect x="110" y="215" width="80" height="30" rx="8" fill="#E3BE8A" /></g>},
 };

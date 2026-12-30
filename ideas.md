@@ -41,15 +41,15 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | MSCI World Small Cap | 29-12-2026, 11:00 | MSCI ACWI | 50/50 S&P 500 + MSCI World |
 | Amazon | 29-12-2026, 20:00 | Google | Meta (Facebook) |
 | MSCI ACWI | 30-12-2026, 11:00 | Coca-Cola | McDonald's |
-| Microsoft | 30-12-2026, 20:00 | Google | Netflix |
-| 50/50 S&P 500 + MSCI World | 31-12-2026, 11:00 | 50/50 S&P 500 + oro | 50/50 IBEX 35 + S&P 500 |
-| Google (Alphabet) | 31-12-2026, 20:00 | Meta (Facebook) | Netflix |
-| Coca-Cola | 01-01-2027, 11:00 | McDonald's | 95/5 MSCI World + bitcoin |
-| Meta (Facebook) | 01-01-2027, 20:00 | Netflix | 50/50 S&P 500 + oro |
-| 50/50 S&P 500 + oro | 02-01-2027, 11:00 | Netflix | McDonald's |
-| Netflix | 02-01-2027, 20:00 | McDonald's | 50/50 Nasdaq-100 + oro |
-| McDonald's | 03-01-2027, 11:00 | 50/50 IBEX 35 + S&P 500 | 95/5 MSCI World + bitcoin |
-| 50/50 IBEX 35 + S&P 500 | 03-01-2027, 20:00 | 50/50 Nasdaq-100 + oro | 95/5 MSCI World + bitcoin |
+| Microsoft | 30-12-2026, 15:00 | Google | Netflix |
+| 50/50 S&P 500 + MSCI World | 30-12-2026, 20:00 | 50/50 S&P 500 + oro | 50/50 IBEX 35 + S&P 500 |
+| Google (Alphabet) | 31-12-2026, 11:00 | Meta (Facebook) | Netflix |
+| Coca-Cola | 31-12-2026, 15:00 | McDonald's | 95/5 MSCI World + bitcoin |
+| Meta (Facebook) | 31-12-2026, 20:00 | Netflix | 50/50 S&P 500 + oro |
+| 50/50 S&P 500 + oro | 01-01-2027, 11:00 | Netflix | McDonald's |
+| Netflix | 01-01-2027, 15:00 | McDonald's | 50/50 Nasdaq-100 + oro |
+| McDonald's | 01-01-2027, 20:00 | 50/50 IBEX 35 + S&P 500 | 95/5 MSCI World + bitcoin |
+| 50/50 IBEX 35 + S&P 500 | 02-01-2027, 11:00 | 50/50 Nasdaq-100 + oro | 95/5 MSCI World + bitcoin |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |

@@ -14,6 +14,15 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 |---|---|---|
 | v27-nasdaq100-oro-2015 | 50/50 Nasdaq-100 + oro | combinación |
 | v28-msciworld-bitcoin-2015 | 95/5 MSCI World + bitcoin | combinación |
+| v29-bankofamerica-2007 | Bank of America desde 2007 | banco |
+| v30-disney-2010 | Disney desde 2010 | entretenimiento |
+| v31-bbva-2015 | BBVA desde 2015 | España, banco |
+| v32-sp500-70-msciworld-30-2012 | 70/30 S&P 500 + MSCI World | combinación |
+| v33-amd-2010 | AMD desde 2010 | tecnológica |
+| v34-cocacola-mcdonalds-2012 | 50/50 Coca-Cola + McDonald's | combinación |
+| v35-nike-2010 | Nike desde 2010 | marca |
+| v36-apple-nvidia-2015 | 50/50 Apple + Nvidia | combinación |
+| v37-jpmorgan-2007 | JPMorgan desde 2007 | banco |
 
 ## Votaciones A/B
 Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver después?» con dos opciones (elección de Carles). Solo se ofrecen productos listos para renderizar y aún sin publicar. Los ofrecidos tienen prioridad en la siguiente tanda; Buffer no deja leer los comentarios.
@@ -45,6 +54,7 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |
 |---|---|---|
+| Visa, Mastercard, Starbucks | V, MA, SBUX | ya contrastadas (`contrastes/bancos-y-marcas.md`); falta importar, dibujo y JSON |
 | Inditex | ITX.MC | muy conocida en España. 2021-2025 cuadra con portfolioslab.com; falta fuente de 2015 a 2020 |
 | Santander | SAN.MC | desde 2015 el acumulado se separa un 10 % de la acción de Nueva York (chartrow.com): 2017, 2020 y otros; no usar hasta aclararlo |
 | Repsol, Telefónica, Iberdrola | REP.MC, TEF.MC, IBE.MC | Telefónica sirve como historia de caída |
@@ -62,4 +72,4 @@ Ya hechas: ver «Listos para renderizar». Por hacer: 80/20 MSCI World y MSCI Em
 Café diario: 45 €/mes (1,50 € al día) · mismo producto con otro año de inicio · tres dosis: 50, 250 y 500 €/mes.
 
 ## Sin datos válidos todavía
-FTSE All-World (el ETF de acumulación es de 2019), REITs, aristócratas del dividendo y bonos. Los duelos necesitan una segunda línea en la plantilla.
+PayPal (cotiza desde julio de 2015) y Twitter / X (dejó de cotizar en 2022). FTSE All-World (el ETF de acumulación es de 2019), REITs, aristócratas del dividendo y bonos. Los duelos necesitan una segunda línea en la plantilla.

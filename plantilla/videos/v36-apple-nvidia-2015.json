@@ -1,0 +1,17 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "cartera-apple-nvidia",
+  "assetName": "Apple + Nvidia",
+  "monthlyContribution": 250,
+  "startYear": 2015,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes, mitad Apple y mitad Nvidia, desde 2015?",
+  "events": [
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

@@ -1,0 +1,18 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "paypal",
+  "assetName": "PayPal",
+  "monthlyContribution": 250,
+  "startYear": 2015,
+  "startMonth": 7,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes en PayPal desde julio de 2015?",
+  "events": [
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

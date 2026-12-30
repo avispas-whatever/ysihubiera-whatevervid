@@ -3,6 +3,7 @@ import {AbsoluteFill} from 'remotion';
 import {C, Props, SAFE} from './types';
 import {ART} from './coverArt';
 
+const MONTH = ['ene.', 'feb.', 'mar.', 'abr.', 'may.', 'jun.', 'jul.', 'ago.', 'sept.', 'oct.', 'nov.', 'dic.'];
 const W = SAFE.right - SAFE.left;
 const measure = (text: string, size: number) => {
   const ctx = document.createElement('canvas').getContext('2d')!;
@@ -33,7 +34,7 @@ export const Cover: React.FC<Props> = ({config: c}) => {
   return (
     <AbsoluteFill style={{background: `radial-gradient(circle at 50% 70%, ${tint}44, transparent 60%), ${C.bg}`}}>
       <div style={area}><Brand color={C.white} /><Name name={c.assetName} width={W} height={400} color={tint} />
-        <div style={{fontSize: 62, fontWeight: 900}}>{c.monthlyContribution}{'\u00a0'}€ al mes desde {c.startYear}</div></div>
+        <div style={{fontSize: 62, fontWeight: 900}}>{c.monthlyContribution}{'\u00a0'}€ al mes desde {(c.startMonth ?? 1) > 1 ? `${MONTH[c.startMonth! - 1]} ` : ''}{c.startYear}</div></div>
       <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}><g transform="translate(540 1290) scale(1.15)">{art}</g></svg>
     </AbsoluteFill>
   );

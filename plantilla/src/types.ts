@@ -1,7 +1,7 @@
 export type Month = {date: string; value: number; paid: number; crisis: boolean};
 export type Station = {i: number; year: number; t: number; crisis: boolean};
 export type Props = {
-  config: {account: string; series: string; asset: string; assetName: string; startYear: number; monthlyContribution: number; hook: string; cta: string;
+  config: {account: string; series: string; asset: string; assetName: string; startYear: number; startMonth?: number; monthlyContribution: number; hook: string; cta: string;
     events: {date: string; label: string}[]};
   months: Month[]; stations: Station[]; secPerMonth: number; arrive: number; duration: number; coverStart: number; coverMs: number;
   result: {value: number; paid: number; gain: number}; lastDate: string; audio: string;

@@ -18,6 +18,9 @@ Activos: `sp500` (desde 2011), `msciworld` (desde 2010), `nasdaq100` (desde 2015
 ## Duración (norma)
 El tiempo entre año y año es siempre el mismo, 1,38 s (`SEC_PER_YEAR` en `scripts/lib.mjs`), empiece cuando empiece el vídeo. No hay límite de duración: desde 2015 dura unos 22 s y desde 2010, unos 29 s (norma de Carles, 23-12-2026; sustituye al límite de 20 a 24 s).
 
+## Empezar a mitad de año
+Si el activo empezó a cotizar a mitad de año (PayPal, julio de 2015), añade `"startMonth": 7` al JSON y di el mes en el `hook`. La portada lo muestra sola y las estaciones siguen siendo cada enero.
+
 ## Portada (norma)
 El último medio segundo de cada vídeo es la portada: nombre del activo en grande, su color y su dibujo, sin el resultado.
 Buffer no admite subir una imagen aparte, así que la miniatura es ese fotograma. Al programar, pon siempre en el vídeo

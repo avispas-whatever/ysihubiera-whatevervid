@@ -25,7 +25,7 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 | v37-jpmorgan-2007 | JPMorgan desde 2007 | banco |
 | v38-visa-2010 | Visa desde 2010 | medio de pago |
 | v42-amazon-alphabet-2010 | 50/50 Amazon + Google | combinación |
-| v39-paypal-2015 (NO programar todavía: contrastando julio a diciembre de 2015) | PayPal desde julio de 2015 | medio de pago |
+| v39-paypal-2015 | PayPal desde julio de 2015 | medio de pago |
 | v40-starbucks-2010 | Starbucks desde 2010 | marca |
 | v43-sp500-90-bitcoin-10-2015 | 90/10 S&P 500 + bitcoin | combinación |
 | v41-mastercard-2010 | Mastercard desde 2010 | medio de pago |

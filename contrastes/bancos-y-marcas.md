@@ -16,7 +16,7 @@ Segunda fuente: rentabilidad anual en dólares con dividendos de totalrealreturn
 | Starbucks (SBUX) | 2010-2025 | 0,1 puntos |
 | PayPal (PYPL) | 2016-2025 | 0,1 puntos |
 
-PayPal cotiza desde el 6 de julio de 2015: el vídeo empieza ese mes y lo dice (`"startMonth": 7`). De julio a diciembre de 2015 no hay contraste mes a mes. También cuadra con chartrow.com.
+PayPal cotiza desde el 6 de julio de 2015: el vídeo empieza ese mes y lo dice (`"startMonth": 7`). De julio de 2015 a enero de 2018, los 31 cierres mensuales en dólares sin ajustar coinciden al céntimo con un segundo archivo de cotizaciones diarias (all_stocks_5yr.csv). También cuadra con chartrow.com.
 
 ## BBVA (BBVA.MC, en euros), desde 2015
 Segunda fuente: la acción de BBVA en Nueva York (totalrealreturns.com), pasada a euros con el cambio de fin de año.
@@ -39,4 +39,5 @@ Antes de 2015 no usar: 2013 se separa 4,5 puntos y 2011, 3,4.
 - https://www.digrin.com/stocks/detail/TICKER/price (BAC, JPM, DIS, NKE, AMD, BBVA.MC, BBVA)
 - https://totalrealreturns.com/n/BAC,JPM,V,MA,DIS,NKE,SBUX,AMD · https://totalrealreturns.com/n/BBVA
 - https://totalrealreturns.com/n/PYPL · https://chartrow.com/quote/pypl/returns
+- https://github.com/plotly/datasets (all_stocks_5yr.csv, consultado el 30-12-2026)
 - https://github.com/datasets/exchange-rates

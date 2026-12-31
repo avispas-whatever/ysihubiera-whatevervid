@@ -37,7 +37,7 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 02-01-2027, 09:28 | En pausa, borrador (6b2e5d993b7750b7ea89477c) |
 
 ## Enero de 2027 en Buffer
-Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publicaciones en cola por red, así que se programan por orden de fecha según se liberan huecos. Instagram, siempre a las 19:00. ✅ = ya programado; sin marca = borrador.
+Carles pidió programarlos todos el 25-12-2026 y aprobó los cinco del 18 al 22 de enero el 31-12-2026. El plan gratis admite 10 publicaciones en cola por red, así que se programan por orden de fecha según se liberan huecos. Instagram, siempre a las 19:00. ✅ = ya programado; sin marca = borrador.
 
 | Vídeo | Instagram | YouTube | Post de Instagram | Post de YouTube |
 |---|---|---|---|---|
@@ -58,6 +58,11 @@ Carles pidió programarlos todos el 25-12-2026. El plan gratis admite 10 publica
 | Tesla (tesla-v2) | 15-01-2027 | 17-01-2027, 10:58 | 6b2ebef31190b2fe84b59407 | 6b2ebf2920526577bb76952d |
 | Sin covid (sin-covid-v3) | 16-01-2027 | 18-01-2027, 11:04 | 6b2ecfc7b240e18b87a5a6a8 | 6b2ecfc720526577bb7c8647 |
 | Sin petróleo (petroleo-v2) | 17-01-2027 | 19-01-2027, 11:10 | 6b2ebef320526577bb767cee | 6b2ebf299150bd720a5d3b57 |
+| Carolina del Norte (carolina-v1) | 18-01-2027 | 20-01-2027, 11:16 | 6b360bd50ddb17bb3e4dcf3c | 6b360bd75871fb99d5bdd9b3 |
+| Mongoles (mongoles-v1) | 19-01-2027 | 21-01-2027, 11:22 | 6b360bd66fcef7f14c6ad3c4 | 6b360bee0ddb17bb3e4dd768 |
+| Tormenta solar (tormenta-solar-v1) | 20-01-2027 | 22-01-2027, 11:28 | 6b360bd6066df54c82f30e24 | 6b360beebb0f54f22dbe7c75 |
+| El submarino de 1962 (submarino-v1) | 21-01-2027 | 23-01-2027, 11:34 | 6b360bd71ce30ac4b75aa35a | 6b360bee897ea29066f2c6bc |
+| Petrov (petrov-v1) | 22-01-2027 | 24-01-2027, 11:40 | 6b360bd7bb0f54f22dbe76e7 | 6b360bef066df54c82f313e0 |
 
 ## Cuenta en inglés (Instagram whatif.didhappen)
 Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés. Carles pidió el 30-12-2026 no crear más vídeos en inglés; el último programado es el del 31-12.

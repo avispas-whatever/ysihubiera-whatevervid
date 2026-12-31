@@ -4,17 +4,29 @@ import {clamp, ease, SAFE} from '../theme';
 import {stateAt} from './state';
 import type {Comedy, Line} from './types';
 import {buildWorld} from './world';
+import {buildShip} from './ship';
+import {MapView} from './MapView';
+import {buildDino} from './dino';
+import {buildRoma} from './roma';
+import {buildInternet} from './internet';
+import {buildMuro} from './muro';
+import {buildChernobil} from './chernobil';
+import {buildOnce} from './once';
+import {buildPintor} from './pintor';
+import {Sketch} from './Sketch';
+import {MUNDOS, type Mundo} from './mundos';
+import {setLang, tr} from './idioma';
 
 const YELLOW = '#FFD23F', INK = '#10131F';
 const outline = {WebkitTextStroke: `16px ${INK}`, paintOrder: 'stroke fill'} as React.CSSProperties;
 const rich = (s: string) => s.split('*').map((p, i) => (i % 2 ? <span key={i} style={{color: YELLOW}}>{p}</span> : p));
 const pop = (t: number) => { const x = clamp(t / 0.22); return x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2; };
 
-const TAGS = {real: ['Lo que pasó', '#FF6B4A'], imagined: ['Imaginado', '#4DE3FF']} as const;
+const TAGS = {real: ['Lo que pasó', '#FF6B4A', 'What happened'], imagined: ['Imaginado', '#4DE3FF', 'Imagined']} as const;
 const Tag: React.FC<{tag: 'real' | 'imagined'}> = ({tag}) => (
   <div style={{position: 'absolute', top: SAFE.top + 10, left: 0, width: 1040, display: 'flex', justifyContent: 'center'}}>
     <div style={{fontSize: 34, fontWeight: 900, padding: '8px 22px', borderRadius: 14, border: `5px ${tag === 'real' ? 'solid' : 'dashed'} ${TAGS[tag][1]}`,
-      background: tag === 'real' ? TAGS[tag][1] : INK, color: tag === 'real' ? INK : TAGS[tag][1]}}>{TAGS[tag][0]}</div>
+      background: tag === 'real' ? TAGS[tag][1] : INK, color: tag === 'real' ? INK : TAGS[tag][1]}}>{tr(TAGS[tag][0], TAGS[tag][2])}</div>
   </div>
 );
 // Dato grande a la derecha del capitán
@@ -60,9 +72,26 @@ const Cracks: React.FC<{x: number; y: number}> = ({x, y}) => {
   return <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}><path d={rays + ring} fill="none" stroke="#fff" strokeWidth="5" strokeOpacity=".85" strokeLinejoin="round" /></svg>;
 };
 
+// Cada escenario recibe el lienzo y devuelve una función que dibuja el segundo t. Uno nuevo se añade aquí.
+type World = (canvas: HTMLCanvasElement, w: number, h: number, ep: Comedy) => (t: number) => void;
+const speakerAt = (ep: Comedy, t: number) => { const who = ep.lines.find((l) => t >= l.from && t < l.to)?.who; return who === 'captain' || who === 'statue' ? who : null; };
+const simple = (build: (canvas: HTMLCanvasElement, w: number, h: number) => (t: number, q: Record<string, number>) => void): World => (canvas, w, h, ep) => { const draw = build(canvas, w, h); return (t) => draw(t, ep.cues); };
+const WORLDS: Record<NonNullable<Comedy['world']>, World> = {
+  bridge: (canvas, w, h, ep) => {
+    const q = ep.cues, draw = buildWorld(canvas, w, h, ep.character === 'officer', q.crash2 === undefined);
+    return (t) => { const who = speakerAt(ep, t); draw(t, stateAt(t, q, !!who), t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0, who); };
+  },
+  dino: simple(buildDino), roma: simple(buildRoma), internet: simple(buildInternet), muro: simple(buildMuro), chernobil: simple(buildChernobil), once: simple(buildOnce), pintor: simple(buildPintor),
+  ...(Object.fromEntries(Object.entries(MUNDOS).map(([k, b]) => [k, simple(b)])) as Record<Mundo, World>),
+  ship: (canvas, w, h, ep) => { const draw = buildShip(canvas, w, h); return (t) => draw(t, ep.cues, !!speakerAt(ep, t)); },
+};
+
 export const Comedia: React.FC<Comedy> = (ep) => {
+  setLang(ep.lang);
   const t = useCurrentFrame() / 30, {width, height} = useVideoConfig(), q = ep.cues;
-  const canvas = useRef<HTMLCanvasElement>(null), draw = useRef<ReturnType<typeof buildWorld> | null>(null);
+  const note = ep.sketch && t >= ep.sketch.from && t < ep.sketch.to ? ep.sketch : null;
+  const shot = ep.maps?.find((m) => t >= m.from && t < m.to);
+  const canvas = useRef<HTMLCanvasElement>(null), draw = useRef<((t: number) => void) | null>(null);
   const [handle] = useState(() => delayRender('fuente')), [ready, setReady] = useState(false);
   useState(() => new FontFace('MontserratLocal', `url(${staticFile('fonts/Montserrat.ttf')})`, {weight: '100 900'}).load().then((f) => { (document.fonts as any).add(f); setReady(true); }));
   useEffect(() => { if (ready) continueRender(handle); }, [ready, handle]);
@@ -70,13 +99,12 @@ export const Comedia: React.FC<Comedy> = (ep) => {
   const speaker = line?.who === 'captain' || line?.who === 'statue' ? line.who : null;
   useLayoutEffect(() => {
     if (!canvas.current || !ep.lines) return;
-    draw.current ??= buildWorld(canvas.current, width, height, ep.character === 'officer', ep.cues.crash2 === undefined);
-    const hit = t >= q.crash2 ? t - q.crash2 : t >= q.crash && t < q.rewind ? t - q.crash : 0;
-    draw.current(t, stateAt(t, q, !!speaker), hit, speaker);
+    draw.current ??= WORLDS[ep.world ?? (ep.episode === 'colon' ? 'ship' : 'bridge')](canvas.current, width, height, ep);
+    if (!shot && !note) draw.current(t);
   });
   if (!ep.lines) return null;
   const black = t >= q.black && t < q.rewind, rewinding = t >= q.rewind && t < q.take2;
-  const flash = Math.max(...[q.crash, q.crash2 ?? 1e6].map((c) => (t >= c ? clamp(1 - (t - c) / 0.2) : 0)));
+  const flash = Math.max(...[q.crash ?? 1e6, q.crash2 ?? 1e6, q.flash ?? 1e6].map((c) => (t >= c ? clamp(1 - (t - c) / 0.2) : 0)));
   return (
     <AbsoluteFill style={{background: '#000', color: '#fff', fontFamily: 'MontserratLocal, sans-serif'}}>
       <canvas ref={canvas} width={width} height={height} style={{position: 'absolute', inset: 0, width: '100%', height: '100%',
@@ -89,6 +117,8 @@ export const Comedia: React.FC<Comedy> = (ep) => {
       </>}
       {black && <AbsoluteFill style={{background: '#000', justifyContent: 'center', alignItems: 'center'}}>{line && <div style={{width: 860, textAlign: 'center', fontSize: line.small ? 78 : 96, lineHeight: 1.15, fontWeight: 900, marginTop: -200, opacity: ease((t - line.from - 0.1) / 0.3), textWrap: 'balance' as any}}>{rich(line.text)}
         {line.small && <div style={{fontSize: 46, fontWeight: 700, marginTop: 40, opacity: ease((t - line.from - 1.2) / 0.4)}}>{line.small}</div>}</div>}</AbsoluteFill>}
+      {shot && <MapView shot={shot} t={t} />}
+      {note && <Sketch s={t - note.from} brainAt={note.brainAt} />}
       {flash > 0 && <AbsoluteFill style={{background: '#fff', opacity: flash * 0.9}} />}
       {line && (line.who === 'narrator' || line.who === 'hook') && <Subtitle line={line} t={t} down={ep.layout === 'subsBelow' && line.who !== 'hook'} />}
       {line?.tag && <Tag tag={line.tag} />}

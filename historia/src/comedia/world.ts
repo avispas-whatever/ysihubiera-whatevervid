@@ -2,14 +2,14 @@ import * as THREE from 'three';
 import type {State} from './state';
 import {clamp} from '../theme';
 
-const mat = (color: string, o: Partial<THREE.MeshStandardMaterialParameters> = {}) => new THREE.MeshStandardMaterial({color, roughness: 0.75, ...o});
-const mesh = (g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0, parent?: THREE.Object3D) => {
+export const mat = (color: string, o: Partial<THREE.MeshStandardMaterialParameters> = {}) => new THREE.MeshStandardMaterial({color, roughness: 0.75, ...o});
+export const mesh = (g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0, parent?: THREE.Object3D) => {
   const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; parent?.add(o); return o;
 };
-const box = (w: number, h: number, d: number) => new THREE.BoxGeometry(w, h, d);
-const ball = (r: number) => new THREE.SphereGeometry(r, 28, 20);
-const cyl = (a: number, b: number, h: number, n = 28) => new THREE.CylinderGeometry(a, b, h, n);
-const rnd = (n: number) => { const v = Math.sin(n * 127.1) * 43758.5453; return v - Math.floor(v); };
+export const box = (w: number, h: number, d: number) => new THREE.BoxGeometry(w, h, d);
+export const ball = (r: number) => new THREE.SphereGeometry(r, 28, 20);
+export const cyl = (a: number, b: number, h: number, n = 28) => new THREE.CylinderGeometry(a, b, h, n);
+export const rnd = (n: number) => { const v = Math.sin(n * 127.1) * 43758.5453; return v - Math.floor(v); };
 
 const WOOD = mat('#6B3A20', {roughness: 0.55}), WOOD2 = mat('#4A2614', {roughness: 0.6}), BRASS = mat('#E0A63C', {metalness: 0.75, roughness: 0.28});
 const NAVY = mat('#1D2B52', {roughness: 0.9}), SKIN = mat('#EDA982', {roughness: 0.6}), HAIR = mat('#F4F1EA', {roughness: 0.95});
@@ -18,7 +18,7 @@ const WALL_Z = -1.6, CX = -0.36, WX = -0.24; // capitán y timón
 
 // Coloca un cilindro entre dos puntos
 const Y = new THREE.Vector3(0, 1, 0);
-const span = (m: THREE.Mesh, a: THREE.Vector3, b: THREE.Vector3) => {
+export const span = (m: THREE.Mesh, a: THREE.Vector3, b: THREE.Vector3) => {
   const d = b.clone().sub(a); m.position.copy(a).addScaledVector(d, 0.5); m.scale.set(1, d.length(), 1); m.quaternion.setFromUnitVectors(Y, d.normalize());
 };
 

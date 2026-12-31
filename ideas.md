@@ -12,10 +12,7 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 ## Listos para renderizar (JSON hecho y datos contrastados)
 | Vídeo | Producto | Familia |
 |---|---|---|
-| v27-nasdaq100-oro-2015 | 50/50 Nasdaq-100 + oro | combinación |
 | v28-msciworld-bitcoin-2015 | 95/5 MSCI World + bitcoin | combinación |
-| v29-bankofamerica-2007 | Bank of America desde 2007 | banco |
-| v30-disney-2010 | Disney desde 2010 | entretenimiento |
 | v31-bbva-2015 | BBVA desde 2015 | España, banco |
 | v32-sp500-70-msciworld-30-2012 | 70/30 S&P 500 + MSCI World | combinación |
 | v33-amd-2010 | AMD desde 2010 | tecnológica |
@@ -56,6 +53,9 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Netflix | 01-01-2027, 15:00 | McDonald's | 50/50 Nasdaq-100 + oro |
 | McDonald's | 01-01-2027, 20:00 | 50/50 IBEX 35 + S&P 500 | 95/5 MSCI World + bitcoin |
 | 50/50 IBEX 35 + S&P 500 | 02-01-2027, 11:00 | 50/50 Nasdaq-100 + oro | 95/5 MSCI World + bitcoin |
+| Bank of America | 02-01-2027, 15:00 | Disney | JPMorgan |
+| 50/50 Nasdaq-100 + oro | 02-01-2027, 20:00 | 95/5 MSCI World + bitcoin | 70/30 S&P 500 + MSCI World |
+| Disney | 03-01-2027, 11:00 | Nike | AMD |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |

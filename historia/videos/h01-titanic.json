@@ -1,0 +1,25 @@
+{
+  "id": "h01-titanic",
+  "episode": "titanic",
+  "topic": "Titanic · 1912",
+  "coverTitle": "Titanic",
+  "coverSub": "¿Y si hubiera visto el iceberg un minuto antes?",
+  "duration": 41.5,
+  "cues": {"sight": 3.5, "turn": 7, "impact": 10, "sunk": 14, "rewind": 18, "fork": 20.5, "go": 24, "clear": 27, "arrive": 28.5, "twist": 32, "rule": 34.5, "end": 37.5, "cover": 41},
+  "beats": [
+    {"from": 0, "to": 3.5, "kind": "hook", "text": "¿Y si el Titanic hubiera visto el iceberg un minuto antes?"},
+    {"from": 3.5, "to": 7, "kind": "real", "text": "El vigía ve el iceberg a unos 450 metros."},
+    {"from": 7, "to": 10, "kind": "real", "text": "Desviarse lleva unos 37 segundos. Ya no hay margen."},
+    {"from": 10, "to": 14, "kind": "real", "text": "Choca. En 2 horas y 40 minutos, se hunde."},
+    {"from": 14, "to": 18, "kind": "real", "text": "Mueren 1.490 de las 2.201 personas a bordo."},
+    {"from": 18, "to": 20.5, "kind": "rewind", "text": "Volvamos atrás. Un minuto antes del aviso."},
+    {"from": 20.5, "to": 24, "kind": "imagined", "text": "El vigía avisa ahora, a más de un kilómetro."},
+    {"from": 24, "to": 28.5, "kind": "imagined", "text": "Esta vez hay sitio para girar. El iceberg queda atrás."},
+    {"from": 28.5, "to": 32, "kind": "imagined", "text": "Nueva York, en la fecha prevista. Llegan los 2.201."},
+    {"from": 32, "to": 34.5, "kind": "real", "text": "Pero el barco solo llevaba botes para 1.178 personas."},
+    {"from": 34.5, "to": 37.5, "kind": "real", "text": "El naufragio impulsó el convenio de 1914: botes para todos."},
+    {"from": 37.5, "to": 41, "kind": "imagined", "text": "Sin el Titanic, ¿qué barco habría cambiado las normas?"}
+  ],
+  "vote": {"title": "¿Qué cambiamos después?", "a": "Colón da media vuelta", "b": "Los dinosaurios no se extinguen"},
+  "sources": "fuentes/h01-titanic.md"
+}

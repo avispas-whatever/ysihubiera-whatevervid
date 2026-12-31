@@ -1,0 +1,111 @@
+import * as THREE from 'three';
+
+// Escenas 3D de las portadas. Misma cámara, mismo mar y mismo sitio para el protagonista en todas;
+// cambian el cielo (que da el color de cada vídeo) y lo que se ve.
+const mat = (color: string, o: Partial<THREE.MeshStandardMaterialParameters> = {}) => new THREE.MeshStandardMaterial({color, roughness: 0.75, ...o});
+const add = (p: THREE.Object3D, g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) => {
+  const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o;
+};
+const box = (w: number, h: number, d: number) => new THREE.BoxGeometry(w, h, d);
+const cyl = (a: number, b: number, h: number, n = 24) => new THREE.CylinderGeometry(a, b, h, n);
+const rnd = (n: number) => { const v = Math.sin(n * 127.1) * 43758.5453; return v - Math.floor(v); };
+
+// Casco: contorno visto desde arriba, extruido y más estrecho en la quilla. La proa mira a +x.
+function hull(p: THREE.Object3D, len: number, wid: number, h: number, m: THREE.Material, y: number, sheer = 0) {
+  const s = new THREE.Shape(), L = len / 2, W = wid / 2;
+  s.moveTo(-L, -W * 0.7); s.lineTo(L * 0.45, -W); s.quadraticCurveTo(L * 0.8, -W * 0.8, L, 0); s.quadraticCurveTo(L * 0.8, W * 0.8, L * 0.45, W); s.lineTo(-L, W * 0.7); s.closePath();
+  const g = new THREE.ExtrudeGeometry(s, {depth: h, bevelEnabled: false, steps: 6, curveSegments: 10}); g.rotateX(-Math.PI / 2);
+  const a = g.attributes.position;
+  for (let i = 0; i < a.count; i++) {
+    const f = a.getY(i) / h, k = 0.72 + 0.28 * f, x = a.getX(i);
+    a.setXYZ(i, x * (0.9 + 0.1 * f), a.getY(i) + sheer * f * (x / L) ** 2, a.getZ(i) * k);
+  }
+  g.computeVertexNormals(); return add(p, g, m, 0, y, 0);
+}
+
+function titanic() {
+  const g = new THREE.Group(), white = mat('#F3EEE2'), black = mat('#1C2233', {roughness: 0.5}), glow = mat('#FFD98A', {emissive: '#FFB84D', emissiveIntensity: 1.6});
+  hull(g, 12, 2.2, 1.7, black, -0.5, 0.35); hull(g, 11.6, 2.12, 0.28, white, 1.2, 0.35);
+  add(g, box(7.6, 0.55, 1.6), white, -0.6, 1.72); add(g, box(6.4, 0.5, 1.35), white, -0.6, 2.22); add(g, box(1, 0.4, 1.3), white, 2, 2.66);
+  for (let i = 0; i < 17; i++) { add(g, box(0.2, 0.17, 0.05), glow, -4.1 + i * 0.44, 1.74, 0.81); if (i < 14) add(g, box(0.2, 0.17, 0.05), glow, -3.5 + i * 0.44, 2.24, 0.69); }
+  for (let i = 0; i < 19; i++) add(g, new THREE.SphereGeometry(0.07, 10, 8), glow, -4.6 + i * 0.43, 0.75, 0.98 - (i < 4 ? (4 - i) * 0.035 : 0));
+  for (let i = 0; i < 4; i++) {
+    const f = new THREE.Group(); f.position.set(-2.9 + i * 1.5, 2.4, 0); f.rotation.z = 0.12; g.add(f);
+    add(f, cyl(0.36, 0.36, 1.5), mat('#E8963A'), 0, 0.75); add(f, cyl(0.365, 0.365, 0.36), black, 0, 1.6);
+    for (let k = 0; k < 4; k++) add(f, new THREE.IcosahedronGeometry(0.3 + k * 0.13, 1), mat('#8E9AC0', {flatShading: true, transparent: true, opacity: 0.75 - k * 0.13}), -0.3 - k * 0.55, 2.1 + k * 0.36, 0).castShadow = false;
+  }
+  for (const x of [4.2, -4.9]) { const m = add(g, cyl(0.04, 0.07, 3.6), mat('#C98A3C'), x, 3); m.rotation.z = 0.08; }
+  return g;
+}
+
+function berg() {
+  const g = new THREE.Group(), m = mat('#D6ECFF', {flatShading: true, roughness: 0.35, emissive: '#5C8FC7', emissiveIntensity: 0.25});
+  const chunk = (r: number, x: number, y: number, z: number, sy: number, seed: number) => {
+    const geo = new THREE.IcosahedronGeometry(r, 2), p = geo.attributes.position, seen = new Map<string, number>();
+    for (let i = 0; i < p.count; i++) {
+      const k = [p.getX(i), p.getY(i), p.getZ(i)].map((v) => v.toFixed(2)).join();
+      if (!seen.has(k)) seen.set(k, 0.8 + 0.42 * rnd(seed + seen.size));
+      const f = seen.get(k)!; p.setXYZ(i, p.getX(i) * f, p.getY(i) * f * sy, p.getZ(i) * f);
+    }
+    geo.computeVertexNormals(); add(g, geo, m, x, y, z);
+  };
+  chunk(1.5, 0, 0.6, 0, 1.6, 3); chunk(1, -1.2, 0, 0.4, 1.3, 90); chunk(1.1, 1.2, 0.1, 0.2, 1.2, 40);
+  return g;
+}
+
+// Vela hinchada, con el borde de abajo más ancho
+function sail(p: THREE.Object3D, w: number, h: number, x: number, y: number, cross: boolean) {
+  const cv = document.createElement('canvas'); cv.width = cv.height = 256; const c = cv.getContext('2d')!;
+  c.fillStyle = '#FFF4DC'; c.fillRect(0, 0, 256, 256);
+  if (cross) { c.fillStyle = '#D8322E'; for (const r of [0, 1, 2, 3]) { c.save(); c.translate(128, 128); c.rotate((r * Math.PI) / 2); c.beginPath(); c.moveTo(-12, 0); c.lineTo(-34, -92); c.lineTo(34, -92); c.lineTo(12, 0); c.fill(); c.restore(); } }
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const g = new THREE.PlaneGeometry(w, h, 14, 14), a = g.attributes.position;
+  for (let i = 0; i < a.count; i++) {
+    const u = a.getX(i) / w + 0.5, v = a.getY(i) / h + 0.5;
+    a.setXYZ(i, a.getX(i) * (1.1 - 0.2 * v), a.getY(i), 0.42 * w * 0.5 * Math.sin(Math.PI * u) * Math.sin(Math.PI * (0.15 + 0.75 * v)));
+  }
+  g.computeVertexNormals(); const o = add(p, g, new THREE.MeshStandardMaterial({map: tex, side: THREE.DoubleSide, roughness: 0.9}), x, y); o.rotation.y = 0.62;
+  const yard = add(p, cyl(0.05, 0.05, w * 1.05), mat('#6B3A20'), x, y + h / 2); yard.rotation.set(Math.PI / 2, 0, Math.PI / 2 - 0.95); yard.rotation.set(0, 0.62, Math.PI / 2);
+}
+function carabela(cross = true) {
+  const g = new THREE.Group(), wood = mat('#8A4B25'), dark = mat('#5A2E17'), pale = mat('#C98A4B');
+  hull(g, 6.4, 2, 1.5, wood, -0.5, 0.75); hull(g, 6.5, 2.08, 0.16, pale, 0.62, 0.6);
+  add(g, box(1.7, 0.75, 1.5), wood, -2.2, 1.65); add(g, box(1.8, 0.12, 1.6), pale, -2.2, 2.07);
+  for (let i = 0; i < 3; i++) add(g, box(0.24, 0.24, 0.05), mat('#FFD98A', {emissive: '#FFB84D', emissiveIntensity: 1}), -2.75 + i * 0.52, 1.7, 0.77);
+  for (const [x, h] of [[0, 4.6], [2, 3.5], [-2.2, 3.8]]) add(g, cyl(0.06, 0.1, h), dark, x, h / 2 + 0.7);
+  const bow = add(g, cyl(0.05, 0.08, 2.2), dark, 3.6, 1.95); bow.rotation.z = -1.05;
+  sail(g, 2.9, 2.5, 0.12, 3.5, cross); sail(g, 1.9, 1.6, 2.1, 3.1, false); sail(g, 1.6, 1.4, -2.1, 3.35, false);
+  add(g, box(0.9, 0.34, 0.03), mat('#D8322E'), 0.5, 5.05);
+  return g;
+}
+
+export type Scene = 'titanic' | 'colon';
+const SKY: Record<Scene, {top: string; low: string; sea: string; sun: string; k: number; stars: boolean}> = {
+  titanic: {top: '#0A1236', low: '#3A5FB0', sea: '#1D4F96', sun: '#C9DBFF', k: 2.4, stars: true},
+  colon: {top: '#7A2F6B', low: '#FFB067', sea: '#1F8C9C', sun: '#FFE0B0', k: 3, stars: false},
+};
+
+export function drawScene(canvas: HTMLCanvasElement, w: number, h: number, id: Scene) {
+  const S = SKY[id], r = new THREE.WebGLRenderer({canvas, antialias: true, preserveDrawingBuffer: true, alpha: true});
+  r.setPixelRatio(1); r.setSize(w, h, false); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+  r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.15;
+  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(38, w / h, 0.1, 400);
+  cam.position.set(0, 3.6, 21); cam.lookAt(0, 3.25, 0);
+  scene.fog = new THREE.Fog(S.low, 40, 130);
+  const sun = new THREE.DirectionalLight(S.sun, S.k); sun.position.set(-9, 14, 14); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(sun.shadow.camera, {left: -12, right: 12, top: 12, bottom: -8, far: 60}); sun.shadow.bias = -0.002; sun.shadow.normalBias = 0.03; scene.add(sun);
+  scene.add(new THREE.HemisphereLight(S.low, S.sea, 1.6));
+  const g = new THREE.PlaneGeometry(260, 150, 170, 120); g.rotateX(-Math.PI / 2); const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) p.setY(i, 0.16 * Math.sin(p.getX(i) * 0.9 + p.getZ(i) * 0.5) + 0.14 * Math.sin(p.getZ(i) * 1.3 - p.getX(i) * 0.4) + 0.12 * rnd(i));
+  add(scene, g, mat(S.sea, {flatShading: true, roughness: 0.45}), 0, 0, -55);
+  if (id === 'titanic') {
+    const s = titanic(); s.position.set(-1.2, 0, 0); s.rotation.y = -0.78; s.scale.setScalar(0.6); scene.add(s);
+    const b = berg(); b.position.set(2.3, 0, 1.2); b.scale.setScalar(0.66); scene.add(b);
+  } else {
+    const s = carabela(); s.position.set(-0.25, 0, 0); s.rotation.set(0.03, -0.5, 0.03); s.scale.setScalar(0.8); scene.add(s);
+    for (const [x, z, k] of [[-6.6, -20, 0.7], [6.6, -24, 0.7]]) { const o = carabela(false); o.position.set(x, 0, z); o.rotation.y = -0.5; o.scale.setScalar(k); scene.add(o); }
+  }
+  r.render(scene, cam);
+  return S;
+}
+export const skyOf = (id: Scene) => SKY[id];

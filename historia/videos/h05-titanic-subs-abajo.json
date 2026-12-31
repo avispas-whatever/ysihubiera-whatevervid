@@ -1,0 +1,36 @@
+{
+  "id": "h05-titanic-subs-abajo",
+  "composition": "Comedia",
+  "episode": "capitan",
+  "character": "officer",
+  "layout": "subsBelow",
+  "tone": "serio",
+  "duration": 60,
+  "cues": {"sight": 7.1, "turn": 11.2, "ugh": 16.5, "panic": 18, "crash": 19.6, "black": 20.05, "rewind": 29.2, "take2": 31.8, "dodge": 35.9, "brag": 38.8, "dawn": 38.9, "punch": 52.8},
+  "lines": [
+    {"from": 0, "to": 2.9, "who": "hook", "text": "¿Y si el Titanic *no* se hubiera estrellado?"},
+    {"from": 2.9, "to": 7.1, "who": "narrator", "tag": "real", "text": "14 de abril de 1912, *23:40*."},
+    {"from": 7.1, "to": 10.9, "who": "narrator", "tag": "real", "text": "El vigía ve *un iceberg*.", "stat": ["450 m", "de distancia, aprox."]},
+    {"from": 10.9, "to": 16.5, "who": "narrator", "tag": "real", "text": "El oficial vira a tope, pero *no llega* a esquivarlo.", "stat": ["37 s", "de giro, aprox."]},
+    {"from": 16.8, "to": 17.9, "who": "captain", "text": "Mierda."},
+    {"from": 20.05, "to": 23.6, "who": "black", "tag": "real", "text": "En *2 horas y 40 minutos*, el barco se hunde"},
+    {"from": 23.6, "to": 29.2, "who": "black", "tag": "real", "text": "*1.490* muertos de 2.201 personas a bordo"},
+    {"from": 29.2, "to": 31.8, "who": "narrator", "text": "Volvamos a *un minuto antes* del aviso."},
+    {"from": 31.8, "to": 36.7, "who": "narrator", "tag": "imagined", "text": "Con un minuto más, *hay sitio* para girar.", "stat": ["1,1 km", "de distancia"]},
+    {"from": 36.7, "to": 38.9, "who": "narrator", "tag": "imagined", "text": "El iceberg *queda a un lado*."},
+    {"from": 38.9, "to": 43.3, "who": "narrator", "tag": "imagined", "text": "Llega *a Nueva York* en la fecha prevista.", "stat": ["17 abril", "de 1912"]},
+    {"from": 43.3, "to": 47.1, "who": "narrator", "tag": "real", "text": "Pero *no llevaba botes* para todos los de a bordo.", "stat": ["1.178", "plazas para 2.201 personas"]},
+    {"from": 47.1, "to": 52.8, "who": "narrator", "tag": "real", "text": "El naufragio impulsó una norma: *botes para todos*.", "stat": ["1914", "convenio de Londres"]},
+    {"from": 52.8, "to": 56.3, "who": "narrator", "tag": "imagined", "text": "Y sin naufragio... *¡no habríamos tenido peli!*"},
+    {"from": 56.3, "to": 60, "who": "narrator", "text": "¿Qué momento de la historia *cambiamos ahora*?"}
+  ],
+  "narration": {
+    "file": "titanic-narracion-luca.mp3",
+    "clips": [
+      {"at": 0.15, "from": 0, "to": 2.45}, {"at": 3, "from": 3, "to": 10.8}, {"at": 11, "from": 10.85, "to": 16.3}, {"at": 16.85, "from": 16.48, "to": 17.45},
+      {"at": 20.5, "from": 17.65, "to": 26.05}, {"at": 29.5, "from": 26.4, "to": 28.45}, {"at": 32, "from": 28.62, "to": 33.25}, {"at": 36.9, "from": 33.5, "to": 35.28},
+      {"at": 39.1, "from": 35.45, "to": 39.5}, {"at": 43.4, "from": 39.62, "to": 43.27}, {"at": 47.2, "from": 43.35, "to": 48.85}, {"at": 53, "from": 48.93, "to": 51.77}, {"at": 56.5, "from": 51.9, "to": 54.32}
+    ]
+  },
+  "sources": "fuentes/h01-titanic.md"
+}

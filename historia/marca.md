@@ -410,8 +410,8 @@ Propuesto para el 17 de enero a las 19:00. Archivo: `historia/petroleo-v2.mp4`. 
 
 **YouTube Shorts.** Título: `¿Y si casi todo lo que tocas no existiera? 🛢️ #shorts`.
 
-### Bomba de Carolina del Norte (`h31-carolina`), pendiente de revisión de Carles
-Propuesto para el 18 de enero a las 19:00. Archivo: `historia/carolina-v1.mp4`. Miniatura: `thumbnailOffset` 52250.
+### Bomba de Carolina del Norte (`h31-carolina`), aprobado por Carles el 31-12-2026
+Para el 18 de enero a las 19:00. Archivo: `historia/carolina-v1.mp4`. Miniatura: `thumbnailOffset` 52250.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si Estados Unidos se hubiera bombardeado a sí mismo? 💣
@@ -425,8 +425,8 @@ Propuesto para el 18 de enero a las 19:00. Archivo: `historia/carolina-v1.mp4`. 
 
 **YouTube Shorts.** Título: `¿Y si Estados Unidos se hubiera bombardeado a sí mismo? 💣 #shorts`.
 
-### Mongoles (`h32-mongoles`), pendiente de revisión de Carles
-Propuesto para el 19 de enero a las 19:00. Archivo: `historia/mongoles-v1.mp4`. Miniatura: `thumbnailOffset` 49250.
+### Mongoles (`h32-mongoles`), aprobado por Carles el 31-12-2026
+Para el 19 de enero a las 19:00. Archivo: `historia/mongoles-v1.mp4`. Miniatura: `thumbnailOffset` 49250.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si los mongoles hubieran conquistado Europa? 🐎
@@ -440,8 +440,8 @@ Propuesto para el 19 de enero a las 19:00. Archivo: `historia/mongoles-v1.mp4`. 
 
 **YouTube Shorts.** Título: `¿Y si los mongoles hubieran conquistado Europa? 🐎 #shorts`.
 
-### Tormenta solar de 2012 (`h33-tormenta-solar`), pendiente de revisión de Carles
-Propuesto para el 20 de enero a las 19:00. Archivo: `historia/tormenta-solar-v1.mp4`. Miniatura: `thumbnailOffset` 49250.
+### Tormenta solar de 2012 (`h33-tormenta-solar`), aprobado por Carles el 31-12-2026
+Para el 20 de enero a las 19:00. Archivo: `historia/tormenta-solar-v1.mp4`. Miniatura: `thumbnailOffset` 49250.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si el Sol hubiera apagado el mundo entero? ☀️
@@ -455,8 +455,8 @@ Propuesto para el 20 de enero a las 19:00. Archivo: `historia/tormenta-solar-v1.
 
 **YouTube Shorts.** Título: `¿Y si el Sol hubiera apagado el mundo entero? ☀️ #shorts`.
 
-### Submarino B-59 (`h34-submarino`), pendiente de revisión de Carles
-Propuesto para el 21 de enero a las 19:00. Archivo: `historia/submarino-v1.mp4`. Miniatura: `thumbnailOffset` 55250.
+### Submarino B-59 (`h34-submarino`), aprobado por Carles el 31-12-2026
+Para el 21 de enero a las 19:00. Archivo: `historia/submarino-v1.mp4`. Miniatura: `thumbnailOffset` 55250.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si el mundo se hubiera acabado en 1962? 🌊
@@ -470,8 +470,8 @@ Propuesto para el 21 de enero a las 19:00. Archivo: `historia/submarino-v1.mp4`.
 
 **YouTube Shorts.** Título: `¿Y si el mundo se hubiera acabado en 1962? 🌊 #shorts`.
 
-### Petrov (`h35-petrov`), pendiente de revisión de Carles
-Propuesto para el 22 de enero a las 19:00. Archivo: `historia/petrov-v1.mp4`. Miniatura: `thumbnailOffset` 50750.
+### Petrov (`h35-petrov`), aprobado por Carles el 31-12-2026
+Para el 22 de enero a las 19:00. Archivo: `historia/petrov-v1.mp4`. Miniatura: `thumbnailOffset` 50750.
 
 **Instagram, TikTok y descripción de YouTube**
 > ¿Y si una nube hubiera empezado la Tercera Guerra Mundial? ☁️

@@ -26,6 +26,7 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Un mundo sin internet (sin-internet-v2) | YouTube | 28-12-2026, 19:21 | https://www.youtube.com/shorts/mnywdG7Mneg |
 | Chernóbil explota dos veces (chernobil-v2) | Instagram | 29-12-2026, 19:22 | https://www.instagram.com/reel/Dhishs2hvgE/ |
 | El 11S no ocurre (11s-v2) | Instagram | 30-12-2026, 19:21 | https://www.instagram.com/reel/DhlRPuzhjlR/ |
+| Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:18 | https://www.instagram.com/reel/Dhn2FaSIsqF/ |
 
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
@@ -33,7 +34,6 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | El Muro de Berlín sigue en pie (muro-berlin-v3) | YouTube | 30-12-2026, 09:10 | En pausa, borrador (6b2e508020526577bb4f9547) |
 | Chernóbil explota dos veces (chernobil-v2) | YouTube | 31-12-2026, 09:16 | En pausa, borrador (6b2e508020526577bb4f95d1) |
 | El 11S no ocurre (11s-v2) | YouTube | 01-01-2027, 09:22 | En pausa, borrador (6b2e50816a8dfd2bf7be0cd1) |
-| Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:00 | Programado |
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | YouTube | 02-01-2027, 09:28 | En pausa, borrador (6b2e5d993b7750b7ea89477c) |
 
 ## Enero de 2027 en Buffer
@@ -50,7 +50,7 @@ Carles pidió programarlos todos el 25-12-2026 y aprobó los cinco del 18 al 22 
 | Napoleón en Rusia (napoleon-rusia-v2) | 07-01-2027 ✅ | 09-01-2027, 10:10 | 6b2ebef09150bd720a5d29c1 | 6b2ebf272b0a871074ef5a05 |
 | Continentes unidos (continentes-unidos-v2) | 08-01-2027 ✅ | 10-01-2027, 10:16 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
 | La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 ✅ | 11-01-2027, 10:22 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |
-| Sin fuego (sin-fuego-v2) | 10-01-2027 | 12-01-2027, 10:28 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
+| Sin fuego (sin-fuego-v2) | 10-01-2027 ✅ | 12-01-2027, 10:28 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
 | Biblioteca de Alejandría (alejandria-v2) | 11-01-2027 | 13-01-2027, 10:34 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
 | Mamuts (mamuts-v3) | 12-01-2027 | 14-01-2027, 10:40 | 6b2ecfc673b72b98a4d16bbf | 6b2ecfc71190b2fe84bb35b0 |
 | Peste negra (peste-negra-v2) | 13-01-2027 | 15-01-2027, 10:46 | 6b2ebef21190b2fe84b59406 | 6b2ebf281190b2fe84b5a981 |
@@ -65,7 +65,7 @@ Carles pidió programarlos todos el 25-12-2026 y aprobó los cinco del 18 al 22 
 | Petrov (petrov-v1) | 22-01-2027 | 24-01-2027, 11:40 | 6b360bd7bb0f54f22dbe76e7 | 6b360bef066df54c82f313e0 |
 
 ## Cuenta en inglés (Instagram whatif.didhappen)
-Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés. Carles pidió el 30-12-2026 no crear más vídeos en inglés; el último programado es el del 31-12.
+Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de YouTube en inglés. Carles pidió el 30-12-2026 no crear más vídeos en inglés; el último salió el 31-12.
 
 | Vídeo | Red | Fecha y hora | Estado |
 |---|---|---|---|
@@ -74,4 +74,4 @@ Horas de Madrid. Está en el mismo Buffer que Historia. Aún no hay canal de You
 | Sin internet (sin-internet-en-v2) | Instagram | 28-12-2026, 20:08 | https://www.instagram.com/reel/DhgNmEZxRCn/ |
 | Chernóbil (chernobil-en-v2) | Instagram | 29-12-2026, 20:10 | https://www.instagram.com/reel/DhiynM7sTYj/ |
 | 11S (11s-en-v2) | Instagram | 30-12-2026, 20:09 | https://www.instagram.com/reel/DhlXbUARR9I/ |
-| Hitler pintor (hitler-pintor-en-v2) | Instagram | 31-12-2026, 20:00 | programado (6b30f3457ef1858d850ee0cc) |
+| Hitler pintor (hitler-pintor-en-v2) | Instagram | 31-12-2026, 20:11 | https://www.instagram.com/reel/Dhn8XVzqV_7/ |

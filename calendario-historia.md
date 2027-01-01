@@ -27,6 +27,7 @@ El plan gratis publica 1 Short cada 24 horas por canal. Si se pasa el límite, e
 | Chernóbil explota dos veces (chernobil-v2) | Instagram | 29-12-2026, 19:22 | https://www.instagram.com/reel/Dhishs2hvgE/ |
 | El 11S no ocurre (11s-v2) | Instagram | 30-12-2026, 19:21 | https://www.instagram.com/reel/DhlRPuzhjlR/ |
 | Hitler entra en Bellas Artes (hitler-pintor-v3) | Instagram | 31-12-2026, 19:18 | https://www.instagram.com/reel/Dhn2FaSIsqF/ |
+| Luna soviética (luna-sovietica-v2) | Instagram | 01-01-2027, 19:19 | https://www.instagram.com/reel/DhqawYPSQpT/ |
 
 ## Programados en Buffer
 | Vídeo | Red | Fecha y hora | Estado |
@@ -41,7 +42,7 @@ Carles pidió programarlos todos el 25-12-2026 y aprobó los cinco del 18 al 22 
 
 | Vídeo | Instagram | YouTube | Post de Instagram | Post de YouTube |
 |---|---|---|---|---|
-| Luna soviética (luna-sovietica-v2) | 01-01-2027 ✅ | 03-01-2027, 09:34 | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
+| Luna soviética (luna-sovietica-v2) | 01-01-2027, publicado | 03-01-2027, 09:34 | 6b2ebec673b72b98a4cb4d78 | 6b2ebf253b7750b7eaabbab8 |
 | Neandertales (neandertales-v2) | 02-01-2027 ✅ | 04-01-2027, 09:40 | 6b2ebeef9150bd720a5d29b8 | 6b2ebf2673b72b98a4cb7ed8 |
 | Hitler gana la guerra (hitler-gana-v2) | 03-01-2027 ✅ | 05-01-2027, 09:46 | 6b2ebeefb153ef714d495fbf | 6b2ebf266a8dfd2bf7e5d8d1 |
 | Aztecas (aztecas-v2) | 04-01-2027 ✅ | 06-01-2027, 09:52 | 6b2ebef073b72b98a4cb5fa2 | 6b2ebf26b153ef714d49744f |
@@ -51,7 +52,7 @@ Carles pidió programarlos todos el 25-12-2026 y aprobó los cinco del 18 al 22 
 | Continentes unidos (continentes-unidos-v2) | 08-01-2027 ✅ | 10-01-2027, 10:16 | 6b2ebef120526577bb767aec | 6b2ebf271190b2fe84b5a97e |
 | La bomba atómica nazi (bomba-nazi-v2) | 09-01-2027 ✅ | 11-01-2027, 10:22 | 6b2ebef16a8dfd2bf7e5afef | 6b2ebf27b153ef714d497478 |
 | Sin fuego (sin-fuego-v2) | 10-01-2027 ✅ | 12-01-2027, 10:28 | 6b2ebef13b7750b7eaaba0de | 6b2ebf281190b2fe84b5a97f |
-| Biblioteca de Alejandría (alejandria-v2) | 11-01-2027 | 13-01-2027, 10:34 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
+| Biblioteca de Alejandría (alejandria-v2) | 11-01-2027 ✅ | 13-01-2027, 10:34 | 6b2ebef22b0a871074ef3c98 | 6b2ebf2873b72b98a4cb8058 |
 | Mamuts (mamuts-v3) | 12-01-2027 | 14-01-2027, 10:40 | 6b2ecfc673b72b98a4d16bbf | 6b2ecfc71190b2fe84bb35b0 |
 | Peste negra (peste-negra-v2) | 13-01-2027 | 15-01-2027, 10:46 | 6b2ebef21190b2fe84b59406 | 6b2ebf281190b2fe84b5a981 |
 | Atlántida (atlantida-v2) | 14-01-2027 | 16-01-2027, 10:52 | 6b2ebef26a8dfd2bf7e5aff5 | 6b2ebf292b0a871074ef5a07 |

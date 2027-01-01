@@ -10,7 +10,7 @@ Solo se publica una serie contrastada con una segunda fuente (ver `contrastes/`)
 **Portada:** cada activo nuevo necesita su color y su dibujo en `plantilla/src/coverArt.tsx`, y cada publicación su `thumbnailOffset` (ver `plantilla/README.md`).
 
 ## Listos para renderizar (JSON hecho y datos contrastados)
-Acaban en noviembre de 2026: actualiza sus series a diciembre, contrasta ese cierre y vuelve a renderizar antes de programar.
+Todos acaban en diciembre de 2026 y están renderizados, con su texto, en `tandas/3-al-dia` (archivos del proyecto).
 
 | Vídeo | Producto | Familia |
 |---|---|---|
@@ -25,6 +25,12 @@ Acaban en noviembre de 2026: actualiza sus series a diciembre, contrasta ese cie
 | v40-starbucks-2010 | Starbucks desde 2010 | marca |
 | v43-sp500-90-bitcoin-10-2015 | 90/10 S&P 500 + bitcoin | combinación |
 | v41-mastercard-2010 | Mastercard desde 2010 | medio de pago |
+| v44-siete-magnificas-2014 | Siete Magníficas a partes iguales | combinación |
+| v45-sp500-80-oro-20-2011 | 80/20 S&P 500 + oro | combinación |
+| v46-visa-mastercard-2010 | 50/50 Visa + Mastercard | combinación |
+| v47-netflix-disney-2012 | 50/50 Netflix + Disney | combinación |
+| v48-costco-2010 | Costco desde 2010 | consumo |
+| v49-amd-nvidia-2015 | 50/50 AMD + Nvidia | combinación |
 
 ## Votaciones A/B
 Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver después?» con dos opciones (elección de Carles). Solo se ofrecen productos listos para renderizar y aún sin publicar. Los ofrecidos tienen prioridad en la siguiente tanda; Buffer no deja leer los comentarios.
@@ -73,7 +79,7 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | Monetario | XEON.DE | «dinero parado» |
 
 ## Combinaciones (`plantilla/scripts/combinar.py`, reequilibrio mensual; dilo en el texto)
-Ya hechas: ver «Listos para renderizar». Por hacer: 80/20 MSCI World y MSCI Emerging Markets IMI (el nombre completo no cabe en el cartel) · siete grandes tecnológicas a partes iguales (desde 2014), 50/50 Visa + Mastercard y 80/20 S&P 500 + oro: las tres se ofrecen en las votaciones del 7 de enero y usan datos ya contrastados.
+Ya hechas: ver «Listos para renderizar». Por hacer: 80/20 MSCI World y MSCI Emerging Markets IMI (el nombre completo no cabe en el cartel) · 50/50 Tesla + Amazon (desde 2012) y 80/20 MSCI World + oro (desde 2011): se ofrecen en las votaciones del 9 de enero y usan datos ya contrastados.
 
 ## Otros ganchos
 Café diario: 45 €/mes (1,50 € al día) · mismo producto con otro año de inicio · tres dosis: 50, 250 y 500 €/mes.

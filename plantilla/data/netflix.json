@@ -5,8 +5,14 @@
  "currency": "EUR",
  "totalReturn": true,
  "source": "https://www.digrin.com/stocks/detail/NFLX/price ; USD a EUR con github.com/datasets/exchange-rates",
- "retrieved": "2026-12-28",
- "lastDate": "2026-11",
+ "retrieved": "2027-01-01",
+ "lastDate": "2026-12",
+ "corrections": [
+  "cambio 2026-12=0.944733",
+  "cierre 2026-11=61.58",
+  "BCE, 31-12-2026: 1 euro = 1,0585 dólares",
+  "Cierre del 30-11-2026 en stockanalysis.com; digrin mostraba un precio intermedio"
+ ],
  "points": [
   {
    "date": "2011-12",
@@ -726,7 +732,11 @@
   },
   {
    "date": "2026-11",
-   "close": 56.6393
+   "close": 56.6598
+  },
+  {
+   "date": "2026-12",
+   "close": 58.8947
   }
  ]
 }

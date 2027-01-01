@@ -15,6 +15,7 @@ Segunda fuente: rentabilidad anual en dólares con dividendos de totalrealreturn
 | Mastercard (MA) | 2010-2025 | 0,1 puntos |
 | Starbucks (SBUX) | 2010-2025 | 0,1 puntos |
 | PayPal (PYPL) | 2016-2025 | 0,1 puntos |
+| Costco (COST), añadida el 1-1-2027 | 2010-2025 | 0,0 puntos |
 
 PayPal cotiza desde el 6 de julio de 2015: el vídeo empieza ese mes y lo dice (`"startMonth": 7`). De julio de 2015 a enero de 2018, los 31 cierres mensuales en dólares sin ajustar coinciden al céntimo con un segundo archivo de cotizaciones diarias (all_stocks_5yr.csv). También cuadra con chartrow.com.
 

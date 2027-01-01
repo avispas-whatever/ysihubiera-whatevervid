@@ -1,0 +1,17 @@
+{
+  "account": "¿Y si hubiera?",
+  "series": "La línea del dinero",
+  "asset": "cartera-netflix-disney",
+  "assetName": "Netflix + Disney",
+  "monthlyContribution": 250,
+  "startYear": 2012,
+  "currency": "EUR",
+  "hook": "¿Y si hubieras invertido 250 €/mes, mitad Netflix y mitad Disney, desde 2012?",
+  "events": [
+    {
+      "date": "2022-10",
+      "label": "CAÍDA 2022"
+    }
+  ],
+  "cta": "¿Qué cantidad y año quieres para el próximo viaje?"
+}

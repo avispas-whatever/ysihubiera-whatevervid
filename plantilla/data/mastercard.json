@@ -5,8 +5,12 @@
  "currency": "EUR",
  "totalReturn": true,
  "source": "https://www.digrin.com/stocks/detail/MA/price ; USD a EUR con github.com/datasets/exchange-rates",
- "retrieved": "2026-12-30",
- "lastDate": "2026-11",
+ "retrieved": "2027-01-01",
+ "lastDate": "2026-12",
+ "corrections": [
+  "cambio 2026-12=0.944733",
+  "BCE, 31-12-2026: 1 euro = 1,0585 dólares"
+ ],
  "points": [
   {
    "date": "2009-12",
@@ -823,6 +827,10 @@
   {
    "date": "2026-11",
    "close": 610.7348
+  },
+  {
+   "date": "2026-12",
+   "close": 626.9248
   }
  ]
 }

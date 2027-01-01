@@ -5,8 +5,8 @@
  "currency": "EUR",
  "totalReturn": true,
  "source": "https://www.digrin.com/stocks/detail/AMZ.DE/price",
- "retrieved": "2026-12-22",
- "lastDate": "2026-11",
+ "retrieved": "2027-01-01",
+ "lastDate": "2026-12",
  "points": [
   {
    "date": "2010-01",
@@ -819,6 +819,10 @@
   {
    "date": "2026-11",
    "close": 236.15
+  },
+  {
+   "date": "2026-12",
+   "close": 259.2
   }
  ]
 }

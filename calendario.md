@@ -71,7 +71,7 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v31-bbva-2015 | BBVA desde 2015 | 03-01-2027, 20:00 |
 | v28-msciworld-bitcoin-2015 | MSCI World + bitcoin (95/5) | 04-01-2027, 11:00 |
 
-**Cambio de mes (1-1-2027).** v31 y v32 ya acaban en diciembre de 2026. v28 está programado con el vídeo que acaba en noviembre, para no dejar el hueco vacío: el 1 de enero digrin.com aún no tenía el cierre de diciembre de bitcoin (su precio era del 30-12, 12:12 UTC). Antes del 4-1-2027 a las 11:00 hay que renderizarlo con diciembre y cambiar el vídeo en las dos redes. Los demás vídeos de la carpeta `tandas/3-al-dia` acaban en noviembre: hay que actualizarlos antes de programarlos.
+**Cambio de mes (1-1-2027).** v28, v31 y v32 acaban en diciembre de 2026 (v28 se cambió en las dos redes el 1-1-2027). Los de la carpeta `tandas/3-al-dia` aún sin programar (v33 a v43) también están rehechos con diciembre y contrastados: ver `contrastes/cierre-diciembre-2026.md`. Los programados hasta el 3-1-2027 a las 11:00 acaban en noviembre, y el vídeo lo dice.
 
 ## YouTube
 Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A

@@ -5,8 +5,12 @@
  "currency": "EUR",
  "totalReturn": true,
  "source": "https://www.digrin.com/stocks/detail/JPM/price ; USD a EUR con github.com/datasets/exchange-rates",
- "retrieved": "2026-12-30",
- "lastDate": "2026-11",
+ "retrieved": "2027-01-01",
+ "lastDate": "2026-12",
+ "corrections": [
+  "cambio 2026-12=0.944733",
+  "BCE, 31-12-2026: 1 euro = 1,0585 dólares"
+ ],
  "points": [
   {
    "date": "2006-12",
@@ -967,6 +971,10 @@
   {
    "date": "2026-11",
    "close": 296.5574
+  },
+  {
+   "date": "2026-12",
+   "close": 288.4175
   }
  ]
 }

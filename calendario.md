@@ -43,6 +43,12 @@ Horas peninsulares (Europe/Madrid). Desde el 30-12-2026, tres publicaciones al d
 | v19-microsoft-2010 | Microsoft | TikTok | 30-12-2026, 15:06 | https://tiktok.com/@ysihubiera.invertido/video/7725097847586098465 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v08-sp500-msciworld-2012 | S&P 500 + MSCI World (50/50) | Instagram | 30-12-2026, 20:08 | https://www.instagram.com/reel/DhlXXeZNlW1/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v08-sp500-msciworld-2012 | S&P 500 + MSCI World (50/50) | TikTok | 30-12-2026, 20:07 | https://tiktok.com/@ysihubiera.invertido/video/7725175388338523425 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v20-alphabet-2010 | Google (Alphabet) | Instagram | 31-12-2026, 11:09 | https://www.instagram.com/reel/Dhm-NpwBPBW/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v20-alphabet-2010 | Google (Alphabet) | TikTok | 31-12-2026, 11:05 | https://www.tiktok.com/@ysihubiera.invertido/video/7725406815709678881 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v22-cocacola-2010 | Coca-Cola | Instagram | 31-12-2026, 15:16 | https://www.instagram.com/reel/DhnaVhPiTmO/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v22-cocacola-2010 | Coca-Cola | TikTok | 31-12-2026, 15:07 | https://tiktok.com/@ysihubiera.invertido/video/7725469273799265569 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v17-meta-2014 | Meta (Facebook) | Instagram | 31-12-2026, 20:12 | https://www.instagram.com/reel/Dhn8dcqNXZJ/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v17-meta-2014 | Meta (Facebook) | TikTok | 31-12-2026, 20:07 | https://tiktok.com/@ysihubiera.invertido/video/7725546411504176417 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 
 ## Programados en Buffer
 Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y el mismo texto.
@@ -54,9 +60,6 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
-| v20-alphabet-2010 | Google (Alphabet) | 31-12-2026, 11:00 |
-| v22-cocacola-2010 | Coca-Cola | 31-12-2026, 15:00 |
-| v17-meta-2014 | Meta (Facebook) | 31-12-2026, 20:00 |
 | v25-sp500-oro-2011 | S&P 500 + oro (50/50) | 01-01-2027, 11:00 |
 | v24-netflix-2012 | Netflix | 01-01-2027, 15:00 |
 | v23-mcdonalds-2012 | McDonald's | 01-01-2027, 20:00 |
@@ -64,6 +67,11 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v29-bankofamerica-2007 | Bank of America desde 2007 | 02-01-2027, 15:00 |
 | v27-nasdaq100-oro-2015 | Nasdaq-100 + oro (50/50) | 02-01-2027, 20:00 |
 | v30-disney-2010 | Disney | 03-01-2027, 11:00 |
+| v32-sp500-70-msciworld-30-2012 | S&P 500 + MSCI World (70/30) | 03-01-2027, 15:00 |
+| v31-bbva-2015 | BBVA desde 2015 | 03-01-2027, 20:00 |
+| v28-msciworld-bitcoin-2015 | MSCI World + bitcoin (95/5) | 04-01-2027, 11:00 |
+
+**Cambio de mes (1-1-2027).** v31 y v32 ya acaban en diciembre de 2026. v28 está programado con el vídeo que acaba en noviembre, para no dejar el hueco vacío: el 1 de enero digrin.com aún no tenía el cierre de diciembre de bitcoin (su precio era del 30-12, 12:12 UTC). Antes del 4-1-2027 a las 11:00 hay que renderizarlo con diciembre y cambiar el vídeo en las dos redes. Los demás vídeos de la carpeta `tandas/3-al-dia` acaban en noviembre: hay que actualizarlos antes de programarlos.
 
 ## YouTube
 Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A
@@ -107,3 +115,6 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 27 | v29-bankofamerica-2007 | Bank of America desde 2007 | sin fecha | pendiente |
 | 28 | v27-nasdaq100-oro-2015 | Nasdaq-100 + oro (50/50) | sin fecha | pendiente |
 | 29 | v30-disney-2010 | Disney | sin fecha | pendiente |
+| 30 | v32-sp500-70-msciworld-30-2012 | S&P 500 + MSCI World (70/30) | sin fecha | pendiente |
+| 31 | v31-bbva-2015 | BBVA desde 2015 | sin fecha | pendiente |
+| 32 | v28-msciworld-bitcoin-2015 | MSCI World + bitcoin (95/5) | sin fecha | pendiente |

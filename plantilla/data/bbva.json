@@ -5,8 +5,8 @@
  "currency": "EUR",
  "totalReturn": true,
  "source": "https://www.digrin.com/stocks/detail/BBVA.MC/price",
- "retrieved": "2026-12-30",
- "lastDate": "2026-11",
+ "retrieved": "2027-01-01",
+ "lastDate": "2026-12",
  "points": [
   {
    "date": "2014-12",
@@ -583,6 +583,10 @@
   {
    "date": "2026-11",
    "close": 22.15
+  },
+  {
+   "date": "2026-12",
+   "close": 21.9
   }
  ]
 }

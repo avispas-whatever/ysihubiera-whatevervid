@@ -13,12 +13,12 @@ Fecha: 1-1-2027. Los meses anteriores de cada serie no han cambiado respecto a l
 | Apple (APC.DE) | 323,40 € | 323,40 €, Xetra, 30-12-2026 (goyax.de) | cuadra |
 | Amazon (AMZ.DE) | 259,20 € | 259,05 €, Stuttgart, 30-12-2026, 13:55 (boerse.de) | cuadra (0,06 %, otra bolsa) |
 | Alphabet A (ABEA.DE) | 269,65 € | 269,40 €, Stuttgart, 30-12-2026, 13:55 (boerse.de) | cuadra (0,09 %, otra bolsa) |
-
-La última sesión de Xetra del año fue el 30-12-2026; la de Madrid, el 31-12-2026 (media sesión).
 | Meta (FB2A.DE) | 681,00 € | 681,00 €, Xetra, 30-12-2026 (goyax.de) | cuadra |
 | Microsoft (MSF.DE) | 436,35 € | 436,55 €, Stuttgart, 30-12-2026, 13:57 (boerse.de) | cuadra (0,05 %, otra bolsa) |
 | Tesla (TL0.DE) | 365,05 € | 365,05 €, Xetra, 30-12-2026 (goyax.de) | cuadra |
 | Oro (PHAU.AS) | 310,68 € | 310,68 €, Ámsterdam, 31-12-2026 (stockanalysis.com) | cuadra |
+
+La última sesión de Xetra del año fue el 30-12-2026; la de Madrid, el 31-12-2026 (media sesión).
 
 ## Acciones de Estados Unidos (cierre del 31-12-2026, en dólares)
 Rentabilidad total de 2026 con la serie usada en el vídeo, frente a totalrealreturns.com (datos hasta el 31-12-2026).

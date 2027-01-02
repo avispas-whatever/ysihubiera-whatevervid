@@ -14,9 +14,6 @@ Todos acaban en diciembre de 2026 y están renderizados, con su texto, en `tanda
 
 | Vídeo | Producto | Familia |
 |---|---|---|
-| v33-amd-2010 | AMD desde 2010 | tecnológica |
-| v34-cocacola-mcdonalds-2012 | 50/50 Coca-Cola + McDonald's | combinación |
-| v35-nike-2010 | Nike desde 2010 | marca |
 | v36-apple-nvidia-2015 | 50/50 Apple + Nvidia | combinación |
 | v37-jpmorgan-2007 | JPMorgan desde 2007 | banco |
 | v38-visa-2010 | Visa desde 2010 | medio de pago |
@@ -64,6 +61,9 @@ Desde el 24-12-2026 el texto de cada publicación pregunta «¿Cuál quieres ver
 | 70/30 S&P 500 + MSCI World | 03-01-2027, 15:00 | 50/50 Coca-Cola + McDonald's | 50/50 Apple + Nvidia |
 | BBVA | 03-01-2027, 20:00 | JPMorgan | Nike |
 | 95/5 MSCI World + bitcoin | 04-01-2027, 11:00 | 50/50 Coca-Cola + McDonald's | 50/50 Apple + Nvidia |
+| AMD | 04-01-2027, 15:00 | 50/50 Apple + Nvidia | Nike |
+| 50/50 Coca-Cola + McDonald's | 04-01-2027, 20:00 | Nike | JPMorgan |
+| Nike | 05-01-2027, 11:00 | JPMorgan | Visa |
 
 ## Por contrastar (hay cierres en euros en digrin.com)
 | Producto | Ticker | Nota |

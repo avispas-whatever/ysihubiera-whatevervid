@@ -49,6 +49,12 @@ Horas peninsulares (Europe/Madrid). Desde el 30-12-2026, tres publicaciones al d
 | v22-cocacola-2010 | Coca-Cola | TikTok | 31-12-2026, 15:07 | https://tiktok.com/@ysihubiera.invertido/video/7725469273799265569 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v17-meta-2014 | Meta (Facebook) | Instagram | 31-12-2026, 20:12 | https://www.instagram.com/reel/Dhn8dcqNXZJ/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 | v17-meta-2014 | Meta (Facebook) | TikTok | 31-12-2026, 20:07 | https://tiktok.com/@ysihubiera.invertido/video/7725546411504176417 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v25-sp500-oro-2011 | S&P 500 + oro (50/50) | Instagram | 01-01-2027, 11:06 | https://www.instagram.com/reel/Dhpi2dmBiBc/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v25-sp500-oro-2011 | S&P 500 + oro (50/50) | TikTok | 01-01-2027, 11:03 | https://tiktok.com/@ysihubiera.invertido/video/7725777660395130151 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v24-netflix-2012 | Netflix | Instagram | 01-01-2027, 15:10 | https://www.instagram.com/reel/Dhp-j40PaR2/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v24-netflix-2012 | Netflix | TikTok | 01-01-2027, 15:07 | https://tiktok.com/@ysihubiera.invertido/video/7725840067486436641 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v23-mcdonalds-2012 | McDonald's | Instagram | 01-01-2027, 20:10 | https://www.instagram.com/reel/DhqhAKki2aP/ | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
+| v23-mcdonalds-2012 | McDonald's | TikTok | 01-01-2027, 20:06 | https://tiktok.com/@ysihubiera.invertido/video/7725917334442872097 | Zona hasta y 1440, tilín suave, nada tapa la gráfica |
 
 ## Programados en Buffer
 Cada fila sale en Instagram y en TikTok a la misma hora, con el mismo vídeo y el mismo texto.
@@ -60,9 +66,6 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 
 | Vídeo | Producto | Fecha y hora previstas |
 |---|---|---|
-| v25-sp500-oro-2011 | S&P 500 + oro (50/50) | 01-01-2027, 11:00 |
-| v24-netflix-2012 | Netflix | 01-01-2027, 15:00 |
-| v23-mcdonalds-2012 | McDonald's | 01-01-2027, 20:00 |
 | v26-ibex35-sp500-2014 | IBEX 35 + S&P 500 (50/50) | 02-01-2027, 11:00 |
 | v29-bankofamerica-2007 | Bank of America desde 2007 | 02-01-2027, 15:00 |
 | v27-nasdaq100-oro-2015 | Nasdaq-100 + oro (50/50) | 02-01-2027, 20:00 |
@@ -70,8 +73,11 @@ Desde el vídeo del oro (23-12-2026, 20:00) nada tapa la gráfica en ningún mom
 | v32-sp500-70-msciworld-30-2012 | S&P 500 + MSCI World (70/30) | 03-01-2027, 15:00 |
 | v31-bbva-2015 | BBVA desde 2015 | 03-01-2027, 20:00 |
 | v28-msciworld-bitcoin-2015 | MSCI World + bitcoin (95/5) | 04-01-2027, 11:00 |
+| v33-amd-2010 | AMD desde 2010 | 04-01-2027, 15:00 |
+| v34-cocacola-mcdonalds-2012 | Coca-Cola + McDonald's (50/50) | 04-01-2027, 20:00 |
+| v35-nike-2010 | Nike desde 2010 | 05-01-2027, 11:00 |
 
-**Cambio de mes (1-1-2027).** v28, v31 y v32 acaban en diciembre de 2026 (v28 se cambió en las dos redes el 1-1-2027). Los de la carpeta `tandas/3-al-dia` aún sin programar (v33 a v43) también están rehechos con diciembre y contrastados: ver `contrastes/cierre-diciembre-2026.md`. Los programados hasta el 3-1-2027 a las 11:00 acaban en noviembre, y el vídeo lo dice.
+**Cambio de mes (1-1-2027).** v28 y de v31 en adelante acaban en diciembre de 2026 (v28 se cambió en las dos redes el 1-1-2027). Los de la carpeta `tandas/3-al-dia` (v33 a v49) también están rehechos con diciembre y contrastados: ver `contrastes/cierre-diciembre-2026.md`. Los programados hasta el 3-1-2027 a las 11:00 acaban en noviembre, y el vídeo lo dice.
 
 ## YouTube
 Canal «Y si hubiera invertido»: https://www.youtube.com/channel/UC5Ptur9etk_JvmczzLKDI7A
@@ -118,3 +124,6 @@ Buffer no pone miniatura en los Shorts: la portada se sube a mano en YouTube Stu
 | 30 | v32-sp500-70-msciworld-30-2012 | S&P 500 + MSCI World (70/30) | sin fecha | pendiente |
 | 31 | v31-bbva-2015 | BBVA desde 2015 | sin fecha | pendiente |
 | 32 | v28-msciworld-bitcoin-2015 | MSCI World + bitcoin (95/5) | sin fecha | pendiente |
+| 33 | v33-amd-2010 | AMD desde 2010 | sin fecha | pendiente |
+| 34 | v34-cocacola-mcdonalds-2012 | Coca-Cola + McDonald's (50/50) | sin fecha | pendiente |
+| 35 | v35-nike-2010 | Nike desde 2010 | sin fecha | pendiente |
